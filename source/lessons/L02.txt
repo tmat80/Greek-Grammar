@@ -1,0 +1,63 @@
+@lesson 2 | Genitive | gen
+
+@passage Matthew 8:15–16 | Warm-up
+v 8:15 | καὶ ἥψατο τῆς χειρὸς αὐτῆς, καὶ ἀφῆκεν αὐτὴν ὁ πυρετός, καὶ ἠγέρθη καὶ διηκόνει αὐτῷ.
+v 8:16 | Ὀψίας δὲ γενομένης προσήνεγκαν αὐτῷ δαιμονιζομένους πολλούς· καὶ ἐξέβαλεν τὰ πνεύματα λόγῳ καὶ πάντας τοὺς κακῶς ἔχοντας ἐθεράπευσεν,
+q 1 | 8:15 τῆς χειρὸς | case Gen | use gen:Direct Object | rel ἥψατο | pts 1 1 1 | note ἅπτομαι, a verb of touching (sensation), takes its object in the genitive.
+q 2 | 8:16 Ὀψίας | case Gen | use gen:Genitive Absolute | rel γενομένης | pts 1 1 1 | note “When evening had come”: noun + participle in the genitive, standing apart from the main clause.
+
+@passage Matthew 12:38–41 | Warm-up | Some scribes and Pharisees demand a sign; Jesus offers only the sign of Jonah.
+v 12:38 | Τότε ἀπεκρίθησαν αὐτῷ τινες τῶν γραμματέων καὶ Φαρισαίων λέγοντες· διδάσκαλε, θέλομεν ἀπὸ σοῦ σημεῖον ἰδεῖν.
+v 12:39 | ὁ δὲ ἀποκριθεὶς εἶπεν αὐτοῖς· γενεὰ πονηρὰ καὶ μοιχαλὶς σημεῖον ἐπιζητεῖ, καὶ σημεῖον οὐ δοθήσεται αὐτῇ εἰ μὴ τὸ σημεῖον Ἰωνᾶ τοῦ προφήτου.
+v 12:40 | ὥσπερ γὰρ ἦν Ἰωνᾶς ἐν τῇ κοιλίᾳ τοῦ κήτους τρεῖς ἡμέρας καὶ τρεῖς νύκτας, οὕτως ἔσται ὁ υἱὸς τοῦ ἀνθρώπου ἐν τῇ καρδίᾳ τῆς γῆς τρεῖς ἡμέρας καὶ τρεῖς νύκτας.
+v 12:41 | ἄνδρες Νινευῖται ἀναστήσονται ἐν τῇ κρίσει μετὰ τῆς γενεᾶς ταύτης καὶ κατακρινοῦσιν αὐτήν, ὅτι μετενόησαν εἰς τὸ κήρυγμα Ἰωνᾶ, καὶ ἰδοὺ πλεῖον Ἰωνᾶ ὧδε.
+q 3 | 12:38 τῶν γραμματέων | case Gen | use gen:Partitive | rel τινες | pts 1 1 1 | note “Some of the scribes”: the genitive names the whole group of which τινες is a part.
+q 4 | 12:40 ὥσπερ | use conj:Comparative | pts 2 | note ὥσπερ … οὕτως: “just as … so”.
+q 5 | 12:41 Ἰωνᾶ#1 | case Gen | use gen:Subjective | rel κήρυγμα | pts 1 1 1 | note Jonah did the preaching: turn κήρυγμα into a verb and Ἰωνᾶ becomes its subject. Ἰωνᾶς has a first-declension genitive in -ᾶ.
+q 6 | 12:41 Ἰωνᾶ#2 | case Gen | use gen:Comparison | rel πλεῖον | pts 1 1 1 | note After the comparative πλεῖον: “something greater than Jonah”.
+
+@passage Luke 2:36–41 | Syntax passage | After Simeon, the prophetess Anna greets the infant Jesus in the temple; the family returns to Nazareth and keeps the feasts.
+v 2:36 | Καὶ ἦν Ἅννα προφῆτις, θυγάτηρ Φανουήλ, ἐκ φυλῆς Ἀσήρ· αὕτη προβεβηκυῖα ἐν ἡμέραις πολλαῖς, ζήσασα μετὰ ἀνδρὸς ἔτη ἑπτὰ ἀπὸ τῆς παρθενίας αὐτῆς
+v 2:37 | καὶ αὐτὴ χήρα ἕως ἐτῶν ὀγδοήκοντα τεσσάρων, ἣ οὐκ ἀφίστατο τοῦ ἱεροῦ νηστείαις καὶ δεήσεσιν λατρεύουσα νύκτα καὶ ἡμέραν.
+v 2:38 | καὶ αὐτῇ τῇ ὥρᾳ ἐπιστᾶσα ἀνθωμολογεῖτο τῷ θεῷ καὶ ἐλάλει περὶ αὐτοῦ πᾶσιν τοῖς προσδεχομένοις λύτρωσιν Ἰερουσαλήμ.
+v 2:39 | Καὶ ὡς ἐτέλεσαν πάντα τὰ κατὰ τὸν νόμον κυρίου, ἐπέστρεψαν εἰς τὴν Γαλιλαίαν εἰς πόλιν ἑαυτῶν Ναζαρέθ.
+v 2:40 | Τὸ δὲ παιδίον ηὔξανεν καὶ ἐκραταιοῦτο πληρούμενον σοφίᾳ, καὶ χάρις θεοῦ ἦν ἐπʼ αὐτό.
+v 2:41 | Καὶ ἐπορεύοντο οἱ γονεῖς αὐτοῦ κατʼ ἔτος εἰς Ἰερουσαλὴμ τῇ ἑορτῇ τοῦ πάσχα.
+q 7 | 2:36 Φανουήλ | case Gen | use gen:Relationship | rel θυγάτηρ | pts 1 1 1 | note Indeclinable Hebrew name: its case comes from its job. “Daughter of Phanuel.”
+q 8 | 2:36 Ἀσήρ | case Gen | use gen:Genitive of Apposition | rel φυλῆς | pts 1 1 1 | note “The tribe, namely Asher.” φυλῆς itself is simply the object of ἐκ.
+q 9 | 2:37 τοῦ ἱεροῦ | case Gen | use gen:Separation | rel ἀφίστατο | pts 1 1 1 | note “She did not depart from the temple.” νηστείαις καὶ δεήσεσιν are datives of manner; νύκτα καὶ ἡμέραν are accusatives of extent of time.
+q 11 | 2:38 Ἰερουσαλήμ | case Gen | use gen:Objective | rel λύτρωσιν | pts 1 1 1 | note They were waiting for someone to redeem Jerusalem: Jerusalem receives the action.
+q 12 | 2:39 ὡς | use conj:Temporal | pts 2 | note “When they had finished.” τὰ κατὰ τὸν νόμον: the article turns the phrase into a noun, “the things required by the law”.
+q 13 | 2:39 κυρίου | case Gen | use gen:Possessive/gen:Source | rel νόμον | pts 1 1 1 | note The law that belongs to (or comes from) the Lord.
+q 14 | 2:39 ἑαυτῶν | case Gen | use gen:Possessive | rel πόλιν | pts 1 1 1 | note “Their own town.”
+q 15 | 2:39 Ναζαρέθ | case Acc | use acc:Simple Apposition | rel πόλιν | pts 1 1 1 | note A trap: the indeclinable name takes the case of πόλιν, the object of εἰς.
+q 16 | 2:40 θεοῦ | case Gen | use gen:Source/gen:Subjective/gen:Possessive | pts 1 1 | note God’s favor: it comes from God and is God’s act of favor.
+q 17 | 2:41 αὐτοῦ | case Gen | use gen:Relationship | pts 1 1 | note “His parents”: a family relationship.
+q 18 | 2:41 τοῦ πάσχα | case Gen | use gen:Genitive of Apposition | rel ἑορτῇ | pts 1 1 1 | note “The feast, namely the Passover.” τῇ ἑορτῇ is a dative of time (or purpose: for the feast).
+
+@passage Ephesians 1:13–18 | Syntax passage | The long opening blessing ends with the Spirit’s seal (vv. 13–14), and Paul turns to thanksgiving and prayer for the readers (vv. 15–18).
+v 1:13 | Ἐν ᾧ καὶ ὑμεῖς ἀκούσαντες τὸν λόγον τῆς ἀληθείας, τὸ εὐαγγέλιον τῆς σωτηρίας ὑμῶν, ἐν ᾧ καὶ πιστεύσαντες ἐσφραγίσθητε τῷ πνεύματι τῆς ἐπαγγελίας τῷ ἁγίῳ,
+v 1:14 | ὅ ἐστιν ἀρραβὼν τῆς κληρονομίας ἡμῶν, εἰς ἀπολύτρωσιν τῆς περιποιήσεως, εἰς ἔπαινον τῆς δόξης αὐτοῦ.
+v 1:15 | Διὰ τοῦτο κἀγὼ ἀκούσας τὴν καθʼ ὑμᾶς πίστιν ἐν τῷ κυρίῳ Ἰησοῦ καὶ τὴν ἀγάπην τὴν εἰς πάντας τοὺς ἁγίους
+v 1:16 | οὐ παύομαι εὐχαριστῶν ὑπὲρ ὑμῶν μνείαν ποιούμενος ἐπὶ τῶν προσευχῶν μου,
+v 1:17 | ἵνα ὁ θεὸς τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, ὁ πατὴρ τῆς δόξης, δώῃ ὑμῖν πνεῦμα σοφίας καὶ ἀποκαλύψεως ἐν ἐπιγνώσει αὐτοῦ,
+v 1:18 | πεφωτισμένους τοὺς ὀφθαλμοὺς τῆς καρδίας ὑμῶν εἰς τὸ εἰδέναι ὑμᾶς τίς ἐστιν ἡ ἐλπὶς τῆς κλήσεως αὐτοῦ, τίς ὁ πλοῦτος τῆς δόξης τῆς κληρονομίας αὐτοῦ ἐν τοῖς ἁγίοις,
+q 19 | 1:13 τῆς ἀληθείας | case Gen | use gen:Content/gen:Descriptive/gen:Attributive | rel λόγον | pts 1 1 1 | note The word whose content is the truth (or, “the true word”).
+q 20 | 1:13 τῆς σωτηρίας | case Gen | use gen:Content/gen:Descriptive | rel εὐαγγέλιον | pts 1 1 1 | note The good news that announces salvation. It stands in apposition to τὸν λόγον τῆς ἀληθείας.
+q 21 | 1:13 ὑμῶν | case Gen | use gen:Objective/gen:Possessive | pts 1 1 | note “Your salvation” = God saves you: ὑμῶν receives the action implied in σωτηρίας.
+q 22 | 1:13 τῆς ἐπαγγελίας | case Gen | use gen:Attributive/gen:Source | rel πνεύματι | pts 1 1 1 | note “The promised Spirit” — the genitive functions like an adjective.
+q 23 | 1:14 τῆς κληρονομίας | case Gen | use gen:Objective/gen:Descriptive | rel ἀρραβὼν | pts 1 1 1 | note The Spirit is the down payment that guarantees the inheritance. ὅ is neuter because πνεῦμα is neuter.
+q 24 | 1:14 ἡμῶν | case Gen | use gen:Possessive | rel κληρονομίας | pts 1 1 1
+q 25 | 1:16 ὑμῶν | case Gen | use gen:Prepositions | rel ὑπὲρ | pts 1 1 1 | note εὐχαριστῶν completes παύομαι (a complementary participle). Some manuscripts add a second ὑμῶν after μνείαν to make the sense explicit.
+q 26 | 1:16 τῶν προσευχῶν | case Gen | use gen:Prepositions | rel ἐπὶ | pts 1 1 1 | note ἐπί + genitive here is temporal: “in (the time of) my prayers”.
+q 27 | 1:16 μου | case Gen | use gen:Subjective/gen:Possessive | rel προσευχῶν | pts 1 1 1 | note I am the one praying.
+q 28 | 1:17 τοῦ κυρίου | case Gen | use gen:Subordination/gen:Possessive | rel θεὸς | pts 1 1 1 | note “The God of our Lord Jesus Christ”: God as the one over Christ in his incarnate role.
+q 29 | 1:17 ἡμῶν | case Gen | use gen:Subordination/gen:Possessive | pts 1 1 | note “Lord over us”.
+q 30 | 1:17 Ἰησοῦ Χριστοῦ | case Gen | use gen:Genitive in Simple Apposition | rel κυρίου | pts 1 1 1
+q 31 | 1:17 τῆς δόξης | case Gen | use gen:Attributive/gen:Source/gen:Descriptive | rel πατὴρ | pts 1 1 1 | note “The glorious Father” (attributive), or the Father from whom glory comes.
+q 32 | 1:17 ἀποκαλύψεως | case Gen | use gen:Descriptive/gen:Content/gen:Attributive | rel πνεῦμα | pts 1 1 1 | note The Spirit marked by (and giving) wisdom and revelation.
+q 33 | 1:17 αὐτοῦ | case Gen | use gen:Objective | rel ἐπιγνώσει | pts 1 2 1 | note “In the knowledge of him” = as you come to know him.
+q 34 | 1:18 τῆς κλήσεως | case Gen | use gen:Source/gen:Descriptive | rel ἐλπὶς | pts 1 1 1 | note The hope that his calling produces. τῆς καρδίας ὑμῶν: the eyes belong to the heart. εἰς τὸ εἰδέναι is an articular infinitive of purpose or result.
+q 35 | 1:18 αὐτοῦ#1 | case Gen | use gen:Subjective | rel κλήσεως | pts 1 1 1 | note God is the one who calls.
+q 36 | 1:18 τῆς δόξης | case Gen | use gen:Attributive/gen:Content | rel πλοῦτος | pts 1 1 1 | note “The glorious riches.”
+q 37 | 1:18 τῆς κληρονομίας | case Gen | use gen:Possessive/gen:Descriptive/gen:Genitive of Apposition | rel δόξης | pts 1 1 1 | note The glory that belongs to (or consists in) his inheritance in the saints. Commentators divide here.

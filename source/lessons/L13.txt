@@ -1,0 +1,65 @@
+@lesson 13 | Present Tense | pres
+
+@passage Mark 2:8 | Warm-up
+v 2:8 | καὶ εὐθὺς ἐπιγνοὺς ὁ Ἰησοῦς τῷ πνεύματι αὐτοῦ ὅτι οὕτως διαλογίζονται ἐν ἑαυτοῖς λέγει αὐτοῖς· τί ταῦτα διαλογίζεσθε ἐν ταῖς καρδίαις ὑμῶν;
+q 1 | 2:8 διαλογίζονται | tense Present | use pres:Retained in Indirect Discourse/pres:Progressive | pts 1 1 | note After ἐπιγνούς … ὅτι, Greek keeps the original present: “that they were reasoning”.
+q 2 | 2:8 λέγει | tense Present | use pres:Historical | pts 1 1
+q 3 | 2:8 διαλογίζεσθε | tense Present | use pres:Progressive | pts 1 1 | note “Why are you reasoning these things?” — right now.
+
+@passage John 14:9 | Warm-up
+v 14:9 | λέγει αὐτῷ ὁ Ἰησοῦς· τοσούτῳ χρόνῳ μεθʼ ὑμῶν εἰμι καὶ οὐκ ἔγνωκάς με, Φίλιππε;
+q 4 | 14:9 τοσούτῳ | mc What does τοσοῦτος mean here? :: *“So long” (of time) ;; “Such a kind of” ;; “At that very” ;; “Too short” | mc The basic difference between τοσοῦτος and τοιοῦτος? :: *τοσοῦτος = so much, so great (quantity, size, time); τοιοῦτος = of such a kind (quality) ;; τοσοῦτος is used of people, τοιοῦτος of things ;; τοσοῦτος is plural only ;; They mean the same | pts 2 2
+q 5 | 14:9 εἰμι | tense Present | use pres:Extending-from-Past | pts 1 1 | note “I have been with you so long.”
+
+@passage 1 John 4:8 | Warm-up
+v 4:8 | ὁ μὴ ἀγαπῶν οὐκ ἔγνω τὸν θεόν, ὅτι ὁ θεὸς ἀγάπη ἐστίν.
+q 6 | 4:8 ἀγάπη | use art2:Colwell’s Construction: Qualitative PN | pts 4 | note A pre-verbal anarthrous predicate nominative. “God is love” describes his nature; it does not mean “love is God” (θεός has the article and is the subject).
+q 7 | 4:8 ἐστίν | tense Present | use pres:Gnomic | pts 1 1 | note A timeless truth about God.
+
+@passage Mark 14:32–42 | Syntax passage | In Gethsemane Jesus prays in anguish while the disciples sleep.
+v 14:32 | Καὶ ἔρχονται εἰς χωρίον οὗ τὸ ὄνομα Γεθσημανὶ καὶ λέγει τοῖς μαθηταῖς αὐτοῦ· καθίσατε ὧδε ἕως προσεύξωμαι.
+v 14:33 | καὶ παραλαμβάνει τὸν Πέτρον καὶ τὸν Ἰάκωβον καὶ τὸν Ἰωάννην μετʼ αὐτοῦ καὶ ἤρξατο ἐκθαμβεῖσθαι καὶ ἀδημονεῖν
+v 14:34 | καὶ λέγει αὐτοῖς· περίλυπός ἐστιν ἡ ψυχή μου ἕως θανάτου· μείνατε ὧδε καὶ γρηγορεῖτε.
+v 14:35 | καὶ προελθὼν μικρὸν ἔπιπτεν ἐπὶ τῆς γῆς καὶ προσηύχετο ἵνα εἰ δυνατόν ἐστιν παρέλθῃ ἀπʼ αὐτοῦ ἡ ὥρα,
+v 14:36 | καὶ ἔλεγεν· αββα ὁ πατήρ, πάντα δυνατά σοι· παρένεγκε τὸ ποτήριον τοῦτο ἀπʼ ἐμοῦ· ἀλλʼ οὐ τί ἐγὼ θέλω ἀλλὰ τί σύ.
+v 14:37 | καὶ ἔρχεται καὶ εὑρίσκει αὐτοὺς καθεύδοντας, καὶ λέγει τῷ Πέτρῳ· Σίμων, καθεύδεις; οὐκ ἴσχυσας μίαν ὥραν γρηγορῆσαι;
+v 14:38 | γρηγορεῖτε καὶ προσεύχεσθε, ἵνα μὴ ἔλθητε εἰς πειρασμόν· τὸ μὲν πνεῦμα πρόθυμον ἡ δὲ σὰρξ ἀσθενής.
+v 14:39 | καὶ πάλιν ἀπελθὼν προσηύξατο τὸν αὐτὸν λόγον εἰπών.
+v 14:40 | καὶ πάλιν ἐλθὼν εὗρεν αὐτοὺς καθεύδοντας, ἦσαν γὰρ αὐτῶν οἱ ὀφθαλμοὶ καταβαρυνόμενοι, καὶ οὐκ ᾔδεισαν τί ἀποκριθῶσιν αὐτῷ.
+v 14:41 | καὶ ἔρχεται τὸ τρίτον καὶ λέγει αὐτοῖς· καθεύδετε τὸ λοιπὸν καὶ ἀναπαύεσθε· ἀπέχει· ἦλθεν ἡ ὥρα, ἰδοὺ παραδίδοται ὁ υἱὸς τοῦ ἀνθρώπου εἰς τὰς χεῖρας τῶν ἁμαρτωλῶν.
+v 14:42 | ἐγείρεσθε ἄγωμεν· ἰδοὺ ὁ παραδιδούς με ἤγγικεν.
+q 8 | 14:32 ἕως | use conj:Temporal | pts 2 | note “While I pray” (or “until I have prayed”).
+q 9 | 14:33 παραλαμβάνει | tense Present | use pres:Historical | pts 1 1
+q 10 | 14:33 τὸν Πέτρον | mc If the second and third articles were absent, would the Granville Sharp rule make these one person? :: *No — the rule does not apply to proper names, so they remain three people ;; Yes — one article over three nouns always means one person ;; Yes, but only Peter and James ;; No — the rule only applies to plural nouns | pts 2
+q 11 | 14:33 ἐκθαμβεῖσθαι | tense Present | use pres:Progressive | pts 1 1 | note A complementary infinitive after ἤρξατο: the distress begins and goes on.
+q 12 | 14:33 ἀδημονεῖν | tense Present | use pres:Progressive | pts 1 1
+q 13 | 14:34 ἐστιν | tense Present | use pres:Progressive | pts 1 1 | note “My soul is deeply grieved” — now.
+q 14 | 14:35 ἐστιν | tense Present | use pres:Retained in Indirect Discourse/pres:Progressive | pts 1 1 | note The prayer is reported: “that, if it were possible, the hour might pass”.
+q 15 | 14:36 παρένεγκε | mood Imperative | use impv:Request | pts 1 1
+q 16 | 14:36 θέλω | tense Present | use pres:Progressive | pts 1 1
+q 17 | 14:37 καθεύδοντας | tense Present | use pres:Progressive | pts 1 1 | note The participle is probably the complement in an object-complement construction: “finds them sleeping”.
+q 18 | 14:38 γρηγορεῖτε | tense Present | use pres:Progressive/pres:Customary/pres:Iterative | pts 1 1 | note A present imperative: keep watching.
+q 19 | 14:38 προσεύχεσθε | tense Present | use pres:Progressive/pres:Customary/pres:Iterative | pts 1 1
+q 20 | 14:38 μὲν | use conj:Correlative | rel δὲ | pts 1 1 | note μέν … δέ: “the spirit is willing, but the flesh is weak”.
+q 21 | 14:39 αὐτὸν | mc What type of pronoun is this? :: *Intensive pronoun αὐτός ;; Personal pronoun ;; Reflexive pronoun ;; Demonstrative pronoun | pick pos: First attributive | mc How is it functioning? :: *As an identifying adjective: “the same” ;; As an intensifier: “himself” ;; As a personal pronoun: “him” ;; As a reflexive: “his own” | pts 1 1 1 | note ἀπελθών is attendant circumstance; εἰπών is redundant or means.
+q 22 | 14:40 καθεύδοντας | tense Present | use pres:Progressive | pts 1 1 | note καταβαρυνόμενοι with ἦσαν is periphrastic.
+q 23 | 14:41 ἀπέχει | tense Present | use pres:Instantaneous/pres:Perfective | pts 1 1 | note BDAG: “it is enough” / “the matter is settled”. Some manuscripts add τέλος or drop ἀπέχει to smooth the text.
+q 24 | 14:41 παραδίδοται | tense Present | two pres:Futuristic/Progressive/Instantaneous | pts 1 3 | note Futuristic: “is about to be handed over”; progressive: “is being handed over” right now as Judas approaches; instantaneous: the betrayal happens as Jesus speaks.
+q 25 | 14:42 ἐγείρεσθε | tense Present | use pres:Progressive/pres:Instantaneous | pts 1 1
+q 26 | 14:42 ἄγωμεν | tense Present | use pres:Progressive | pts 1 1 | note A hortatory subjunctive: “let us be going”.
+q 27 | 14:42 παραδιδούς | mc As a futuristic present it would mean … :: *“The one who is about to betray me” ;; “The one who is betraying me right now” ;; “The one who always betrays” ;; “The one who betrayed me” | mc As a progressive present it would mean … :: “The one who is about to betray me” ;; *“The one who is (now) betraying me” — the betrayal is under way ;; “The one who will betray me some day” ;; “The one who used to betray” | pts 2 2
+
+@passage Mark 2:16–18 | Syntax passage | Jesus eats with tax collectors and sinners, and is asked about fasting.
+v 2:16 | καὶ οἱ γραμματεῖς τῶν Φαρισαίων ἰδόντες ὅτι ἐσθίει μετὰ τῶν ἁμαρτωλῶν καὶ τελωνῶν ἔλεγον τοῖς μαθηταῖς αὐτοῦ· ὅτι μετὰ τῶν τελωνῶν καὶ ἁμαρτωλῶν ἐσθίει;
+v 2:17 | καὶ ἀκούσας ὁ Ἰησοῦς λέγει αὐτοῖς ὅτι οὐ χρείαν ἔχουσιν οἱ ἰσχύοντες ἰατροῦ ἀλλʼ οἱ κακῶς ἔχοντες· οὐκ ἦλθον καλέσαι δικαίους ἀλλὰ ἁμαρτωλούς.
+v 2:18 | Καὶ ἦσαν οἱ μαθηταὶ Ἰωάννου καὶ οἱ Φαρισαῖοι νηστεύοντες. καὶ ἔρχονται καὶ λέγουσιν αὐτῷ· διὰ τί οἱ μαθηταὶ Ἰωάννου καὶ οἱ μαθηταὶ τῶν Φαρισαίων νηστεύουσιν, οἱ δὲ σοὶ μαθηταὶ οὐ νηστεύουσιν;
+q 28 | 2:16 τῶν ἁμαρτωλῶν | use art2:TSKS Plural | mc What is the relation between the two groups? :: *Overlapping or subset: the tax collectors are counted among the “sinners” ;; Identical: every sinner is a tax collector ;; Entirely distinct groups ;; Unrelated individuals | pts 2 2 | note One article governs both: the Pharisees lump them together. ἰδόντες is temporal.
+q 29 | 2:16 ἐσθίει#1 | tense Present | use pres:Retained in Indirect Discourse | pts 1 2 | note “When they saw that he was eating …”
+q 31 | 2:16 ἐσθίει#2 | two pres:Customary/Progressive/Iterative | pts 4 | note Customary: “Why does he (habitually) eat with them?”; progressive: “Why is he eating with them (right now)?” Here ὅτι = “why?”. Several manuscripts expand the verb (“eats and drinks”, “your teacher eats”).
+q 32 | 2:17 ἔχουσιν | tense Present | use pres:Gnomic | pts 1 1 | note A proverb: healthy people do not need a doctor.
+q 33 | 2:17 ἰσχύοντες | tense Present | use pres:Gnomic/pres:Customary | pts 1 1
+q 34 | 2:17 ἔχοντες | tense Present | use pres:Gnomic/pres:Customary | pts 1 1 | note καλέσαι is a purpose infinitive.
+q 35 | 2:18 νηστεύοντες | tense Present | use pres:Customary/pres:Progressive | pts 1 1 | note A periphrastic with ἦσαν: they were (in the habit of) fasting.
+q 36 | 2:18 ἔρχονται | tense Present | use pres:Historical | pts 1 1
+q 37 | 2:18 νηστεύουσιν#1 | tense Present | use pres:Customary | pts 1 1
+q 38 | 2:18 νηστεύουσιν#2 | tense Present | use pres:Customary | pts 1 1

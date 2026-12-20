@@ -1,0 +1,55 @@
+@lesson 9 | Middle and Passive Voice | voice
+
+@passage Matthew 16:22 | Warm-up
+v 16:22 | καὶ προσλαβόμενος αὐτὸν ὁ Πέτρος ἤρξατο ἐπιτιμᾶν αὐτῷ λέγων· ἵλεώς σοι, κύριε· οὐ μὴ ἔσται σοι τοῦτο.
+q 1 | 16:22 προσλαβόμενος | voice Middle | use voice:Indirect Middle/voice:Deponent Middle | pts 2 3 | note Peter takes Jesus aside “to himself” — the middle stresses the subject’s own involvement.
+
+@passage John 17:7 | Warm-up
+v 17:7 | νῦν ἔγνωκαν ὅτι πάντα ὅσα δέδωκάς μοι παρὰ σοῦ εἰσιν·
+q 2 | 17:7 παρὰ | pick agency: Ultimate agent | pts 3 | note παρά + genitive of a person names the ultimate source/agent: everything comes from the Father.
+
+@passage Hebrews 11:23 | Warm-up
+v 11:23 | Πίστει Μωϋσῆς γεννηθεὶς ἐκρύβη τρίμηνον ὑπὸ τῶν πατέρων αὐτοῦ, διότι εἶδον ἀστεῖον τὸ παιδίον καὶ οὐκ ἐφοβήθησαν τὸ διάταγμα τοῦ βασιλέως.
+q 3 | 11:23 Πίστει | pick agency: Impersonal means | pts 3 | note “By faith”: an impersonal dative of means.
+q 4 | 11:23 ἐκρύβη | mc What kind of passive construction is this? :: *A passive with the ultimate agent expressed (ὑπό + genitive) ;; A passive with a retained accusative object ;; A passive with an intermediate agent (διά + genitive) ;; A passive with no agent expressed | pts 3 | note τρίμηνον is an accusative of time (extent), not a retained object; the agents are the parents, ὑπὸ τῶν πατέρων.
+q 5 | 11:23 διότι | use conj:Causal | pts 3 | note “Because they saw that the child was beautiful.”
+
+@passage Philippians 1:15–30 | Syntax passage | From prison Paul rejoices that Christ is preached, whatever the motive, weighs life against death, and urges the church to stand firm together.
+v 1:15 | Τινὲς μὲν καὶ διὰ φθόνον καὶ ἔριν, τινὲς δὲ καὶ διʼ εὐδοκίαν τὸν Χριστὸν κηρύσσουσιν·
+v 1:16 | οἱ μὲν ἐξ ἀγάπης, εἰδότες ὅτι εἰς ἀπολογίαν τοῦ εὐαγγελίου κεῖμαι,
+v 1:17 | οἱ δὲ ἐξ ἐριθείας τὸν Χριστὸν καταγγέλλουσιν, οὐχ ἁγνῶς, οἰόμενοι θλῖψιν ἐγείρειν τοῖς δεσμοῖς μου.
+v 1:18 | Τί γάρ; πλὴν ὅτι παντὶ τρόπῳ, εἴτε προφάσει εἴτε ἀληθείᾳ, Χριστὸς καταγγέλλεται, καὶ ἐν τούτῳ χαίρω. Ἀλλὰ καὶ χαρήσομαι,
+v 1:19 | οἶδα γὰρ ὅτι τοῦτό μοι ἀποβήσεται εἰς σωτηρίαν διὰ τῆς ὑμῶν δεήσεως καὶ ἐπιχορηγίας τοῦ πνεύματος Ἰησοῦ Χριστοῦ
+v 1:20 | κατὰ τὴν ἀποκαραδοκίαν καὶ ἐλπίδα μου, ὅτι ἐν οὐδενὶ αἰσχυνθήσομαι ἀλλʼ ἐν πάσῃ παρρησίᾳ ὡς πάντοτε καὶ νῦν μεγαλυνθήσεται Χριστὸς ἐν τῷ σώματί μου, εἴτε διὰ ζωῆς εἴτε διὰ θανάτου.
+v 1:21 | Ἐμοὶ γὰρ τὸ ζῆν Χριστὸς καὶ τὸ ἀποθανεῖν κέρδος.
+v 1:22 | εἰ δὲ τὸ ζῆν ἐν σαρκί, τοῦτό μοι καρπὸς ἔργου, καὶ τί αἱρήσομαι οὐ γνωρίζω.
+v 1:23 | συνέχομαι δὲ ἐκ τῶν δύο, τὴν ἐπιθυμίαν ἔχων εἰς τὸ ἀναλῦσαι καὶ σὺν Χριστῷ εἶναι, πολλῷ γὰρ μᾶλλον κρεῖσσον·
+v 1:24 | τὸ δὲ ἐπιμένειν ἐν τῇ σαρκὶ ἀναγκαιότερον διʼ ὑμᾶς.
+v 1:25 | καὶ τοῦτο πεποιθὼς οἶδα ὅτι μενῶ καὶ παραμενῶ πᾶσιν ὑμῖν εἰς τὴν ὑμῶν προκοπὴν καὶ χαρὰν τῆς πίστεως,
+v 1:26 | ἵνα τὸ καύχημα ὑμῶν περισσεύῃ ἐν Χριστῷ Ἰησοῦ ἐν ἐμοὶ διὰ τῆς ἐμῆς παρουσίας πάλιν πρὸς ὑμᾶς.
+v 1:27 | Μόνον ἀξίως τοῦ εὐαγγελίου τοῦ Χριστοῦ πολιτεύεσθε, ἵνα εἴτε ἐλθὼν καὶ ἰδὼν ὑμᾶς εἴτε ἀπὼν ἀκούω τὰ περὶ ὑμῶν, ὅτι στήκετε ἐν ἑνὶ πνεύματι, μιᾷ ψυχῇ συναθλοῦντες τῇ πίστει τοῦ εὐαγγελίου
+v 1:28 | καὶ μὴ πτυρόμενοι ἐν μηδενὶ ὑπὸ τῶν ἀντικειμένων, ἥτις ἐστὶν αὐτοῖς ἔνδειξις ἀπωλείας, ὑμῶν δὲ σωτηρίας, καὶ τοῦτο ἀπὸ θεοῦ·
+v 1:29 | ὅτι ὑμῖν ἐχαρίσθη τὸ ὑπὲρ Χριστοῦ, οὐ μόνον τὸ εἰς αὐτὸν πιστεύειν ἀλλὰ καὶ τὸ ὑπὲρ αὐτοῦ πάσχειν,
+v 1:30 | τὸν αὐτὸν ἀγῶνα ἔχοντες, οἷον εἴδετε ἐν ἐμοὶ καὶ νῦν ἀκούετε ἐν ἐμοί.
+q 6 | 1:17 οἰόμενοι | voice Middle | use voice:Deponent Middle | pts 2 2 | note οἴομαι has no active form. The participle is causal. Note the chiasm in vv. 15–17: wrong motives, right motives, right motives, wrong motives. οἱ δέ is the article as a pronoun.
+q 7 | 1:18 πλὴν | use conj:Contrastive | mc Which translation fits? :: *“What then? Only that in every way … Christ is proclaimed” ;; “What then? Therefore in every way …” ;; “What then? Because in every way …” ;; “What then? Except in every way …” | pts 2 2 | note πλήν restricts: whatever else is true, this one thing matters.
+q 8 | 1:18 καταγγέλλεται | voice Passive | use voice:Simple Passive | pts 2 2
+q 9 | 1:18 χαρήσομαι | voice Passive | use voice:Deponent Passive | pts 2 2 | note A future passive form of χαίρω with active meaning: “I will rejoice”.
+q 10 | 1:19 μοι | case Dat | use dat:Interest | rel ἀποβήσεται | pts 1 2 1 | note “This will turn out for my deliverance”: advantage. τῆς ὑμῶν δεήσεως καὶ ἐπιχορηγίας is an impersonal TSKS: two distinct things joined as one channel of help.
+q 11 | 1:20 τὴν ἀποκαραδοκίαν | use art2:TSKS Impersonal | mc What is the most likely force? :: *The two nouns overlap and form one idea: “eager expectation and hope” ;; They are identical in meaning ;; They are completely separate ;; The second is a subset of the first | pts 2 2
+q 12 | 1:20 ἐν#3 | pick agency: Impersonal means | pts 2 | note Taking ἐν τῷ σώματί μου as agency, it can only be an impersonal means: Christ is magnified through Paul’s body.
+q 13 | 1:20 αἰσχυνθήσομαι | voice Passive | use voice:Simple Passive/voice:Deponent Passive | pts 2 2 | note “I will not be put to shame” (or “I will not be ashamed”).
+q 14 | 1:20 μεγαλυνθήσεται | voice Passive | use voice:Simple Passive | pts 2 2 | note The infinitives in v. 21 (τὸ ζῆν, τὸ ἀποθανεῖν) are subjects of an implied “is”.
+q 16 | 1:22 αἱρήσομαι | voice Middle | use voice:Indirect Middle | pts 2 2 | note “What I shall choose for myself.”
+q 17 | 1:23 συνέχομαι | voice Passive | use voice:Simple Passive | pts 2 2 | note “I am hard pressed, torn between the two.” ἔχων is causal; εἰς τὸ ἀναλῦσαι … εἶναι explains ἐπιθυμίαν.
+q 18 | 1:27 πολιτεύεσθε | voice Middle | use voice:Deponent Middle | pts 2 3 | note “Live as citizens worthy of the gospel.” The participles ἐλθών, ἰδών, ἀπών, with εἴτε, are conditional.
+q 19 | 1:28 πτυρόμενοι | voice Passive | use voice:Simple Passive/voice:Deponent Passive | pts 3 2 | note “Not being frightened in anything”: a participle of means with στήκετε.
+q 20 | 1:28 ἐν | pick agency: Impersonal means | pts 2
+q 21 | 1:28 ὑπὸ | pick agency: Ultimate agent | pts 2
+q 22 | 1:28 ἀντικειμένων | voice Middle | use voice:Deponent Middle | pts 2 2 | note ἀντίκειμαι: “oppose”. ἥτις is feminine by attraction to the predicate noun ἔνδειξις.
+q 23 | 1:28 αὐτοῖς | case Dat | use dat:Interest/dat:Reference | rel ἔνδειξις/ἐστὶν | pts 1 1 1 | note A sign to them — to their disadvantage.
+q 24 | 1:28 ἀπωλείας | case Gen | use gen:Objective/gen:Content/gen:Descriptive | rel ἔνδειξις | pts 1 1 1 | note A sign that points to destruction.
+q 25 | 1:28 ὑμῶν | case Gen | use gen:Objective/gen:Possessive | rel σωτηρίας | pts 1 1 1 | note “But of your salvation”: you are the ones saved.
+q 26 | 1:28 τοῦτο | mc What is the antecedent? :: *The whole idea: their opposition as a sign of destruction and your firmness as a sign of salvation ;; ἔνδειξις ;; σωτηρίας ;; θεοῦ | mc Why is it neuter? :: *It refers to a concept, not to a single noun ;; It agrees with ἔνδειξις ;; It agrees with σωτηρίας ;; Neuter is used for anything divine | pts 2 3
+q 27 | 1:28 ἀπὸ | pick agency: Ultimate agent | pts 2 | note ἀπό can mark the ultimate source or agent: “and this is from God”.
+q 28 | 1:29 ἐχαρίσθη | mc What kind of passive construction is this? :: *No agent expressed — God is the implied giver (a “divine passive”) ;; Ultimate agent expressed ;; Intermediate agent expressed ;; Passive with a retained object | pts 2 | note ὅτι is causal. τὸ ὑπὲρ Χριστοῦ is the subject, and the infinitives πιστεύειν … πάσχειν stand in apposition to it.

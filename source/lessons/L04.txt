@@ -1,0 +1,56 @@
+@lesson 4 | Accusative | acc
+
+@passage John 2:12 | Warm-up
+v 2:12 | Μετὰ τοῦτο κατέβη εἰς Καφαρναοὺμ αὐτὸς καὶ ἡ μήτηρ αὐτοῦ καὶ οἱ ἀδελφοὶ αὐτοῦ καὶ οἱ μαθηταὶ αὐτοῦ καὶ ἐκεῖ ἔμειναν οὐ πολλὰς ἡμέρας.
+q 1 | 2:12 ἡμέρας | case Acc | use acc:Measure | rel ἔμειναν | pts 1 1 1 | note How long they stayed: extent of time.
+
+@passage Luke 20:3–4 | Warm-up
+v 20:3 | ἀποκριθεὶς δὲ εἶπεν πρὸς αὐτούς· ἐρωτήσω ὑμᾶς κἀγὼ λόγον, καὶ εἴπατέ μοι·
+v 20:4 | τὸ βάπτισμα Ἰωάννου ἐξ οὐρανοῦ ἦν ἢ ἐξ ἀνθρώπων;
+q 2 | 20:3 ὑμᾶς | case Acc | use acc:Person-Thing | rel ἐρωτήσω | pts 1 1 1 | note A verb of asking takes the person asked and the thing asked.
+q 3 | 20:3 λόγον | case Acc | use acc:Person-Thing | rel ἐρωτήσω | pts 1 1 1
+
+@passage Philippians 3:1–11 | Syntax passage | Paul warns against those who trust in the flesh, lists his own credentials, and counts them all as loss for the sake of knowing Christ.
+v 3:1 | Τὸ λοιπόν, ἀδελφοί μου, χαίρετε ἐν κυρίῳ. τὰ αὐτὰ γράφειν ὑμῖν ἐμοὶ μὲν οὐκ ὀκνηρόν, ὑμῖν δὲ ἀσφαλές.
+v 3:2 | Βλέπετε τοὺς κύνας, βλέπετε τοὺς κακοὺς ἐργάτας, βλέπετε τὴν κατατομήν.
+v 3:3 | ἡμεῖς γάρ ἐσμεν ἡ περιτομή, οἱ πνεύματι θεοῦ λατρεύοντες καὶ καυχώμενοι ἐν Χριστῷ Ἰησοῦ καὶ οὐκ ἐν σαρκὶ πεποιθότες,
+v 3:4 | καίπερ ἐγὼ ἔχων πεποίθησιν καὶ ἐν σαρκί. Εἴ τις δοκεῖ ἄλλος πεποιθέναι ἐν σαρκί, ἐγὼ μᾶλλον·
+v 3:5 | περιτομῇ ὀκταήμερος, ἐκ γένους Ἰσραήλ, φυλῆς Βενιαμίν, Ἑβραῖος ἐξ Ἑβραίων, κατὰ νόμον Φαρισαῖος,
+v 3:6 | κατὰ ζῆλος διώκων τὴν ἐκκλησίαν, κατὰ δικαιοσύνην τὴν ἐν νόμῳ γενόμενος ἄμεμπτος.
+v 3:7 | Ἀλλὰ ἅτινα ἦν μοι κέρδη, ταῦτα ἥγημαι διὰ τὸν Χριστὸν ζημίαν.
+v 3:8 | ἀλλὰ μενοῦνγε καὶ ἡγοῦμαι πάντα ζημίαν εἶναι διὰ τὸ ὑπερέχον τῆς γνώσεως Χριστοῦ Ἰησοῦ τοῦ κυρίου μου, διʼ ὃν τὰ πάντα ἐζημιώθην, καὶ ἡγοῦμαι σκύβαλα, ἵνα Χριστὸν κερδήσω
+v 3:9 | καὶ εὑρεθῶ ἐν αὐτῷ, μὴ ἔχων ἐμὴν δικαιοσύνην τὴν ἐκ νόμου ἀλλὰ τὴν διὰ πίστεως Χριστοῦ, τὴν ἐκ θεοῦ δικαιοσύνην ἐπὶ τῇ πίστει,
+v 3:10 | τοῦ γνῶναι αὐτὸν καὶ τὴν δύναμιν τῆς ἀναστάσεως αὐτοῦ καὶ τὴν κοινωνίαν τῶν παθημάτων αὐτοῦ, συμμορφιζόμενος τῷ θανάτῳ αὐτοῦ,
+v 3:11 | εἴ πως καταντήσω εἰς τὴν ἐξανάστασιν τὴν ἐκ νεκρῶν.
+q 4 | 3:1 Τὸ λοιπόν | case Acc | use acc:Adverbial | rel χαίρετε | pts 1 2 1 | note “Finally” or “as for the rest”: the neuter accusative works as an adverb.
+q 5 | 3:1 τὰ αὐτὰ | case Acc | use acc:Accusative Direct Object | rel γράφειν | pts 1 2 2 | note The infinitive phrase τὰ αὐτὰ γράφειν ὑμῖν is itself the subject: “to write the same things to you is no trouble for me”.
+q 6 | 3:2 τοὺς κύνας | case Acc | use acc:Accusative Direct Object | rel Βλέπετε | pts 1 1 1 | note βλέπετε here is a warning: “look out for the dogs”.
+q 7 | 3:4 πεποίθησιν | case Acc | use acc:Accusative Direct Object | rel ἔχων | pts 1 1 1 | note The participle stands where a finite verb might be expected: “though I myself have confidence even in the flesh”.
+q 8 | 3:5 περιτομῇ | case Dat | use dat:Reference | rel ὀκταήμερος | pts 1 1 1 | note “With respect to circumcision, an eighth-day man”.
+q 9 | 3:5 κατὰ#1 | mc Which use of κατά + accusative is this? :: *Reference: with respect to ;; Distributive: each ;; Spatial: along, through ;; Purpose: for the purpose of | mc What does this do for the verse? :: *It limits each claim to its sphere: as to the law, a Pharisee; as to zeal, a persecutor; as to legal righteousness, blameless ;; It means Paul obeyed the law perfectly in every respect ;; It shows that Paul is quoting his opponents’ standards with irony ;; It marks the law as the source of Paul’s status | pts 2 2 | note The repeated κατά phrases (vv. 5–6) define the arena in which each credential holds.
+q 10 | 3:6 τὴν ἐκκλησίαν | case Acc | use acc:Accusative Direct Object | rel διώκων | pts 1 1 1
+q 11 | 3:6 δικαιοσύνην | case Acc | use acc:Prepositions | rel κατὰ | pts 1 1 1 | note The article τήν turns ἐν νόμῳ into an attributive phrase: “the righteousness that is in the law”.
+q 12 | 3:7 ταῦτα | case Acc | use acc:Object-Complement | rel ἥγημαι | pts 1 1 1 | note ταῦτα is the object; ζημίαν the complement: “these I have counted as loss”.
+q 13 | 3:7 ζημίαν | case Acc | use acc:Object-Complement | rel ἥγημαι | pts 1 1 1
+q 14 | 3:8 μενοῦνγε | mc Which gloss fits here? :: *More than that; indeed, rather ;; Therefore ;; Nevertheless ;; Only | pts 2 | note An emphatic conjunction that heightens what follows (also Rom 9:20; 10:18).
+q 15 | 3:8 πάντα | case Acc | use acc:Subject of the Infinitive | rel εἶναι | pts 1 1 1 | note With εἶναι, what was an object-complement (v. 7) becomes subject + predicate accusative of the infinitive.
+q 16 | 3:8 ζημίαν | case Acc | use acc:Predicate Accusative | rel πάντα/εἶναι | pts 1 1 1
+q 17 | 3:8 τῆς γνώσεως | mc Translate τὸ ὑπερέχον τῆς γνώσεως as an attributed genitive. :: *“The surpassing knowledge” ;; “The surpassing value that comes from knowledge” ;; “The surpassing of knowledge” ;; “Knowledge that is about surpassing things” | pts 4 | note With an attributed genitive the head noun becomes the adjective: the knowledge is surpassing.
+q 18 | 3:8 σκύβαλα | case Acc | use acc:Object-Complement | rel ἡγοῦμαι#2 | pts 1 1 2 | note The object τὰ πάντα is understood from the previous clause.
+q 19 | 3:9 Χριστοῦ | mc As an objective genitive, διὰ πίστεως Χριστοῦ means … :: *“Through faith in Christ”: Christ is the object of the believer’s faith ;; “Through Christ’s faithfulness”: Christ is the one who is faithful ;; “Through faith that comes from Christ” ;; “Through the faith that belongs to the church of Christ” | mc As a subjective genitive it means … :: “Through faith in Christ”: Christ is the object of the believer’s faith ;; *“Through Christ’s faithfulness”: the basis is Christ’s own obedience, and the believer’s faith is mentioned in ἐπὶ τῇ πίστει ;; “Through faith about Christ” ;; “Through faith, which is Christ” | pts 3 3 | note A long-running debate. The objective reading stresses the believer’s trust; the subjective reading grounds righteousness in Christ’s own faithfulness, with ἐπὶ τῇ πίστει then supplying the human response.
+q 20 | 3:10 αὐτὸν | case Acc | use acc:Accusative Direct Object | rel γνῶναι | pts 1 1 1 | note τοῦ γνῶναι: articular infinitive of purpose.
+q 21 | 3:10 κοινωνίαν | case Acc | use acc:Accusative Direct Object | rel γνῶναι | pts 1 1 1 | note συμμορφιζόμενος is a participle of means: “by being conformed to his death”.
+
+@passage Philippians 1:9–13 | Syntax passage | Paul prays that the Philippians’ love will grow in discernment, then reports that his imprisonment has advanced the gospel.
+v 1:9 | Καὶ τοῦτο προσεύχομαι, ἵνα ἡ ἀγάπη ὑμῶν ἔτι μᾶλλον καὶ μᾶλλον περισσεύῃ ἐν ἐπιγνώσει καὶ πάσῃ αἰσθήσει
+v 1:10 | εἰς τὸ δοκιμάζειν ὑμᾶς τὰ διαφέροντα, ἵνα ἦτε εἰλικρινεῖς καὶ ἀπρόσκοποι εἰς ἡμέραν Χριστοῦ,
+v 1:11 | πεπληρωμένοι καρπὸν δικαιοσύνης τὸν διὰ Ἰησοῦ Χριστοῦ εἰς δόξαν καὶ ἔπαινον θεοῦ.
+v 1:12 | Γινώσκειν δὲ ὑμᾶς βούλομαι, ἀδελφοί, ὅτι τὰ κατʼ ἐμὲ μᾶλλον εἰς προκοπὴν τοῦ εὐαγγελίου ἐλήλυθεν,
+v 1:13 | ὥστε τοὺς δεσμούς μου φανεροὺς ἐν Χριστῷ γενέσθαι ἐν ὅλῳ τῷ πραιτωρίῳ καὶ τοῖς λοιποῖς πᾶσιν,
+q 22 | 1:9 ἵνα | use subj:Substantival | rel τοῦτο | pts 3 2 | note The ἵνα clause gives the content of τοῦτο — what Paul prays — in apposition to it.
+q 23 | 1:10 ὑμᾶς | case Acc | use acc:Subject of the Infinitive | rel δοκιμάζειν | mc How can you tell it is the subject and not the object of δοκιμάζειν? :: *With two accusatives, the person (and pronoun) is the natural agent; τὰ διαφέροντα is what gets tested ;; The subject always comes first ;; The object of an infinitive is always articular ;; Only plurals can be subjects of infinitives | pts 1 1 1 4 | note εἰς τὸ δοκιμάζειν expresses purpose (or result).
+q 24 | 1:10 τὰ διαφέροντα | case Acc | use acc:Accusative Direct Object | rel δοκιμάζειν | pts 1 1 1 | note “The things that really matter.”
+q 25 | 1:11 καρπὸν | case Acc | use acc:Retained Object/acc:Respect | rel πεπληρωμένοι | mc If the variant genitive καρπῶν were read, what would its use be? :: *Genitive of content (“filled with fruits”) ;; Partitive genitive ;; Genitive of separation ;; Subjective genitive | pts 1 1 1 2 | note A passive verb of filling keeps an accusative of the thing (retained object). πεπληρωμένοι is adverbial, probably causal or instrumental.
+q 26 | 1:12 ὅτι | use conj:Content | rel Γινώσκειν | pts 2 1 | note ὅτι gives the content of what Paul wants them to know (indirect discourse). τὰ κατʼ ἐμέ, “my circumstances”, is the subject of ἐλήλυθεν.
+q 27 | 1:13 τοὺς δεσμούς | case Acc | use acc:Subject of the Infinitive | rel γενέσθαι | pts 1 1 1 | note ὥστε + infinitive: result.
+q 28 | 1:13 φανεροὺς | case Acc | use acc:Predicate Accusative | rel δεσμούς/γενέσθαι | pts 1 1 1 | note “So that my chains became known [as being] in Christ.”

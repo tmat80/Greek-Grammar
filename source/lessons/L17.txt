@@ -1,0 +1,72 @@
+@lesson 17 | Infinitive | inf
+
+@passage Romans 15:13 | Warm-up
+v 15:13 | Ὁ δὲ θεὸς τῆς ἐλπίδος πληρώσαι ὑμᾶς πάσης χαρᾶς καὶ εἰρήνης ἐν τῷ πιστεύειν, εἰς τὸ περισσεύειν ὑμᾶς ἐν τῇ ἐλπίδι ἐν δυνάμει πνεύματος ἁγίου.
+q 1 | 15:13 πιστεύειν | pick infs: Articular infinitive after a preposition | use inf:Contemporaneous | rel πληρώσαι | pts 1 1 1 | note “As you believe.” πληρώσαι looks like an infinitive but is an aorist optative: “May the God of hope fill you …”.
+q 2 | 15:13 περισσεύειν | pick infs: Articular infinitive after a preposition | use inf:Purpose/inf:Result | rel πληρώσαι | pts 1 1 1 | note εἰς τό + infinitive: “so that you may abound in hope”.
+
+@passage John 8:58 | Warm-up
+v 8:58 | εἶπεν αὐτοῖς Ἰησοῦς· ἀμὴν ἀμὴν λέγω ὑμῖν, πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί.
+q 3 | 8:58 γενέσθαι | pick infs: πρίν | use inf:Subsequent | rel εἰμί | pts 1 1 1 | note The infinitive’s action comes after the main verb: “before Abraham came to be, I am”.
+
+@passage Mark 1:14 | Warm-up
+v 1:14 | Μετὰ δὲ τὸ παραδοθῆναι τὸν Ἰωάννην ἦλθεν ὁ Ἰησοῦς εἰς τὴν Γαλιλαίαν κηρύσσων τὸ εὐαγγέλιον τοῦ θεοῦ
+q 4 | 1:14 παραδοθῆναι | pick infs: Articular infinitive after a preposition | use inf:Antecedent | rel ἦλθεν | pts 1 1 1 | note μετὰ τό: “after John was arrested”.
+
+@passage 1 Peter 3:10 | Warm-up
+v 3:10 | ὁ γὰρ θέλων ζωὴν ἀγαπᾶν καὶ ἰδεῖν ἡμέρας ἀγαθὰς παυσάτω τὴν γλῶσσαν ἀπὸ κακοῦ καὶ χείλη τοῦ μὴ λαλῆσαι δόλον,
+q 5 | 3:10 ἀγαπᾶν | pick infs: Anarthrous | use inf:Complementary | rel θέλων | pts 1 1 1
+q 6 | 3:10 ἰδεῖν | pick infs: Anarthrous | use inf:Complementary | rel θέλων | pts 1 1 1
+q 7 | 3:10 λαλῆσαι | pick infs: τοῦ + infinitive | use inf:Purpose/inf:Result | rel παυσάτω | pts 1 1 1 | note Neither grammar classifies this use exactly: after a verb of hindering, τοῦ μή gives the thing prevented — “keep his lips from speaking deceit”. Taken as purpose or result, it is close enough.
+
+@passage Matthew 3:13 | Warm-up
+v 3:13 | Τότε παραγίνεται ὁ Ἰησοῦς ἀπὸ τῆς Γαλιλαίας ἐπὶ τὸν Ἰορδάνην πρὸς τὸν Ἰωάννην τοῦ βαπτισθῆναι ὑπʼ αὐτοῦ.
+q 8 | 3:13 βαπτισθῆναι | pick infs: τοῦ + infinitive | use inf:Purpose | rel παραγίνεται | pts 1 1 1
+
+@passage Matthew 4:1 | Warm-up
+v 4:1 | Τότε ὁ Ἰησοῦς ἀνήχθη εἰς τὴν ἔρημον ὑπὸ τοῦ πνεύματος πειρασθῆναι ὑπὸ τοῦ διαβόλου.
+q 9 | 4:1 πειρασθῆναι | pick infs: Anarthrous | use inf:Purpose | rel ἀνήχθη | pts 1 1 1 | note A simple infinitive after a verb of motion.
+
+@passage Mark 4:1–6 | Syntax passage | Jesus teaches by the sea and begins the parable of the sower.
+v 4:1 | Καὶ πάλιν ἤρξατο διδάσκειν παρὰ τὴν θάλασσαν. καὶ συνάγεται πρὸς αὐτὸν ὄχλος πλεῖστος, ὥστε αὐτὸν εἰς πλοῖον ἐμβάντα καθῆσθαι ἐν τῇ θαλάσσῃ, καὶ πᾶς ὁ ὄχλος πρὸς τὴν θάλασσαν ἐπὶ τῆς γῆς ἦσαν.
+v 4:2 | καὶ ἐδίδασκεν αὐτοὺς ἐν παραβολαῖς πολλὰ καὶ ἔλεγεν αὐτοῖς ἐν τῇ διδαχῇ αὐτοῦ·
+v 4:3 | ἀκούετε. ἰδοὺ ἐξῆλθεν ὁ σπείρων σπεῖραι.
+v 4:4 | καὶ ἐγένετο ἐν τῷ σπείρειν ὃ μὲν ἔπεσεν παρὰ τὴν ὁδόν, καὶ ἦλθεν τὰ πετεινὰ καὶ κατέφαγεν αὐτό.
+v 4:5 | καὶ ἄλλο ἔπεσεν ἐπὶ τὸ πετρῶδες ὅπου οὐκ εἶχεν γῆν πολλήν, καὶ εὐθὺς ἐξανέτειλεν διὰ τὸ μὴ ἔχειν βάθος γῆς·
+v 4:6 | καὶ ὅτε ἀνέτειλεν ὁ ἥλιος ἐκαυματίσθη καὶ διὰ τὸ μὴ ἔχειν ῥίζαν ἐξηράνθη.
+q 10 | 4:1 διδάσκειν | pick infs: Anarthrous | use inf:Complementary | rel ἤρξατο | pts 1 1 1
+q 11 | 4:1 πλεῖστος | pick pos: Fourth attributive | use adj:Superlative for Elative | pts 1 1 | note “A very large crowd.”
+q 12 | 4:1 καθῆσθαι | pick infs: ὥστε | use inf:Result | rel συνάγεται | pts 1 1 1 | note “So that he got into a boat and sat on the sea.”
+q 13 | 4:2 ἐδίδασκεν | tense Imperfect | use impf:Progressive/impf:Iterative | pts 1 1
+q 14 | 4:3 ὁ | use art:Generic/art:Simple Identification | pts 2 | note In a parable, “the sower” is a type figure.
+q 15 | 4:3 σπεῖραι | pick infs: Anarthrous | use inf:Purpose | rel ἐξῆλθεν | pts 1 1 1
+q 16 | 4:4 σπείρειν | pick infs: Articular infinitive after a preposition | use inf:Contemporaneous | rel ἐγένετο | pts 1 1 1 | note ἐν τῷ + infinitive: “as he sowed”.
+q 17 | 4:4 αὐτό | mc What is the antecedent? :: *ὅ — the seed that fell by the road ;; τὴν ὁδόν ;; τὰ πετεινά ;; ὁ σπείρων | pts 3
+q 18 | 4:5 ἔχειν | pick infs: Articular infinitive after a preposition | use inf:Causal | rel ἐξανέτειλεν | pts 1 1 1 | note διὰ τό + infinitive: “because it had no depth of soil”.
+q 19 | 4:6 ἔχειν | pick infs: Articular infinitive after a preposition | use inf:Causal | rel ἐξηράνθη | pts 1 1 1
+
+@passage 1 Thessalonians 4:1–9 | Syntax passage | Paul urges the Thessalonians to live in holiness and brotherly love.
+v 4:1 | Λοιπὸν οὖν, ἀδελφοί, ἐρωτῶμεν ὑμᾶς καὶ παρακαλοῦμεν ἐν κυρίῳ Ἰησοῦ, ἵνα καθὼς παρελάβετε παρʼ ἡμῶν τὸ πῶς δεῖ ὑμᾶς περιπατεῖν καὶ ἀρέσκειν θεῷ, καθὼς καὶ περιπατεῖτε, ἵνα περισσεύητε μᾶλλον.
+v 4:2 | οἴδατε γὰρ τίνας παραγγελίας ἐδώκαμεν ὑμῖν διὰ τοῦ κυρίου Ἰησοῦ.
+v 4:3 | Τοῦτο γάρ ἐστιν θέλημα τοῦ θεοῦ, ὁ ἁγιασμὸς ὑμῶν, ἀπέχεσθαι ὑμᾶς ἀπὸ τῆς πορνείας,
+v 4:4 | εἰδέναι ἕκαστον ὑμῶν τὸ ἑαυτοῦ σκεῦος κτᾶσθαι ἐν ἁγιασμῷ καὶ τιμῇ,
+v 4:5 | μὴ ἐν πάθει ἐπιθυμίας καθάπερ καὶ τὰ ἔθνη τὰ μὴ εἰδότα τὸν θεόν,
+v 4:6 | τὸ μὴ ὑπερβαίνειν καὶ πλεονεκτεῖν ἐν τῷ πράγματι τὸν ἀδελφὸν αὐτοῦ, διότι ἔκδικος κύριος περὶ πάντων τούτων, καθὼς καὶ προείπαμεν ὑμῖν καὶ διεμαρτυράμεθα.
+v 4:7 | οὐ γὰρ ἐκάλεσεν ἡμᾶς ὁ θεὸς ἐπὶ ἀκαθαρσίᾳ ἀλλʼ ἐν ἁγιασμῷ.
+v 4:8 | τοιγαροῦν ὁ ἀθετῶν οὐκ ἄνθρωπον ἀθετεῖ ἀλλὰ τὸν θεὸν τὸν καὶ διδόντα τὸ πνεῦμα αὐτοῦ τὸ ἅγιον εἰς ὑμᾶς.
+v 4:9 | Περὶ δὲ τῆς φιλαδελφίας οὐ χρείαν ἔχετε γράφειν ὑμῖν, αὐτοὶ γὰρ ὑμεῖς θεοδίδακτοί ἐστε εἰς τὸ ἀγαπᾶν ἀλλήλους,
+q 20 | 4:1 περιπατεῖν | pick infs: Anarthrous | use inf:Subject/inf:Complementary | rel δεῖ | pts 1 1 1 | note With impersonal δεῖ the infinitive is technically the subject: “to walk … is necessary”.
+q 21 | 4:1 ἀρέσκειν | pick infs: Anarthrous | use inf:Subject/inf:Complementary | rel δεῖ | pts 1 1 1
+q 22 | 4:2 γὰρ | use conj:Explanatory | mc What does it refer back to? :: *v. 1: what they received from Paul about how to walk and please God ;; v. 3: God’s will ;; The greeting in 1:1 ;; Nothing specific | pts 2 2
+q 23 | 4:3 γάρ | use conj:Explanatory | mc What does it refer back to? :: *παραγγελίας in v. 2: the instructions are now spelled out ;; περισσεύητε in v. 1 ;; κυρίου in v. 2 ;; ἐκάλεσεν in v. 7 | pts 2 1
+q 24 | 4:3 ἀπέχεσθαι | pick infs: Anarthrous | use inf:Appositional | rel ἁγιασμὸς/θέλημα/Τοῦτο | pts 1 1 1 | note The infinitive spells out God’s will, your sanctification: “namely, that you abstain …”.
+q 25 | 4:4 εἰδέναι | pick infs: Anarthrous | use inf:Appositional | rel 4:3 ἁγιασμὸς/4:3 θέλημα/4:3 Τοῦτο | pts 1 1 1
+q 26 | 4:4 σκεῦος | mc BDAG lists two main interpretations of σκεῦος here. Which pair is it? :: *“His own body” (self-control) or “his own wife” (acquire a wife) ;; “His own house” or “his own money” ;; “His own tools” or “his own trade” ;; “His own soul” or “his own conscience” | pts 2
+q 27 | 4:4 κτᾶσθαι | pick infs: Anarthrous | use inf:Complementary/inf:Indirect Discourse | pts 1 1 | note εἰδέναι here means “know how to”, and κτᾶσθαι completes it.
+q 28 | 4:6 ὑπερβαίνειν | pick infs: Articular infinitive alone | use inf:Appositional/inf:Purpose/inf:Result | rel 4:3 ἁγιασμὸς/4:3 θέλημα | pts 1 1 1 | note Another explanation of God’s will — or the aim of the preceding instructions.
+q 29 | 4:6 πλεονεκτεῖν | pick infs: Articular infinitive alone | use inf:Appositional/inf:Purpose/inf:Result | rel 4:3 ἁγιασμὸς/4:3 θέλημα | pts 1 1 1
+q 30 | 4:7 ἐπὶ | mc What explains the imbalance between ἐπί and ἐν? :: *ἐπί + dative gives purpose (“for impurity”), while ἐν gives the sphere or state (“in holiness”) — God did not call us for impurity but into a life of holiness ;; Both mean exactly the same thing ;; ἐν marks agency ;; ἐπί marks time | pts 3
+q 31 | 4:8 τοιγαροῦν | use conj:Inferential | mc What does it refer back to? :: *The instructions and warnings of vv. 3–7 ;; Only the greeting ;; v. 9 ;; The Gentiles in v. 5 | pts 2 2 | note A strong “therefore”.
+q 32 | 4:9 γράφειν | pick infs: Anarthrous | use inf:Epexegetical | rel χρείαν | pts 1 1 1 | note “You have no need [for anyone] to write to you.” The subject of the infinitive is implied.
+q 33 | 4:9 αὐτοὶ | use pro:Intensive | rel ὑμεῖς | pts 1 2 | note “You yourselves are taught by God.”
+q 34 | 4:9 ἀγαπᾶν | pick infs: Articular infinitive after a preposition | use inf:Purpose/inf:Result/inf:Epexegetical | rel θεοδίδακτοί | pts 1 1 1 | note “Taught by God to love one another.”

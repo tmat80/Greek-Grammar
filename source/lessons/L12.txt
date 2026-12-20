@@ -1,0 +1,52 @@
+@lesson 12 | Optative and Imperative Moods | impv vol
+
+@passage James 4:7–8 | Warm-up
+v 4:7 | ὑποτάγητε οὖν τῷ θεῷ, ἀντίστητε δὲ τῷ διαβόλῳ καὶ φεύξεται ἀφʼ ὑμῶν,
+v 4:8 | ἐγγίσατε τῷ θεῷ καὶ ἐγγιεῖ ὑμῖν. καθαρίσατε χεῖρας, ἁμαρτωλοί, καὶ ἁγνίσατε καρδίας, δίψυχοι.
+q 1 | 4:7 ὑποτάγητε | mood Imperative | use impv:Command | pts 2 2
+q 2 | 4:7 ἀντίστητε | mood Imperative | use impv:Conditional Imperative | pts 1 2 | note Imperative + καί + future: “resist the devil, and [if you do] he will flee”.
+q 3 | 4:8 ἐγγίσατε | mood Imperative | use impv:Conditional Imperative | pts 2 2
+q 4 | 4:8 ἐγγιεῖ | mood Indicative | use ind:Declarative Indicative | pts 2 2 | note A predictive future in the apodosis.
+q 5 | 4:8 καθαρίσατε | mood Imperative | use impv:Command | pts 1 2
+q 6 | 4:8 ἁμαρτωλοί | case Voc | use voc:Simple Address | rel none | pts 1 2 1
+q 7 | 4:8 ἁγνίσατε | mood Imperative | use impv:Command | pts 1 2
+
+@passage Matthew 14:27–30 | Syntax passage | Jesus walks on the water; Peter tries to join him.
+v 14:27 | εὐθὺς δὲ ἐλάλησεν ὁ Ἰησοῦς αὐτοῖς λέγων· θαρσεῖτε, ἐγώ εἰμι· μὴ φοβεῖσθε.
+v 14:28 | ἀποκριθεὶς δὲ αὐτῷ ὁ Πέτρος εἶπεν· κύριε, εἰ σὺ εἶ, κέλευσόν με ἐλθεῖν πρός σε ἐπὶ τὰ ὕδατα.
+v 14:29 | ὁ δὲ εἶπεν· ἐλθέ. καὶ καταβὰς ἀπὸ τοῦ πλοίου ὁ Πέτρος περιεπάτησεν ἐπὶ τὰ ὕδατα καὶ ἦλθεν πρὸς τὸν Ἰησοῦν.
+v 14:30 | βλέπων δὲ τὸν ἄνεμον ἰσχυρὸν ἐφοβήθη, καὶ ἀρξάμενος καταποντίζεσθαι ἔκραξεν λέγων· κύριε, σῶσόν με.
+q 8 | 14:27 θαρσεῖτε | mood Imperative | use impv:Command | pts 1 2
+q 9 | 14:27 φοβεῖσθε | mood Imperative | use impv:Prohibition | pts 2 2 | note μή + present imperative — they were already terrified: “stop being afraid”.
+q 10 | 14:28 κέλευσόν | mood Imperative | use impv:Request | pts 1 2 | note Peter to his Lord. ἀποκριθείς is redundant; ἐλθεῖν is an infinitive of indirect discourse after κέλευσον.
+q 11 | 14:29 ὁ#1 | use art:Personal Pronoun | mc What clues show this? :: *A nominative article + δέ with no noun, followed by a verb, marking a change of speaker ;; It is followed by a participle ;; It agrees with Πέτρος ;; It comes at the end of the clause | pts 2 2 | note “And he said, ‘Come.’”
+q 12 | 14:29 ἐλθέ | mood Imperative | use impv:Command | pts 1 2 | note καταβάς is attendant circumstance; περιεπάτησεν is probably ingressive and ἦλθεν consummative.
+q 13 | 14:30 ἰσχυρὸν | pick pos: Second predicate | rel ἄνεμον | mc Which translation brings out the syntax? :: *“When he saw that the wind was strong” ;; “When he saw the strong wind” ;; “When he strongly saw the wind” ;; “When the strong one saw the wind” | pts 2 1 3 | note Article–noun–adjective is predicate position, so an implied “was” is part of what he saw. Some manuscripts omit ἰσχυρόν.
+q 14 | 14:30 σῶσόν | mood Imperative | use impv:Request | pts 1 2 | note A cry for help to a superior. ἀρξάμενος is temporal; καταποντίζεσθαι completes it.
+
+@passage Romans 11:9–12 | Syntax passage | Israel’s stumbling is not final: through it salvation comes to the Gentiles.
+v 11:9 | καὶ Δαυὶδ λέγει· γενηθήτω ἡ τράπεζα αὐτῶν εἰς παγίδα καὶ εἰς θήραν καὶ εἰς σκάνδαλον καὶ εἰς ἀνταπόδομα αὐτοῖς,
+v 11:10 | σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν τοῦ μὴ βλέπειν καὶ τὸν νῶτον αὐτῶν διὰ παντὸς σύγκαμψον.
+v 11:11 | Λέγω οὖν, μὴ ἔπταισαν ἵνα πέσωσιν; μὴ γένοιτο· ἀλλὰ τῷ αὐτῶν παραπτώματι ἡ σωτηρία τοῖς ἔθνεσιν εἰς τὸ παραζηλῶσαι αὐτούς.
+v 11:12 | εἰ δὲ τὸ παράπτωμα αὐτῶν πλοῦτος κόσμου καὶ τὸ ἥττημα αὐτῶν πλοῦτος ἐθνῶν, πόσῳ μᾶλλον τὸ πλήρωμα αὐτῶν.
+q 15 | 11:9 γενηθήτω | mc How is the imperative used in Ps 69 (LXX 68)? :: *As an imprecation: the psalmist asks God to bring judgment on his enemies ;; As a command to the enemies ;; As a conditional imperative ;; As a polite permission | mc How does Paul use it? :: *As Scripture describing what has in fact happened to unbelieving Israel ;; As his own curse on Israel ;; As a command to the church ;; As a prayer for Israel’s blessing | pts 2 2
+q 16 | 11:10 σκοτισθήτωσαν | mood Imperative | use impv:Request/impv:Command | pts 1 2 | note τοῦ μὴ βλέπειν expresses result.
+q 17 | 11:10 σύγκαμψον | mood Imperative | use impv:Request/impv:Command | pts 1 2
+q 18 | 11:10 σύγκαμψον | voice Active | use voice:Simple Active | pts 1 2
+q 19 | 11:11 ἵνα | use subj:Purpose-Result/subj:Purpose ἵνα Clause | pts 3 | note “They did not stumble so as to fall, did they?” μή expects “no”.
+q 20 | 11:11 γένοιτο | mood Optative | use impv:Voluntative | pts 2 2 | note μὴ γένοιτο: “Certainly not!” εἰς τὸ παραζηλῶσαι is purpose (or result).
+q 21 | 11:12 πόσῳ | mc What type of pronoun is this? :: *Interrogative (here exclamatory): “how much more!” ;; Relative ;; Indefinite ;; Demonstrative | mc What is the basic difference between πόσος and ποῖος? :: *πόσος asks “how much / how great?” (quantity); ποῖος asks “what kind?” (quality) ;; πόσος is plural, ποῖος singular ;; πόσος is only used of people ;; There is no difference | pts 2 2
+
+@passage Matthew 8:21–27 | Syntax passage | The cost of following Jesus, and the calming of the storm.
+v 8:21 | ἕτερος δὲ τῶν μαθητῶν εἶπεν αὐτῷ· κύριε, ἐπίτρεψόν μοι πρῶτον ἀπελθεῖν καὶ θάψαι τὸν πατέρα μου.
+v 8:22 | ὁ δὲ Ἰησοῦς λέγει αὐτῷ· ἀκολούθει μοι καὶ ἄφες τοὺς νεκροὺς θάψαι τοὺς ἑαυτῶν νεκρούς.
+v 8:23 | Καὶ ἐμβάντι αὐτῷ εἰς τὸ πλοῖον ἠκολούθησαν αὐτῷ οἱ μαθηταὶ αὐτοῦ.
+v 8:24 | καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο ἐν τῇ θαλάσσῃ, ὥστε τὸ πλοῖον καλύπτεσθαι ὑπὸ τῶν κυμάτων, αὐτὸς δὲ ἐκάθευδεν.
+v 8:25 | καὶ προσελθόντες ἤγειραν αὐτὸν λέγοντες· κύριε, σῶσον, ἀπολλύμεθα.
+v 8:26 | καὶ λέγει αὐτοῖς· τί δειλοί ἐστε, ὀλιγόπιστοι; τότε ἐγερθεὶς ἐπετίμησεν τοῖς ἀνέμοις καὶ τῇ θαλάσσῃ, καὶ ἐγένετο γαλήνη μεγάλη.
+v 8:27 | οἱ δὲ ἄνθρωποι ἐθαύμασαν λέγοντες· ποταπός ἐστιν οὗτος ὅτι καὶ οἱ ἄνεμοι καὶ ἡ θάλασσα αὐτῷ ὑπακούουσιν;
+q 22 | 8:21 ἐπίτρεψόν | mood Imperative | use impv:Request | pts 1 2 | note ἀπελθεῖν completes ἐπίτρεψον. Many later manuscripts add αὐτοῦ after μαθητῶν.
+q 23 | 8:22 ἀκολούθει | mood Imperative | use impv:Command | pts 2 2 | note A present imperative: begin and keep following.
+q 24 | 8:22 ἄφες | mood Imperative | use impv:Command | pts 3 3 | note A hard saying: leave the (spiritually) dead to bury their own dead.
+q 25 | 8:25 σῶσον | mood Imperative | use impv:Request | pts 2 2 | note προσελθόντες is attendant circumstance; ἐμβάντι (v. 23) is temporal; ὥστε + infinitive (v. 24) gives result.
+q 26 | 8:25 ἀπολλύμεθα | voice Middle | use voice:Deponent Middle/voice:Indirect Middle | pts 3 3 | note ἀπόλλυμαι in the middle means “perish”: an intransitive sense, not “destroy ourselves”. A present that is all but futuristic: “we are about to die”. ἐγερθείς (v. 26) is attendant circumstance.

@@ -1,0 +1,51 @@
+@lesson 18 | Participle (Part I) | ptc
+
+@passage Matthew 26:20–22 | Warm-up
+v 26:20 | Ὀψίας δὲ γενομένης ἀνέκειτο μετὰ τῶν δώδεκα.
+v 26:21 | καὶ ἐσθιόντων αὐτῶν εἶπεν· ἀμὴν λέγω ὑμῖν ὅτι εἷς ἐξ ὑμῶν παραδώσει με.
+v 26:22 | καὶ λυπούμενοι σφόδρα ἤρξαντο λέγειν αὐτῷ εἷς ἕκαστος· μήτι ἐγώ εἰμι, κύριε;
+q 1 | 26:20 γενομένης | mood Participle | use ptc:Genitive Absolute | rel ἀνέκειτο | pts 1 2 1 | note “When evening came” — temporal in force.
+q 2 | 26:21 ἐσθιόντων | mood Participle | use ptc:Genitive Absolute | rel εἶπεν | pts 1 2 1 | note “While they were eating.”
+q 3 | 26:22 λυπούμενοι | mood Participle | use ptc:Manner/ptc:Causal | rel ἤρξαντο | pts 1 2 1 | note “Deeply grieved, they began to say …”
+
+@passage Philippians 2:6–11 | Syntax passage | The Christ hymn again, now with an eye on its participles.
+v 2:6 | ὃς ἐν μορφῇ θεοῦ ὑπάρχων οὐχ ἁρπαγμὸν ἡγήσατο τὸ εἶναι ἴσα θεῷ,
+v 2:7 | ἀλλʼ ἑαυτὸν ἐκένωσεν μορφὴν δούλου λαβών, ἐν ὁμοιώματι ἀνθρώπων γενόμενος· καὶ σχήματι εὑρεθεὶς ὡς ἄνθρωπος
+v 2:8 | ἐταπείνωσεν ἑαυτὸν γενόμενος ὑπήκοος μέχρι θανάτου, θανάτου δὲ σταυροῦ.
+v 2:9 | διὸ καὶ ὁ θεὸς αὐτὸν ὑπερύψωσεν καὶ ἐχαρίσατο αὐτῷ τὸ ὄνομα τὸ ὑπὲρ πᾶν ὄνομα,
+v 2:10 | ἵνα ἐν τῷ ὀνόματι Ἰησοῦ πᾶν γόνυ κάμψῃ ἐπουρανίων καὶ ἐπιγείων καὶ καταχθονίων
+v 2:11 | καὶ πᾶσα γλῶσσα ἐξομολογήσηται ὅτι κύριος Ἰησοῦς Χριστὸς εἰς δόξαν θεοῦ πατρός.
+q 4 | 2:6 ὑπάρχων | mood Participle | use ptc:Concessive/ptc:Causal | rel ἡγήσατο | pts 1 2 1 | note “Although he existed in the form of God” (or, some argue, “because he existed …”).
+q 5 | 2:7 ἀλλʼ | mc What two elements does ἀλλά contrast? :: *Not regarding equality with God as something to exploit (v. 6) — but emptying himself (v. 7) ;; The form of God and the form of a slave ;; Humans and God ;; Exaltation and humiliation | pts 4
+q 6 | 2:7 λαβών | mood Participle | use ptc:Means | rel ἐκένωσεν | pts 1 2 1 | note “He emptied himself by taking the form of a slave”: the emptying is an addition, not a subtraction.
+q 7 | 2:7 γενόμενος | mood Participle | use ptc:Means | rel ἐκένωσεν | pts 1 2 1
+q 8 | 2:7 εὑρεθεὶς | mood Participle | use ptc:Temporal/ptc:Means | rel 2:8 ἐταπείνωσεν | pts 1 2 1 | note “Being found in appearance as a man, he humbled himself.”
+q 9 | 2:8 γενόμενος | mood Participle | use ptc:Means | rel ἐταπείνωσεν | pts 1 2 1 | note “He humbled himself by becoming obedient.”
+q 10 | 2:8 μέχρι | mc How does BDAG take μέχρι here? :: *Degree or measure: “to the point of (death)” ;; Spatial: “as far as (a place)” ;; Temporal: “until (the time of)” ;; Purpose: “for the sake of” | pts 2
+q 11 | 2:9 διὸ | use conj:Inferential | mc What does it refer back to? :: *Christ’s self-humbling and obedience to death in vv. 6–8 ;; The greeting of the letter ;; The name above every name ;; Paul’s own sufferings | pts 2 2
+q 12 | 2:9 τὸ#2 | pick struct: Function marker: marks an attributive (adjectival) position | rel ὄνομα#1 | pts 2 2
+q 13 | 2:11 κύριος | case Nom | use nom:Predicate Nominative | rel Ἰησοῦς | pts 1 2 1 | note “That Jesus Christ is Lord”: with ἐστίν implied, κύριος is the predicate, placed first for emphasis.
+
+@passage Ephesians 2:1–10 | Syntax passage | Dead in sins, made alive with Christ: salvation by grace through faith.
+v 2:1 | Καὶ ὑμᾶς ὄντας νεκροὺς τοῖς παραπτώμασιν καὶ ταῖς ἁμαρτίαις ὑμῶν,
+v 2:2 | ἐν αἷς ποτε περιεπατήσατε κατὰ τὸν αἰῶνα τοῦ κόσμου τούτου, κατὰ τὸν ἄρχοντα τῆς ἐξουσίας τοῦ ἀέρος, τοῦ πνεύματος τοῦ νῦν ἐνεργοῦντος ἐν τοῖς υἱοῖς τῆς ἀπειθείας·
+v 2:3 | ἐν οἷς καὶ ἡμεῖς πάντες ἀνεστράφημέν ποτε ἐν ταῖς ἐπιθυμίαις τῆς σαρκὸς ἡμῶν ποιοῦντες τὰ θελήματα τῆς σαρκὸς καὶ τῶν διανοιῶν, καὶ ἤμεθα τέκνα φύσει ὀργῆς ὡς καὶ οἱ λοιποί·
+v 2:4 | ὁ δὲ θεὸς πλούσιος ὢν ἐν ἐλέει, διὰ τὴν πολλὴν ἀγάπην αὐτοῦ ἣν ἠγάπησεν ἡμᾶς,
+v 2:5 | καὶ ὄντας ἡμᾶς νεκροὺς τοῖς παραπτώμασιν συνεζωοποίησεν τῷ Χριστῷ, — χάριτί ἐστε σεσῳσμένοι —
+v 2:6 | καὶ συνήγειρεν καὶ συνεκάθισεν ἐν τοῖς ἐπουρανίοις ἐν Χριστῷ Ἰησοῦ,
+v 2:7 | ἵνα ἐνδείξηται ἐν τοῖς αἰῶσιν τοῖς ἐπερχομένοις τὸ ὑπερβάλλον πλοῦτος τῆς χάριτος αὐτοῦ ἐν χρηστότητι ἐφʼ ἡμᾶς ἐν Χριστῷ Ἰησοῦ.
+v 2:8 | Τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως· καὶ τοῦτο οὐκ ἐξ ὑμῶν, θεοῦ τὸ δῶρον·
+v 2:9 | οὐκ ἐξ ἔργων, ἵνα μή τις καυχήσηται.
+v 2:10 | αὐτοῦ γάρ ἐσμεν ποίημα, κτισθέντες ἐν Χριστῷ Ἰησοῦ ἐπὶ ἔργοις ἀγαθοῖς οἷς προητοίμασεν ὁ θεός, ἵνα ἐν αὐτοῖς περιπατήσωμεν.
+q 14 | 2:1 ὄντας | mood Participle | use ptc:Concessive/ptc:Temporal/ptc:Causal/ptc:Adjectival | rel ὑμᾶς | pts 1 2 1 | note The sentence breaks off and resumes in v. 5 (ὄντας ἡμᾶς νεκρούς … συνεζωοποίησεν). “Even when you were dead.”
+q 15 | 2:2 ἐνεργοῦντος | mood Participle | use ptc:Adjectival | rel πνεύματος | pts 1 2 1 | note “The spirit that is now at work.”
+q 16 | 2:3 οἷς | mc What is the antecedent of αἷς (v. 2)? :: *παραπτώμασιν καὶ ταῖς ἁμαρτίαις (v. 1) ;; υἱοῖς (v. 2) ;; ἐπιθυμίαις (v. 3) ;; αἰῶνα (v. 2) | mc What is the antecedent of οἷς (v. 3)? :: *τοῖς υἱοῖς τῆς ἀπειθείας (v. 2) ;; παραπτώμασιν (v. 1) ;; ἐπιθυμίαις (v. 3) ;; θελήματα (v. 3) | pts 2 2 | note “In which (sins) you once walked … among whom (the sons of disobedience) we too once lived.”
+q 17 | 2:3 ποιοῦντες | two ptc:Means/Manner/Result/Temporal | pts 4 | note “We lived … by carrying out the desires of the flesh” (means) or “carrying out …” (manner).
+q 18 | 2:4 ὢν | mood Participle | use ptc:Causal | rel 2:5 συνεζωοποίησεν | pts 1 2 2 | note “Because he is rich in mercy.”
+q 19 | 2:5 ὄντας | mood Participle | use ptc:Temporal/ptc:Concessive | rel συνεζωοποίησεν/ἡμᾶς | pts 1 2 1 | note “Even when we were dead.”
+q 20 | 2:5 σεσῳσμένοι | mood Participle | use ptc:Periphrastic | rel ἐστε | pts 1 2 1 | note ἐστε + perfect participle = a perfect: “you have been saved”.
+q 21 | 2:7 ἐπερχομένοις | mood Participle | use ptc:Adjectival | rel αἰῶσιν | pts 1 2 1 | note “The coming ages.”
+q 22 | 2:7 ὑπερβάλλον | mood Participle | use ptc:Adjectival | rel πλοῦτος | pts 1 2 1 | note “The surpassing riches.”
+q 23 | 2:8 σεσῳσμένοι | mood Participle | use ptc:Periphrastic | rel ἐστε | pts 1 2 1 | note τοῦτο is neuter: it points to the whole idea of salvation by grace through faith.
+q 24 | 2:10 γάρ | mc What does γάρ explain? :: *Why salvation cannot be from works (vv. 8–9): we are God’s own handiwork, created in Christ ;; Why the Gentiles were dead ;; Why Paul is writing ;; Why there are good works at all | pts 3
+q 25 | 2:10 κτισθέντες | mc Which translation treats the participle as causal? :: *“For we are his workmanship, because we have been created in Christ Jesus for good works” ;; “For we are his workmanship, in order to be created in Christ Jesus” ;; “For we are his workmanship, although created in Christ Jesus” ;; “For we are his workmanship, if we are created in Christ Jesus” | pts 3

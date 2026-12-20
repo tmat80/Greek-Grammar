@@ -1,0 +1,62 @@
+@lesson 5 | Article (Part I) | art art2
+
+@passage Luke 22:18 | Warm-up
+v 22:18 | λέγω γὰρ ὑμῖν ὅτι οὐ μὴ πίω ἀπὸ τοῦ νῦν ἀπὸ τοῦ γενήματος τῆς ἀμπέλου ἕως οὗ ἡ βασιλεία τοῦ θεοῦ ἔλθῃ.
+q 1 | 22:18 τοῦ νῦν | pick struct: Substantiver: with an adverb | pts 4 | note The article turns the adverb νῦν into a noun: “from now on”.
+
+@passage Mark 9:23 | Warm-up | A father has begged Jesus, “If you are able to do anything, help us.” Jesus throws the words back at him.
+v 9:23 | ὁ δὲ Ἰησοῦς εἶπεν αὐτῷ· τὸ εἰ δύνῃ, πάντα δυνατὰ τῷ πιστεύοντι.
+q 2 | 9:23 τὸ εἰ δύνῃ | pick struct: Substantiver: with a clause or quoted statement | pts 4 | note The neuter article points to the father’s own words: “As for your ‘If you are able’ — all things are possible for one who believes.”
+
+@passage Romans 14:19 | Warm-up
+v 14:19 | ἄρα οὖν τὰ τῆς εἰρήνης διώκωμεν καὶ τὰ τῆς οἰκοδομῆς τῆς εἰς ἀλλήλους.
+q 3 | 14:19 τὰ τῆς εἰρήνης | pick struct: Substantiver: with a genitive phrase | pts 4 | note “The things that make for peace.”
+q 4 | 14:19 τῆς εἰς ἀλλήλους | pick struct: Function marker: marks an attributive (adjectival) position | pts 4 | note The repeated article makes the prepositional phrase attributive to οἰκοδομῆς: “mutual upbuilding”.
+
+@passage Ephesians 3:1–10 | Syntax passage | Paul explains his stewardship of the mystery: that Gentiles are fellow heirs in Christ, a truth not made known in earlier generations.
+v 3:1 | Τούτου χάριν ἐγὼ Παῦλος ὁ δέσμιος τοῦ Χριστοῦ Ἰησοῦ ὑπὲρ ὑμῶν τῶν ἐθνῶν—
+v 3:2 | εἴ γε ἠκούσατε τὴν οἰκονομίαν τῆς χάριτος τοῦ θεοῦ τῆς δοθείσης μοι εἰς ὑμᾶς,
+v 3:3 | ὅτι κατὰ ἀποκάλυψιν ἐγνωρίσθη μοι τὸ μυστήριον, καθὼς προέγραψα ἐν ὀλίγῳ,
+v 3:4 | πρὸς ὃ δύνασθε ἀναγινώσκοντες νοῆσαι τὴν σύνεσίν μου ἐν τῷ μυστηρίῳ τοῦ Χριστοῦ,
+v 3:5 | ὃ ἑτέραις γενεαῖς οὐκ ἐγνωρίσθη τοῖς υἱοῖς τῶν ἀνθρώπων ὡς νῦν ἀπεκαλύφθη τοῖς ἁγίοις ἀποστόλοις αὐτοῦ καὶ προφήταις ἐν πνεύματι,
+v 3:6 | εἶναι τὰ ἔθνη συγκληρονόμα καὶ σύσσωμα καὶ συμμέτοχα τῆς ἐπαγγελίας ἐν Χριστῷ Ἰησοῦ διὰ τοῦ εὐαγγελίου,
+v 3:7 | οὗ ἐγενήθην διάκονος κατὰ τὴν δωρεὰν τῆς χάριτος τοῦ θεοῦ τῆς δοθείσης μοι κατὰ τὴν ἐνέργειαν τῆς δυνάμεως αὐτοῦ.
+v 3:8 | Ἐμοὶ τῷ ἐλαχιστοτέρῳ πάντων ἁγίων ἐδόθη ἡ χάρις αὕτη, τοῖς ἔθνεσιν εὐαγγελίσασθαι τὸ ἀνεξιχνίαστον πλοῦτος τοῦ Χριστοῦ
+v 3:9 | καὶ φωτίσαι πάντας τίς ἡ οἰκονομία τοῦ μυστηρίου τοῦ ἀποκεκρυμμένου ἀπὸ τῶν αἰώνων ἐν τῷ θεῷ τῷ τὰ πάντα κτίσαντι,
+v 3:10 | ἵνα γνωρισθῇ νῦν ταῖς ἀρχαῖς καὶ ταῖς ἐξουσίαις ἐν τοῖς ἐπουρανίοις διὰ τῆς ἐκκλησίας ἡ πολυποίκιλος σοφία τοῦ θεοῦ,
+q 5 | 3:1 ὁ δέσμιος | use art:Well-Known/art:Simple Identification | pts 4 | note The readers know Paul as Christ’s prisoner. τῶν ἐθνῶν is generic: Gentiles as a class. χάριν, an accusative used as a preposition, follows the word it governs.
+q 6 | 3:2 τὴν οἰκονομίαν | use art:Simple Identification/art:Well-Known | pts 4 | note Without its modifiers the article would look abstract; with τῆς χάριτος τοῦ θεοῦ τῆς δοθείσης μοι in view, it points to one specific stewardship. εἴ γε = “if indeed”.
+q 7 | 3:2 τῆς δοθείσης | pick struct: Function marker: with an attributive participle | pts 3 | note The article makes the participle attributive to χάριτος: “the grace … that was given to me”.
+q 8 | 3:3 τὸ μυστήριον | use art:Anaphoric | pts 3 | note The mystery was already mentioned in 1:9–10, where God made known the mystery of his will.
+q 9 | 3:4 τὴν σύνεσίν | pick struct: Function marker: with a possessive pronoun | pts 3 | note ἀναγινώσκοντες is adverbial: “when you read”.
+q 10 | 3:4 τῷ μυστηρίῳ | use art:Anaphoric | pts 3 | note Back to τὸ μυστήριον in v. 3.
+q 11 | 3:5 τοῖς ἁγίοις ἀποστόλοις | use art:Well-Known/art:Simple Identification | pts 3 | note With the whole phrase in view (“his holy apostles and prophets”), one article governs both nouns: a plural TSKS construction naming a known group.
+q 12 | 3:6 τὰ ἔθνη | pick struct: Function marker: marks the subject or the object | pts 4 | note With the infinitive εἶναι and three predicate adjectives, the article marks τὰ ἔθνη as subject. εἶναι is appositional, spelling out the mystery.
+q 14 | 3:6 τοῦ εὐαγγελίου | use art:Par Excellence/art:Well-Known | pts 3 | note εὐαγγέλιον meant any good news; the article marks the gospel above all others.
+q 15 | 3:7 τὴν δωρεὰν | use art:Simple Identification | pts 3 | note With its modifiers (“the gift of God’s grace given to me”) it identifies one particular gift.
+q 16 | 3:7 τῆς χάριτος | pick struct: Function marker: in a genitive phrase | pts 3 | note In a genitive phrase both nouns usually take the article (or both lack it).
+q 17 | 3:7 τοῦ θεοῦ | pick struct: Function marker: in a genitive phrase | pts 2
+q 18 | 3:7 τῆς δοθείσης | pick struct: Function marker: with an attributive participle | pts 2
+q 19 | 3:8 πάντων ἁγίων | case Gen | use gen:Partitive/gen:Comparison | rel ἐλαχιστοτέρῳ | pts 1 2 1 | note “Less than the least of all the saints”: a comparative built on a superlative, coined to stress humility.
+q 20 | 3:8 ἡ χάρις | pick struct: Function marker: with a demonstrative | pts 3 | note A noun modified by a demonstrative takes the article (here ἡ χάρις αὕτη).
+q 21 | 3:8 τοῖς ἔθνεσιν | use art:Generic | pts 3
+q 22 | 3:8 τὸ ἀνεξιχνίαστον πλοῦτος | use art:Simple Identification/art:Abstract | pts 3
+q 23 | 3:9 ἡ οἰκονομία | use art:Anaphoric | pts 4 | note Back to τὴν οἰκονομίαν in v. 2. τίς introduces an indirect question: “to make plain what the plan is”.
+q 24 | 3:9 τῷ τὰ πάντα κτίσαντι | pick struct: Function marker: with an attributive participle | pts 3 | note “God, the one who created all things.”
+q 25 | 3:10 ταῖς ἀρχαῖς | use art:Generic/art:Well-Known | pts 3 | note Spiritual rulers and authorities as a class.
+q 26 | 3:10 τοῖς ἐπουρανίοις | pick struct: Substantiver: with an adjective | pts 3 | note “The heavenly places.”
+q 27 | 3:10 τῆς ἐκκλησίας | use art:Monadic/art:Well-Known | pts 2 | note Here the church universal — there is only one.
+q 28 | 3:10 ἡ πολυποίκιλος σοφία | use art:Abstract/art:Simple Identification | pts 3
+
+@passage John 4:39–43 | Syntax passage | After the conversation at the well, many Samaritans believe — first because of the woman’s word, then because of Jesus’ own.
+v 4:39 | Ἐκ δὲ τῆς πόλεως ἐκείνης πολλοὶ ἐπίστευσαν εἰς αὐτὸν τῶν Σαμαριτῶν διὰ τὸν λόγον τῆς γυναικὸς μαρτυρούσης ὅτι εἶπέν μοι πάντα ἃ ἐποίησα.
+v 4:40 | ὡς οὖν ἦλθον πρὸς αὐτὸν οἱ Σαμαρῖται, ἠρώτων αὐτὸν μεῖναι παρʼ αὐτοῖς· καὶ ἔμεινεν ἐκεῖ δύο ἡμέρας.
+v 4:41 | καὶ πολλῷ πλείους ἐπίστευσαν διὰ τὸν λόγον αὐτοῦ,
+v 4:42 | τῇ τε γυναικὶ ἔλεγον ὅτι οὐκέτι διὰ τὴν σὴν λαλιὰν πιστεύομεν, αὐτοὶ γὰρ ἀκηκόαμεν καὶ οἴδαμεν ὅτι οὗτός ἐστιν ἀληθῶς ὁ σωτὴρ τοῦ κόσμου.
+v 4:43 | Μετὰ δὲ τὰς δύο ἡμέρας ἐξῆλθεν ἐκεῖθεν εἰς τὴν Γαλιλαίαν.
+q 29 | 4:39 τῆς πόλεως | pick struct: Function marker: with a demonstrative | pts 2 | note τῶν Σαμαριτῶν modifies πολλοί, several words away.
+q 30 | 4:40 οἱ Σαμαρῖται | use art:Anaphoric | pts 2 | note Back to τῶν Σαμαριτῶν in v. 39.
+q 31 | 4:41 τὸν λόγον | pick struct: Function marker: with a possessive pronoun | pts 2
+q 32 | 4:42 τῇ τε γυναικὶ | use art:Anaphoric | pts 2 | note τε without a following καί is rare outside Acts.
+q 33 | 4:42 ὁ σωτὴρ | mc With τοῦ κόσμου included, the article is … :: *Monadic: there is only one Savior of the world ;; Generic ;; Anaphoric ;; Deictic | mc Without τοῦ κόσμου, it would be … :: *Par excellence: the Savior above all others ;; Monadic ;; Generic ;; Indefinite | pts 2 2 | note A modifier can change the category: the qualified phrase is unique; the bare title marks the best of its class.
+q 34 | 4:43 τὰς δύο ἡμέρας | use art:Anaphoric | pts 3 | note Back to δύο ἡμέρας in v. 40.

@@ -1,0 +1,64 @@
+@lesson 7 | Adjective | adj
+
+@passage Mark 16:9 | Warm-up | The first verse of the longer ending of Mark (16:9–20), which most scholars regard as a later addition. It is used here for its grammar.
+v 16:9 | Ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου ἐφάνη πρῶτον Μαρίᾳ τῇ Μαγδαληνῇ, παρʼ ἧς ἐκβεβλήκει ἑπτὰ δαιμόνια.
+q 1 | 16:9 πρώτῃ | use adj:Substantival | rel ἐφάνη | pts 2 1 | note “On the first [day] of the week”: ἡμέρᾳ is understood, so the adjective stands in for the noun. It is a dative of time with ἐφάνη.
+q 2 | 16:9 πρῶτον | use adj:Adverbial | rel ἐφάνη | pts 2 2 | note “He appeared first to Mary”. The subject of ἐφάνη is Jesus.
+q 3 | 16:9 ἑπτὰ | pick pos: Anarthrous adj–noun | rel δαιμόνια | pts 2 1
+
+@passage Romans 2:9 | Warm-up
+v 2:9 | θλῖψις καὶ στενοχωρία ἐπὶ πᾶσαν ψυχὴν ἀνθρώπου τοῦ κατεργαζομένου τὸ κακόν, Ἰουδαίου τε πρῶτον καὶ Ἕλληνος·
+q 4 | 2:9 κατεργαζομένου | pick pos: Third attributive | rel ἀνθρώπου | pts 3 1 | note Treat the participle as an adjective: noun–article–modifier.
+q 5 | 2:9 κακόν | use adj:Substantival | rel κατεργαζομένου | pts 2 2 | note “The evil”, object of the participle.
+q 6 | 2:9 πρῶτον | use adj:Superlative for Comparative | pts 2 | note Besides being adverbial, πρῶτος is used of only two parties (Jew, then Greek): a superlative form with comparative sense.
+
+@passage John 9:1 | Warm-up
+v 9:1 | Καὶ παράγων εἶδεν ἄνθρωπον τυφλὸν ἐκ γενετῆς.
+q 7 | 9:1 τυφλὸν | pick pos: Fourth attributive | rel ἄνθρωπον | pts 2 1 | note “A man blind from birth.”
+
+@passage Romans 4:8 | Warm-up
+v 4:8 | μακάριος ἀνὴρ οὗ οὐ μὴ λογίσηται κύριος ἁμαρτίαν.
+q 8 | 4:8 μακάριος | pick pos: Anarthrous predicate | rel ἀνὴρ | pts 2 1 | note A beatitude: the verb “is” must be supplied — “blessed is the man”.
+
+@passage Matthew 5:17–20 | Syntax passage | Jesus explains how his teaching relates to the Law and the Prophets.
+v 5:17 | Μὴ νομίσητε ὅτι ἦλθον καταλῦσαι τὸν νόμον ἢ τοὺς προφήτας· οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι.
+v 5:18 | ἀμὴν γὰρ λέγω ὑμῖν· ἕως ἂν παρέλθῃ ὁ οὐρανὸς καὶ ἡ γῆ, ἰῶτα ἓν ἢ μία κεραία οὐ μὴ παρέλθῃ ἀπὸ τοῦ νόμου, ἕως ἂν πάντα γένηται.
+v 5:19 | ὃς ἐὰν οὖν λύσῃ μίαν τῶν ἐντολῶν τούτων τῶν ἐλαχίστων καὶ διδάξῃ οὕτως τοὺς ἀνθρώπους, ἐλάχιστος κληθήσεται ἐν τῇ βασιλείᾳ τῶν οὐρανῶν· ὃς δʼ ἂν ποιήσῃ καὶ διδάξῃ, οὗτος μέγας κληθήσεται ἐν τῇ βασιλείᾳ τῶν οὐρανῶν.
+v 5:20 | Λέγω γὰρ ὑμῖν ὅτι ἐὰν μὴ περισσεύσῃ ὑμῶν ἡ δικαιοσύνη πλεῖον τῶν γραμματέων καὶ Φαρισαίων, οὐ μὴ εἰσέλθητε εἰς τὴν βασιλείαν τῶν οὐρανῶν.
+q 9 | 5:18 ἓν | pick pos: Fourth attributive | rel ἰῶτα | pts 2 1 | note μὴ νομίσητε (v. 17) is a prohibitive subjunctive; καταλῦσαι is a purpose infinitive.
+q 10 | 5:18 μία | pick pos: Anarthrous adj–noun | rel κεραία | pts 2 1 | note οὐ μὴ παρέλθῃ: emphatic negation.
+q 11 | 5:18 πάντα | use adj:Substantival | rel γένηται | pts 2 1 | note “Until all things take place.”
+q 12 | 5:19 ἐλάχιστος | use adj:Superlative: “Normal” Usage/adj:Superlative for Elative | pts 3 | note Picking up τῶν ἐλαχίστων: whoever breaks the least commandments will be called least. True superlative force fits, though some read it as elative (“very small”).
+q 13 | 5:19 μέγας | pick pos: Anarthrous predicate | rel οὗτος | pts 1 1 | note A predicate adjective after κληθήσεται.
+q 14 | 5:20 πλεῖον | use adj:Comparative: Normal Usage/adj:Adverbial | rel περισσεύσῃ | pts 3 1 | note A comparative used adverbially: “exceeds more than”.
+q 15 | 5:20 Φαρισαίων | case Gen | use gen:Comparison | pts 1 1 | note “More than [that] of the scribes and Pharisees.”
+
+@passage Matthew 12:32–36 | Syntax passage | Jesus answers the charge that he casts out demons by Beelzebul: a tree is known by its fruit.
+v 12:32 | καὶ ὃς ἐὰν εἴπῃ λόγον κατὰ τοῦ υἱοῦ τοῦ ἀνθρώπου, ἀφεθήσεται αὐτῷ· ὃς δʼ ἂν εἴπῃ κατὰ τοῦ πνεύματος τοῦ ἁγίου, οὐκ ἀφεθήσεται αὐτῷ οὔτε ἐν τούτῳ τῷ αἰῶνι οὔτε ἐν τῷ μέλλοντι.
+v 12:33 | Ἢ ποιήσατε τὸ δένδρον καλὸν καὶ τὸν καρπὸν αὐτοῦ καλόν, ἢ ποιήσατε τὸ δένδρον σαπρὸν καὶ τὸν καρπὸν αὐτοῦ σαπρόν· ἐκ γὰρ τοῦ καρποῦ τὸ δένδρον γινώσκεται.
+v 12:34 | γεννήματα ἐχιδνῶν, πῶς δύνασθε ἀγαθὰ λαλεῖν πονηροὶ ὄντες; ἐκ γὰρ τοῦ περισσεύματος τῆς καρδίας τὸ στόμα λαλεῖ.
+v 12:35 | ὁ ἀγαθὸς ἄνθρωπος ἐκ τοῦ ἀγαθοῦ θησαυροῦ ἐκβάλλει ἀγαθά, καὶ ὁ πονηρὸς ἄνθρωπος ἐκ τοῦ πονηροῦ θησαυροῦ ἐκβάλλει πονηρά.
+v 12:36 | λέγω δὲ ὑμῖν ὅτι πᾶν ῥῆμα ἀργὸν ὃ λαλήσουσιν οἱ ἄνθρωποι ἀποδώσουσιν περὶ αὐτοῦ λόγον ἐν ἡμέρᾳ κρίσεως·
+q 16 | 12:32 ἁγίου | pick pos: Second attributive | rel πνεύματος | pts 2 1
+q 17 | 12:33 καλὸν#1 | pick pos: Second predicate | rel δένδρον | pts 2 1 | note In an object-complement construction the adjective is the complement: “make the tree good”.
+q 18 | 12:33 Ἢ#2 | use conj:Disjunctive/conj:Correlative | pts 5 | note ἤ … ἤ, “either … or”: a pair of alternatives.
+q 19 | 12:33 σαπρόν#2 | pick pos: Second predicate | rel καρπὸν#2 | pts 1 1
+q 20 | 12:34 γεννήματα | case Voc | use voc:Simple Address | rel none | pts 1 1 1 | note A harsh address: “brood of vipers!”
+q 21 | 12:34 ἀγαθὰ | use adj:Substantival | rel λαλεῖν | pts 2 1 | note “Good things.”
+q 22 | 12:34 πονηροὶ | pick pos: Anarthrous predicate | rel ὄντες | pts 1 2 | note A predicate adjective with the participle ὄντες, which is causal: “since you are evil”.
+q 23 | 12:35 ἀγαθὸς | pick pos: First attributive | rel ἄνθρωπος | pts 1 1
+q 24 | 12:35 πονηροῦ | pick pos: First attributive | rel θησαυροῦ#2 | pts 1 1
+q 25 | 12:35 πονηρά | use adj:Substantival | rel ἐκβάλλει#2 | pts 2 1
+q 26 | 12:36 ἀργὸν | pick pos: Fourth attributive | rel ῥῆμα | pts 2 1 | note κρίσεως: “the day when judgment takes place”.
+
+@passage Titus 3:8–10 | Syntax passage | Paul urges Titus to insist on good works and to avoid pointless controversies.
+v 3:8 | Πιστὸς ὁ λόγος· καὶ περὶ τούτων βούλομαί σε διαβεβαιοῦσθαι, ἵνα φροντίζωσιν καλῶν ἔργων προΐστασθαι οἱ πεπιστευκότες θεῷ. ταῦτά ἐστιν καλὰ καὶ ὠφέλιμα τοῖς ἀνθρώποις·
+v 3:9 | μωρὰς δὲ ζητήσεις καὶ γενεαλογίας καὶ ἔρεις καὶ μάχας νομικὰς περιΐστασο· εἰσὶν γὰρ ἀνωφελεῖς καὶ μάταιοι.
+v 3:10 | αἱρετικὸν ἄνθρωπον μετὰ μίαν καὶ δευτέραν νουθεσίαν παραιτοῦ,
+q 27 | 3:8 Πιστὸς | pick pos: First predicate | rel λόγος | pts 1 1 | note “The saying is trustworthy.”
+q 28 | 3:8 καλῶν | pick pos: Anarthrous adj–noun | rel ἔργων | pts 2 1 | note The ἵνα clause is purpose; προΐστασθαι completes φροντίζωσιν; οἱ πεπιστευκότες is the (delayed) subject.
+q 29 | 3:8 ὠφέλιμα | pick pos: Anarthrous predicate | rel ταῦτά | pts 2 1
+q 30 | 3:9 μωρὰς | pick pos: Anarthrous adj–noun | rel ζητήσεις | pts 2 2
+q 31 | 3:9 νομικὰς | pick pos: Fourth attributive | rel μάχας | pts 2 1 | note The writer likes to hold the verb to the end of the clause (περιΐστασο, παραιτοῦ).
+q 32 | 3:9 ἀνωφελεῖς | use adj:Positive: Normal Usage | rel εἰσὶν | pts 2 1 | note A predicate adjective: “they are unprofitable”.
+q 33 | 3:10 αἱρετικὸν | use adj:Positive: Normal Usage | rel ἄνθρωπον | pts 2 1 | note An ordinary attributive adjective: “a divisive person”.

@@ -1,0 +1,43 @@
+@lesson 14 | Imperfect Tense | impf
+
+@passage John 9:8 | Warm-up
+v 9:8 | Οἱ οὖν γείτονες καὶ οἱ θεωροῦντες αὐτὸν τὸ πρότερον ὅτι προσαίτης ἦν ἔλεγον· οὐχ οὗτός ἐστιν ὁ καθήμενος καὶ προσαιτῶν;
+q 1 | 9:8 ἦν | tense Imperfect | use impf:Retained in Indirect Discourse/impf:Customary | pts 2 2 | note “Those who had seen him before, that he had been a beggar.”
+
+@passage John 5:16–19 | Syntax passage | After a Sabbath healing, the Jewish leaders turn against Jesus, and he answers by pointing to his Father’s work.
+v 5:16 | καὶ διὰ τοῦτο ἐδίωκον οἱ Ἰουδαῖοι τὸν Ἰησοῦν, ὅτι ταῦτα ἐποίει ἐν σαββάτῳ.
+v 5:17 | Ὁ δὲ Ἰησοῦς ἀπεκρίνατο αὐτοῖς· ὁ πατήρ μου ἕως ἄρτι ἐργάζεται, κἀγὼ ἐργάζομαι·
+v 5:18 | διὰ τοῦτο οὖν μᾶλλον ἐζήτουν αὐτὸν οἱ Ἰουδαῖοι ἀποκτεῖναι, ὅτι οὐ μόνον ἔλυεν τὸ σάββατον, ἀλλὰ καὶ πατέρα ἴδιον ἔλεγεν τὸν θεὸν ἴσον ἑαυτὸν ποιῶν τῷ θεῷ.
+v 5:19 | Ἀπεκρίνατο οὖν ὁ Ἰησοῦς καὶ ἔλεγεν αὐτοῖς· ἀμὴν ἀμὴν λέγω ὑμῖν, οὐ δύναται ὁ υἱὸς ποιεῖν ἀφʼ ἑαυτοῦ οὐδὲν ἐὰν μή τι βλέπῃ τὸν πατέρα ποιοῦντα· ἃ γὰρ ἂν ἐκεῖνος ποιῇ, ταῦτα καὶ ὁ υἱὸς ὁμοίως ποιεῖ.
+q 2 | 5:16 ἐδίωκον | two impf:Ingressive/Iterative/Customary | pts 6 | note Ingressive: “the Jews began to persecute Jesus”; iterative/customary: “they kept persecuting him”.
+q 3 | 5:16 ἐποίει | tense Imperfect | use impf:Customary/impf:Iterative | pts 2 2 | note “Because he was doing such things on the Sabbath” — repeatedly.
+q 4 | 5:18 πατέρα | case Acc | use acc:Object-Complement | rel ἔλεγεν | pts 1 2 2 | note “He called God his own Father”: τὸν θεόν is the object, πατέρα the complement.
+q 5 | 5:18 ἐζήτουν | tense Imperfect | use impf:Progressive/impf:Iterative/impf:Customary | pts 2 3 | note “They were seeking all the more to kill him.”
+q 6 | 5:18 ἔλυεν | tense Imperfect | use impf:Customary/impf:Iterative | pts 2 2
+q 7 | 5:18 ἔλεγεν | tense Imperfect | use impf:Customary/impf:Iterative | pts 2 2
+q 8 | 5:19 ἔλεγεν | tense Imperfect | use impf:Ingressive/impf:Progressive | pts 2 2 | note “He answered and began to say …”
+
+@passage Acts 3:1–10 | Syntax passage | Peter heals a man lame from birth at the temple gate.
+v 3:1 | Πέτρος δὲ καὶ Ἰωάννης ἀνέβαινον εἰς τὸ ἱερὸν ἐπὶ τὴν ὥραν τῆς προσευχῆς τὴν ἐνάτην.
+v 3:2 | καί τις ἀνὴρ χωλὸς ἐκ κοιλίας μητρὸς αὐτοῦ ὑπάρχων ἐβαστάζετο, ὃν ἐτίθουν καθʼ ἡμέραν πρὸς τὴν θύραν τοῦ ἱεροῦ τὴν λεγομένην Ὡραίαν τοῦ αἰτεῖν ἐλεημοσύνην παρὰ τῶν εἰσπορευομένων εἰς τὸ ἱερόν·
+v 3:3 | ὃς ἰδὼν Πέτρον καὶ Ἰωάννην μέλλοντας εἰσιέναι εἰς τὸ ἱερόν, ἠρώτα ἐλεημοσύνην λαβεῖν.
+v 3:4 | ἀτενίσας δὲ Πέτρος εἰς αὐτὸν σὺν τῷ Ἰωάννῃ εἶπεν· βλέψον εἰς ἡμᾶς.
+v 3:5 | ὁ δὲ ἐπεῖχεν αὐτοῖς προσδοκῶν τι παρʼ αὐτῶν λαβεῖν.
+v 3:6 | εἶπεν δὲ Πέτρος· ἀργύριον καὶ χρυσίον οὐχ ὑπάρχει μοι, ὃ δὲ ἔχω τοῦτό σοι δίδωμι· ἐν τῷ ὀνόματι Ἰησοῦ Χριστοῦ τοῦ Ναζωραίου ἔγειρε καὶ περιπάτει.
+v 3:7 | καὶ πιάσας αὐτὸν τῆς δεξιᾶς χειρὸς ἤγειρεν αὐτόν· παραχρῆμα δὲ ἐστερεώθησαν αἱ βάσεις αὐτοῦ καὶ τὰ σφυδρά,
+v 3:8 | καὶ ἐξαλλόμενος ἔστη καὶ περιεπάτει καὶ εἰσῆλθεν σὺν αὐτοῖς εἰς τὸ ἱερὸν περιπατῶν καὶ ἁλλόμενος καὶ αἰνῶν τὸν θεόν.
+v 3:9 | καὶ εἶδεν πᾶς ὁ λαὸς αὐτὸν περιπατοῦντα καὶ αἰνοῦντα τὸν θεόν·
+v 3:10 | ἐπεγίνωσκον δὲ αὐτὸν ὅτι αὐτὸς ἦν ὁ πρὸς τὴν ἐλεημοσύνην καθήμενος ἐπὶ τῇ Ὡραίᾳ πύλῃ τοῦ ἱεροῦ καὶ ἐπλήσθησαν θάμβους καὶ ἐκστάσεως ἐπὶ τῷ συμβεβηκότι αὐτῷ.
+q 9 | 3:1 ἀνέβαινον | tense Imperfect | use impf:Progressive | pts 2 3 | note “Peter and John were going up to the temple” — the scene is set in motion.
+q 10 | 3:2 ἐβαστάζετο | tense Imperfect | use impf:Progressive | pts 2 2 | note “A man … was being carried.”
+q 11 | 3:2 ἐτίθουν | tense Imperfect | use impf:Customary | mc What justifies this? :: *καθʼ ἡμέραν: they laid him there every day ;; The verb is plural ;; The relative pronoun ὅν ;; The imperfect is always customary | pts 2 2 2
+q 12 | 3:2 καθʼ | mc Which BDAG sense of κατά fits? :: *Distributive: “day by day, every day” ;; Spatial: “down from” ;; Opposition: “against” ;; Standard: “according to” | pts 3
+q 13 | 3:3 ἠρώτα | mc Which reading of the imperfect fits best? :: Progressive: “he was asking” ;; *Ingressive: “he began to ask” — interrupted when Peter speaks ;; *Iterative: “he kept asking” for alms ;; Customary: “he used to ask” | pts 4 | note Progressive: “was asking”; ingressive: “began to ask”; iterative: “kept asking”. Peter’s reply interrupts, which suits an ingressive or iterative reading.
+q 14 | 3:4 βλέψον | mood Imperative | use impv:Command | pts 2 3 | note ἀτενίσας is temporal or attendant circumstance.
+q 15 | 3:5 ἐπεῖχεν | tense Imperfect | use impf:Progressive | pts 2 2 | note “He was fixing his attention on them.”
+q 16 | 3:6 χρυσίον | case Nom | use nom:Subject | rel ὑπάρχει | pts 2 3 2 | note A compound subject (silver and gold) with a singular verb. μοι is a dative of possession: “I have no silver and gold”.
+q 17 | 3:6 δίδωμι | tense Present | use pres:Instantaneous | pts 2 2 | note The giving happens as Peter speaks.
+q 18 | 3:8 περιεπάτει | tense Imperfect | use impf:Ingressive | pts 2 2 | note After ἔστη: “he stood and began to walk”.
+q 19 | 3:10 ἐπεγίνωσκον | tense Imperfect | use impf:Ingressive/impf:Progressive | pts 2 2 | note “They began to recognize him.”
+q 20 | 3:10 ἦν | tense Imperfect | use impf:Retained in Indirect Discourse | pts 2 2 | note “That he was the one who had been sitting …”
+q 21 | 3:10 θάμβους | case Gen | use gen:Content | rel ἐπλήσθησαν | pts 3 3 2 | note A verb of filling takes the genitive of content: “filled with wonder”.

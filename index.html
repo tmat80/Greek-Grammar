@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallace syntax trainer</title>
+<meta name="claude:search" content="A study app for New Testament Greek grammar and syntax arranged by the categories of Daniel Wallace's intermediate grammar. Browse each case, tense, mood and clause type with Greek examples, work through whole NT passages classifying words by tapping, practise with instant feedback or sit a timed test, and track progress. Looks like a clean printed Greek New Testament with red rubrics.">
+<meta name="description" content="Revise New Testament Greek syntax category by category, practise identifying uses in Greek examples, and take tests.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b4232a'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='white' font-family='Georgia,serif'%3E%CE%BB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study: calm, exact, a little scholarly
+   IDEA a printed Greek New Testament page with red rubrics, turned into a drill book
+   PICTURE the Greek verse card, large, with the word in question rubricated
+   COLOUR paper white, ink, rubric red #b4232a for focus, lapis #1f3f8f for structure
+   TYPE Gentium Book Plus for Greek and titles + Source Sans 3 for the interface
+   LAYOUT top bar with modes; chapter rail left on wide screens, a chapter picker on phones */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121419);--paper:light-dark(#f6f5f1,#1a1d24);--ink:light-dark(#16181d,#ecebe6);--mute:light-dark(#5b5f69,#a3a7b0);
+--line:light-dark(#e3e1da,#2c303a);--red:light-dark(#b4232a,#ff7a70);--redbg:light-dark(#fbeceb,#3a1f21);--lap:light-dark(#1f3f8f,#9db8ff);--lapbg:light-dark(#eaeff9,#1d2740);
+--ok:light-dark(#1d6b3a,#7fd49b);--okbg:light-dark(#e8f4ec,#183224);--gk:"Gentium Book Plus",Gentium,"Times New Roman",serif;--ui:"Source Sans 3",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--ui);overflow-x:clip}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--lap);outline-offset:2px}
+.gk{font-family:var(--gk);font-size:1.12em}
+mark.h{background:none;color:var(--red);font-weight:700;text-decoration:underline 2px;text-underline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:10px max(3vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;color:var(--ink)}
+.brand b{font-family:var(--gk);font-size:22px;letter-spacing:-.01em}
+.brand i{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--red);color:#fff;font:700 22px/1 var(--gk);font-style:normal}
+.modes{display:flex;gap:4px;flex-wrap:wrap}
+.modes a{padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:600;min-height:40px;display:flex;align-items:center}
+.modes a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.modes a:not([aria-current=page]):hover{background:var(--paper)}
+.wrap{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1320px;margin:0 auto}
+.rail{position:sticky;top:61px;align-self:start;max-height:calc(100vh - 61px);overflow:auto;padding:18px 12px 40px max(1.5vw,12px);border-right:1px solid var(--line)}
+.rail h4{margin:16px 8px 4px;font-size:13px;color:var(--mute);font-weight:600}
+.rail a{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:15px}
+.rail a span{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+.rail a.on{background:var(--redbg);color:var(--red);font-weight:700}
+.rail a:hover:not(.on){background:var(--paper)}
+main{padding:26px max(3vw,16px) 80px;min-height:70vh}
+.picker{display:none;margin-bottom:16px}
+.picker select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+h1{font-family:var(--gk);font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+h2{font-family:var(--gk);font-size:26px;line-height:1.15;margin:0 0 6px}
+.lede{color:var(--mute);max-width:68ch;margin:0 0 18px;font-size:17px}
+.wrap.solo{grid-template-columns:minmax(0,1fr);max-width:1040px}.wrap.solo .rail{display:none}
+@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.rail{display:none}.picker{display:block}}
+</style>
+<header class="top">
+  <a class="brand" href="#learn"><i>λ</i><b>Wallace syntax trainer</b></a>
+  <nav class="modes" aria-label="Modes">
+    <a href="#learn" data-m="learn">Learn</a>
+    <a href="#passages" data-m="passages">Passages</a>
+    <a href="#practice" data-m="practice">Practice</a>
+    <a href="#test" data-m="test">Test</a>
+    <a href="#progress" data-m="progress">Progress</a>
+  </nav>
+</header>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 18px;padding:10px 0;border-block:1px solid var(--line)}
+.tools label{display:flex;gap:8px;align-items:center;min-height:40px;cursor:pointer}
+.tools input[type=checkbox]{width:20px;height:20px;accent-color:var(--red)}
+.tools input[type=search]{flex:1 1 220px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+.grp{font-size:14px;font-weight:700;color:var(--lap);margin:26px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--lapbg)}
+.cat{padding:18px 0 20px;border-bottom:1px solid var(--line)}
+.cat h3{font-family:var(--gk);font-size:23px;line-height:1.2;margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px}
+.aka{font-family:var(--ui);font-size:14px;color:var(--mute);font-weight:400}
+.tag{font-family:var(--ui);font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.tag.c{background:var(--redbg);color:var(--red)}.tag.ab{background:var(--lapbg);color:var(--lap)}
+.def{margin:8px 0 4px;max-width:75ch}
+.key{margin:6px 0 10px;max-width:75ch;font-size:15px}
+.key b{color:var(--red)}
+.uses{margin:6px 0 10px;padding-left:20px;font-size:15px}
+.ex{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:2px 14px;padding:10px 12px;margin-top:8px;background:var(--paper);border-radius:8px}
+.ex .ref{font-size:14px;font-weight:600;color:var(--lap);padding-top:3px;white-space:nowrap}
+.ex .gk{font-size:21px;line-height:1.45}
+.ex .en{grid-column:2;color:var(--mute)}
+.ex .nt{grid-column:2;font-size:14px;font-style:italic}
+.hideen .ex .en{filter:blur(6px);cursor:pointer;transition:filter .2s}
+.hideen .ex .en.show{filter:none}
+.empty{padding:30px;text-align:center;color:var(--mute);background:var(--paper);border-radius:10px}
+@media(max-width:560px){.ex{grid-template-columns:minmax(0,1fr)}.ex .en,.ex .nt{grid-column:1}}
+</style>
+
+<style>
+.setup{display:grid;gap:18px;max-width:900px}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--bg)}
+.box h3{margin:0 0 10px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 14px;min-height:40px;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.sm{font-size:13px;padding:5px 12px;min-height:34px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{border:0;border-radius:10px;padding:11px 20px;min-height:46px;font-weight:700;background:var(--red);color:#fff}
+.btn.alt{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.45;cursor:default}
+.hint{font-size:14px;color:var(--mute)}
+.q{max-width:880px}
+.qbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;font-size:15px;color:var(--mute);margin-bottom:10px}
+.qbar b{color:var(--ink);font-variant-numeric:tabular-nums}
+.meter{height:6px;background:var(--paper);border-radius:3px;overflow:hidden;margin-bottom:18px}
+.meter i{display:block;height:100%;background:var(--red);transition:width .3s}
+.card{background:var(--paper);border-radius:14px;padding:clamp(18px,3vw,32px);margin-bottom:16px}
+.card .ask{font-size:15px;color:var(--mute);margin:0 0 10px}
+.card .ref{font-weight:700;color:var(--lap);margin-bottom:4px}
+.card .big{font-family:var(--gk);font-size:clamp(24px,3.4vw,34px);line-height:1.4}
+.card .en{color:var(--mute);margin-top:8px}
+.card .defq{font-size:19px;line-height:1.5}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:2em minmax(0,1fr);gap:10px;align-items:start;text-align:left;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);min-height:52px;font-size:17px}
+.opt kbd{font:600 13px var(--ui);display:grid;place-items:center;width:26px;height:26px;border-radius:6px;background:var(--paper);color:var(--mute)}
+.opt:hover:not(:disabled){border-color:var(--ink)}
+.opt.pick{border-color:var(--lap);background:var(--lapbg)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--red);background:var(--redbg)}
+.opt .gk{font-size:19px}
+.opt small{display:block;color:var(--mute);font-size:14px}
+.fb{margin-top:16px;padding:14px 16px;border-radius:10px;border-left:4px solid var(--ok);background:var(--okbg)}
+.fb.no{border-left-color:var(--red);background:var(--redbg)}
+.fb p{margin:4px 0}
+.fb a{color:var(--lap)}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.flag[aria-pressed=true]{background:var(--lapbg);color:var(--lap);border-color:var(--lap)}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.dots button{width:34px;height:34px;border-radius:6px;border:1px solid var(--line);background:var(--bg);font-size:13px;font-variant-numeric:tabular-nums}
+.dots button.done{background:var(--ink);color:var(--bg)}
+.dots button.fl{box-shadow:inset 0 -4px 0 var(--lap)}
+.dots button.cur{outline:2px solid var(--red)}
+.flash{min-height:260px;display:grid;align-content:center;cursor:pointer}
+.flash .back h2{color:var(--red)}
+</style>
+
+<style>
+.score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center;margin-bottom:22px}
+.score .num{font-family:var(--gk);font-size:clamp(56px,9vw,96px);line-height:1;color:var(--red);font-weight:700}
+.bars{display:grid;gap:8px;margin:8px 0 24px;max-width:820px}
+.bar{display:grid;grid-template-columns:minmax(8em,13em) minmax(0,1fr) 4.5em;gap:12px;align-items:center;font-size:15px}
+.bar .t{height:12px;background:var(--paper);border-radius:6px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--lap)}
+.bar .t i.lo{background:var(--red)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rev{border-top:1px solid var(--line);padding:14px 0}
+.rev .gk{font-size:19px}
+.rev .you{font-size:15px}
+.rev .you.x{color:var(--red)}.rev .you.k{color:var(--ok)}
+table{border-collapse:collapse;width:100%;max-width:820px;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;max-width:820px;margin:8px 0 24px}
+.stat{background:var(--paper);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-family:var(--gk);font-size:32px;line-height:1.1}
+.stat span{font-size:14px;color:var(--mute)}
+.foot{border-top:1px solid var(--line);padding:22px max(3vw,16px);font-size:14px;color:var(--mute)}
+@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr) 4em}.bar .t{grid-column:1/-1;grid-row:2}.score{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+
+<style>
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:16px}
+.lesson{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.lh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.lh h2{font-size:22px;margin:0}
+.lt{margin:2px 0 10px}
+.lt a{color:var(--lap)}
+.plist{list-style:none;margin:0;padding:0}
+.plist li a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:9px 10px;margin:0 -10px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.plist li a:hover{background:var(--paper)}
+.pref{font-weight:600}
+.plist .hint{grid-column:1}
+.pscore{grid-column:2;grid-row:1/3;align-self:center;font-size:14px;color:var(--mute);white-space:nowrap}
+.pscore b{color:var(--red);font-size:17px}
+.ptop{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.ptop a{color:var(--lap)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;border-radius:999px;padding:7px 16px;min-height:38px;font-weight:600}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:start}
+.ptext{background:var(--paper);border-radius:14px;padding:18px 22px;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto}
+.bg{font-family:var(--ui);font-size:15px;color:var(--mute);margin:0 0 12px}
+.vs{font-family:var(--gk);font-size:22px;line-height:1.85;margin:0 0 8px}
+.vn{font-family:var(--ui);font-size:12px;font-weight:700;color:var(--lap);margin-right:2px}
+.tk{border-radius:4px;padding:0 1px;cursor:pointer}
+.tk:hover{background:var(--lapbg)}
+.tk.cur{color:var(--red);font-weight:700;text-decoration:underline 2px;text-underline-offset:5px}
+.tk.sel{background:var(--lap);color:#fff}
+.tk.okr{background:var(--okbg);outline:2px solid var(--ok)}
+.tk.sel.okr{background:var(--okbg);color:var(--ink)}
+.qb{font:700 11px/1 var(--ui);vertical-align:super;border:1px solid var(--line);background:var(--bg);color:var(--mute);border-radius:9px;padding:2px 5px;margin-right:1px;cursor:pointer}
+.qb.dn{background:var(--okbg);color:var(--ok);border-color:transparent}
+.qb.on{background:var(--red);color:#fff;border-color:var(--red)}
+.pq{min-width:0}
+.qh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.qn{display:inline-grid;place-items:center;min-width:34px;height:34px;border-radius:8px;background:var(--red);color:#fff;font-weight:700}
+.big2{font-size:28px;font-weight:700}
+.part{border-top:1px solid var(--line);padding:12px 0}
+.ph{display:flex;justify-content:space-between;gap:10px;margin-bottom:8px;font-size:15px}
+.pm{font-size:13px;color:var(--mute);white-space:nowrap}
+.pm.y{color:var(--ok);font-weight:700}.pm.n{color:var(--red);font-weight:700}
+.chs{display:flex;flex-wrap:wrap;gap:8px}
+.chs.col{flex-direction:column;align-items:stretch}
+.ch{border:1.5px solid var(--line);background:var(--bg);border-radius:9px;padding:8px 14px;min-height:42px;font-size:16px;text-align:left}
+.ch.sm{font-size:14px;min-height:36px;padding:5px 12px}
+.ch:hover:not(:disabled){border-color:var(--ink)}
+.ch.on{border-color:var(--lap);background:var(--lapbg)}
+.ch.r{border-color:var(--ok);background:var(--okbg)}
+.ch.w{border-color:var(--red);background:var(--redbg)}
+.ch:disabled{cursor:default}
+.relbox{display:grid;gap:8px}
+.dots button.part{background:var(--lapbg)}
+.dots button.ch{width:auto;height:auto;min-height:34px}
+.ansl{margin:4px 0;padding-left:0;list-style:none;font-size:15px}
+.ansl .k{color:var(--ok)}.ansl .x{color:var(--red)}
+.rev b.k{color:var(--ok)}.rev b.x{color:var(--red)}
+@media(max-width:900px){.top{position:static}.pgrid{grid-template-columns:minmax(0,1fr)}.ptext{top:6px;max-height:42vh;z-index:2;box-shadow:0 6px 12px -8px rgba(0,0,0,.25)}.vs{font-size:20px}}
+</style>
+<div class="wrap">
+  <aside class="rail" id="rail" aria-label="Chapters"></aside>
+  <main id="main" tabindex="-1"><p class="hint">Loading…</p></main>
+</div>
+<footer class="foot">
+  Categories, names and the “must know” marks follow Daniel B. Wallace, <i>The Basics of New Testament Syntax</i> (Zondervan, 2000). The Passages section follows the passages and question types of Wallace &amp; Edwards, <i>A Workbook for New Testament Syntax</i> (Zondervan, 2008), with answers and notes written for this trainer. Definitions, keys, notes and translations here are written for this trainer; Greek follows the standard critical text. Your progress is stored only in this browser.
+</footer>
+
+<script>
+/* Data helpers used by the files in /data */
+window.W={secs:[],cats:[]};
+function S(id,part,title,intro,opt){W.secs.push(Object.assign({id,part,title,intro},opt||{}))}
+function C(sec,o){o.sec=sec;W.cats.push(o)}
+</script>
+<script src="data/01-cases.js"></script>
+<script src="data/02-article-adj-pron.js"></script>
+<script src="data/03-prepositions.js"></script>
+<script src="data/04-verbs-voice-mood.js"></script>
+<script src="data/05-tenses.js"></script>
+<script src="data/06-infinitive-participle.js"></script>
+<script src="data/07-clauses.js"></script>
+<script>window.WB=[];</script>
+<script src="data/wb/L01.js"></script>
+<script src="data/wb/L02.js"></script>
+<script src="data/wb/L03.js"></script>
+<script src="data/wb/L04.js"></script>
+<script src="data/wb/L05.js"></script>
+<script src="data/wb/L06.js"></script>
+<script src="data/wb/L07.js"></script>
+<script src="data/wb/L08.js"></script>
+<script src="data/wb/L09.js"></script>
+<script src="data/wb/L10.js"></script>
+<script src="data/wb/L11.js"></script>
+<script src="data/wb/L12.js"></script>
+<script src="data/wb/L13.js"></script>
+<script src="data/wb/L14.js"></script>
+<script src="data/wb/L15.js"></script>
+<script src="data/wb/L16.js"></script>
+<script src="data/wb/L17.js"></script>
+<script src="data/wb/L18.js"></script>
+<script src="data/wb/L19.js"></script>
+<script src="data/wb/L20.js"></script>
+<script src="passages.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

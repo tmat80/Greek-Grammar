@@ -1,0 +1,59 @@
+@lesson 11 | Subjunctive Mood | subj
+
+@passage Matthew 21:38 | Warm-up
+v 21:38 | οἱ δὲ γεωργοὶ ἰδόντες τὸν υἱὸν εἶπον ἐν ἑαυτοῖς· οὗτός ἐστιν ὁ κληρονόμος· δεῦτε ἀποκτείνωμεν αὐτὸν καὶ σχῶμεν τὴν κληρονομίαν αὐτοῦ,
+q 1 | 21:38 ἐν | mc How is ἐν used here? :: *Of a group: “among” ;; Instrumental: “by means of” ;; Temporal: “while” ;; Sphere: “in the realm of” | mc Best translation? :: *“They said to one another” ;; “They said in their hearts” ;; “They said by themselves” ;; “They said within the vineyard” | pts 1 1
+q 2 | 21:38 ἀποκτείνωμεν | mood Subjunctive | use subj:Hortatory | pts 1 2 | note “Come, let us kill him.” δεῦτε often introduces a hortatory subjunctive.
+q 3 | 21:38 σχῶμεν | mood Subjunctive | use subj:Hortatory | pts 2 2 | note “And let us have his inheritance.”
+
+@passage Romans 6:1 | Warm-up
+v 6:1 | Τί οὖν ἐροῦμεν; ἐπιμένωμεν τῇ ἁμαρτίᾳ, ἵνα ἡ χάρις πλεονάσῃ;
+q 4 | 6:1 ἐπιμένωμεν | mood Subjunctive | use subj:Deliberative | pts 1 2 | note A rhetorical question: “Should we continue in sin?”
+q 5 | 6:1 ἐπιμένωμεν | mc A variant reads ἐπιμενοῦμεν. What mood and use would that be? :: *Indicative: a deliberative future (“Shall we continue …?”) ;; Subjunctive: hortatory ;; Optative: voluntative ;; Indicative: predictive future (“We will continue …”) | pts 4
+q 6 | 6:1 ἵνα | use subj:Purpose ἵνα Clause | rel ἐπιμένωμεν | pts 1 2
+
+@passage Romans 5:1 | Warm-up
+v 5:1 | Δικαιωθέντες οὖν ἐκ πίστεως εἰρήνην ἔχομεν πρὸς τὸν θεὸν διὰ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ
+q 8 | 5:1 ἔχομεν | mc Several important manuscripts read ἔχωμεν. If the subjunctive is original, what is its use and meaning? :: *Hortatory: “let us have (enjoy) peace with God” ;; Deliberative: “should we have peace?” ;; Purpose: “so that we may have peace” ;; Prohibitive: “let us not have peace” | pts 2 | note The external evidence leans to ἔχωμεν, but the indicative fits Paul’s argument (a statement of what justification brings), and ο and ω were pronounced alike. Δικαιωθέντες is causal.
+
+@passage Matthew 5:13–19 | Syntax passage | Salt and light, and the opening of Jesus’ teaching on the Law.
+v 5:13 | Ὑμεῖς ἐστε τὸ ἅλας τῆς γῆς· ἐὰν δὲ τὸ ἅλας μωρανθῇ, ἐν τίνι ἁλισθήσεται; εἰς οὐδὲν ἰσχύει ἔτι εἰ μὴ βληθὲν ἔξω καταπατεῖσθαι ὑπὸ τῶν ἀνθρώπων.
+v 5:14 | Ὑμεῖς ἐστε τὸ φῶς τοῦ κόσμου. οὐ δύναται πόλις κρυβῆναι ἐπάνω ὄρους κειμένη·
+v 5:15 | οὐδὲ καίουσιν λύχνον καὶ τιθέασιν αὐτὸν ὑπὸ τὸν μόδιον ἀλλʼ ἐπὶ τὴν λυχνίαν, καὶ λάμπει πᾶσιν τοῖς ἐν τῇ οἰκίᾳ.
+v 5:16 | οὕτως λαμψάτω τὸ φῶς ὑμῶν ἔμπροσθεν τῶν ἀνθρώπων, ὅπως ἴδωσιν ὑμῶν τὰ καλὰ ἔργα καὶ δοξάσωσιν τὸν πατέρα ὑμῶν τὸν ἐν τοῖς οὐρανοῖς.
+v 5:17 | Μὴ νομίσητε ὅτι ἦλθον καταλῦσαι τὸν νόμον ἢ τοὺς προφήτας· οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι.
+v 5:18 | ἀμὴν γὰρ λέγω ὑμῖν· ἕως ἂν παρέλθῃ ὁ οὐρανὸς καὶ ἡ γῆ, ἰῶτα ἓν ἢ μία κεραία οὐ μὴ παρέλθῃ ἀπὸ τοῦ νόμου, ἕως ἂν πάντα γένηται.
+v 5:19 | ὃς ἐὰν οὖν λύσῃ μίαν τῶν ἐντολῶν τούτων τῶν ἐλαχίστων καὶ διδάξῃ οὕτως τοὺς ἀνθρώπους, ἐλάχιστος κληθήσεται ἐν τῇ βασιλείᾳ τῶν οὐρανῶν· ὃς δʼ ἂν ποιήσῃ καὶ διδάξῃ, οὗτος μέγας κληθήσεται ἐν τῇ βασιλείᾳ τῶν οὐρανῶν.
+q 9 | 5:13 μωρανθῇ | mood Subjunctive | use subj:Conditional | pts 1 2 | note ἐάν + subjunctive: a third-class condition.
+q 10 | 5:13 εἰ | mc Which gloss does BDAG give for εἰ μή here? :: *“Except” — it is good for nothing except to be thrown out ;; “If not” — if it is not thrown out ;; “Unless perhaps” ;; “Since not” | pts 2 | note βληθέν completes ἰσχύει; καταπατεῖσθαι expresses the result.
+q 11 | 5:14 κρυβῆναι | voice Passive | use voice:Simple Passive | pts 1 2 | note A complementary infinitive with δύναται.
+q 12 | 5:16 δοξάσωσιν | mood Subjunctive | use subj:Purpose ἵνα Clause | rel λαμψάτω | pts 1 2 2 | note ὅπως + subjunctive works like a ἵνα purpose clause.
+q 13 | 5:16 τὸν#2 | use art:Relative Pronoun | pts 2 | note Noun + article + modifier: “your Father, who is in heaven”.
+q 14 | 5:17 νομίσητε | mood Subjunctive | use subj:Prohibitive | pts 1 2 | note μή + aorist subjunctive. καταλῦσαι is a purpose infinitive.
+q 15 | 5:18 παρέλθῃ#1 | mood Subjunctive | use subj:Indefinite Temporal | pts 1 2 | note ἕως ἄν + subjunctive: “until heaven and earth pass away”.
+q 16 | 5:18 παρέλθῃ#2 | mood Subjunctive | use subj:Emphatic Negation | pts 1 2 | note οὐ μή + aorist subjunctive: “will by no means pass away”.
+q 17 | 5:18 γένηται | mood Subjunctive | use subj:Indefinite Temporal | pts 1 2
+q 18 | 5:19 διδάξῃ#1 | mood Subjunctive | use subj:Indefinite Relative | pts 1 2 | note ὃς ἐάν + subjunctive: “whoever … teaches”.
+q 19 | 5:19 ποιήσῃ | mood Subjunctive | use subj:Indefinite Relative | pts 1 2 | note ὃς δʼ ἄν: “but whoever does and teaches”.
+q 20 | 5:19 κληθήσεται#1 | mood Indicative | use ind:Declarative Indicative | pts 1 2 | note A future of prediction in the main clause.
+
+@passage John 11:49–57 | Syntax passage | After the raising of Lazarus, the council plots Jesus’ death; Caiaphas unwittingly prophesies.
+v 11:49 | εἷς δέ τις ἐξ αὐτῶν Καϊάφας, ἀρχιερεὺς ὢν τοῦ ἐνιαυτοῦ ἐκείνου, εἶπεν αὐτοῖς· ὑμεῖς οὐκ οἴδατε οὐδέν,
+v 11:50 | οὐδὲ λογίζεσθε ὅτι συμφέρει ὑμῖν ἵνα εἷς ἄνθρωπος ἀποθάνῃ ὑπὲρ τοῦ λαοῦ καὶ μὴ ὅλον τὸ ἔθνος ἀπόληται.
+v 11:51 | τοῦτο δὲ ἀφʼ ἑαυτοῦ οὐκ εἶπεν, ἀλλὰ ἀρχιερεὺς ὢν τοῦ ἐνιαυτοῦ ἐκείνου ἐπροφήτευσεν ὅτι ἔμελλεν Ἰησοῦς ἀποθνῄσκειν ὑπὲρ τοῦ ἔθνους,
+v 11:52 | καὶ οὐχ ὑπὲρ τοῦ ἔθνους μόνον ἀλλʼ ἵνα καὶ τὰ τέκνα τοῦ θεοῦ τὰ διεσκορπισμένα συναγάγῃ εἰς ἕν.
+v 11:53 | ἀπʼ ἐκείνης οὖν τῆς ἡμέρας ἐβουλεύσαντο ἵνα ἀποκτείνωσιν αὐτόν.
+v 11:54 | Ὁ οὖν Ἰησοῦς οὐκέτι παρρησίᾳ περιεπάτει ἐν τοῖς Ἰουδαίοις, ἀλλὰ ἀπῆλθεν ἐκεῖθεν εἰς τὴν χώραν ἐγγὺς τῆς ἐρήμου, εἰς Ἐφραὶμ λεγομένην πόλιν, κἀκεῖ ἔμεινεν μετὰ τῶν μαθητῶν.
+v 11:55 | Ἦν δὲ ἐγγὺς τὸ πάσχα τῶν Ἰουδαίων, καὶ ἀνέβησαν πολλοὶ εἰς Ἱεροσόλυμα ἐκ τῆς χώρας πρὸ τοῦ πάσχα ἵνα ἁγνίσωσιν ἑαυτούς.
+v 11:56 | ἐζήτουν οὖν τὸν Ἰησοῦν καὶ ἔλεγον μετʼ ἀλλήλων ἐν τῷ ἱερῷ ἑστηκότες· τί δοκεῖ ὑμῖν; ὅτι οὐ μὴ ἔλθῃ εἰς τὴν ἑορτήν;
+v 11:57 | δεδώκεισαν δὲ οἱ ἀρχιερεῖς καὶ οἱ Φαρισαῖοι ἐντολὰς ἵνα ἐάν τις γνῷ ποῦ ἐστιν μηνύσῃ, ὅπως πιάσωσιν αὐτόν.
+q 21 | 11:50 ἵνα | use subj:Substantival | rel συμφέρει | pts 2 2 | note The ἵνα clause is the subject of συμφέρει: “that one man should die … is better for you”.
+q 22 | 11:50 ὑπὲρ | mc What is the force of ὑπέρ here? :: *Substitution: “instead of”, as well as “for the benefit of” ;; Reference: “concerning” ;; Spatial: “above” ;; Comparison: “more than” | mc Why is this example significant? :: *One man dies so that the nation does not: the context shows ὑπέρ carrying a substitutionary sense ;; It shows ὑπέρ can never mean “instead of” ;; It is the only time ὑπέρ takes the genitive ;; It shows that Caiaphas used the preposition incorrectly | pts 2 2 | note ὤν in v. 51 is causal: “because he was high priest that year”; ἀποθνῄσκειν completes ἔμελλεν.
+q 23 | 11:52 ἵνα | use subj:Purpose ἵνα Clause/subj:Purpose-Result | rel 11:51 ἀποθνῄσκειν/11:51 ἔμελλεν | pts 1 2
+q 24 | 11:53 ἵνα | use subj:Substantival | rel ἐβουλεύσαντο | pts 2 2 | note The content of their plan: a direct object after a verb of deciding.
+q 25 | 11:55 ἵνα | use subj:Purpose ἵνα Clause | rel ἀνέβησαν | pts 1 2
+q 26 | 11:56 ἔλθῃ | mood Subjunctive | use subj:Emphatic Negation | pts 1 2 | note “What do you think? That he won’t come to the feast at all?” ἑστηκότες is temporal.
+q 27 | 11:57 οἱ ἀρχιερεῖς | mc If the second article were absent, what construction would this be? :: *A TSKS plural personal construction ;; A Granville Sharp construction (one person) ;; An impersonal TSKS construction ;; Colwell’s construction | mc Which semantic relation would fit best? :: *Distinct groups united for one purpose ;; Identical groups ;; The chief priests as a subset of the Pharisees ;; Overlapping groups | pts 2 2 | note With both articles the groups are simply listed; even with one article, priests and Pharisees would be two distinct groups acting together.
+q 28 | 11:57 ἵνα | use subj:Substantival | rel ἐντολὰς | pts 2 2 | note It gives the content of the orders.
+q 29 | 11:57 γνῷ | mood Subjunctive | use subj:Conditional | pts 1 2 | note A third-class condition embedded in the ἵνα clause; μηνύσῃ belongs to the ἵνα clause itself.
+q 30 | 11:57 πιάσωσιν | mood Subjunctive | use subj:Purpose ἵνα Clause | pts 1 2 | note ὅπως + subjunctive: purpose.

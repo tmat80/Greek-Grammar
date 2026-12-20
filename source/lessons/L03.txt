@@ -1,0 +1,59 @@
+@lesson 3 | Dative | dat
+
+@passage Mark 14:12 | Warm-up
+v 14:12 | Καὶ τῇ πρώτῃ ἡμέρᾳ τῶν ἀζύμων, ὅτε τὸ πάσχα ἔθυον, λέγουσιν αὐτῷ οἱ μαθηταὶ αὐτοῦ· ποῦ θέλεις ἀπελθόντες ἑτοιμάσωμεν ἵνα φάγῃς τὸ πάσχα;
+q 1 | 14:12 ἡμέρᾳ | case Dat | use dat:Time | rel λέγουσιν | pts 1 1 1 | note A point in time: “on the first day”. ἀπελθόντες completes θέλεις together with ἑτοιμάσωμεν (“do you want us to go and prepare”).
+
+@passage Luke 3:16 | Warm-up
+v 3:16 | ἀπεκρίνατο λέγων πᾶσιν ὁ Ἰωάννης· ἐγὼ μὲν ὕδατι βαπτίζω ὑμᾶς·
+q 2 | 3:16 ὕδατι | case Dat | use dat:Means | rel βαπτίζω | pts 1 1 1 | note Water is the impersonal means of the baptism.
+
+@passage Romans 14:18 | Warm-up
+v 14:18 | ὁ γὰρ ἐν τούτῳ δουλεύων τῷ Χριστῷ εὐάρεστος τῷ θεῷ καὶ δόκιμος τοῖς ἀνθρώποις.
+q 3 | 14:18 τούτῳ | case Dat | use dat:Prepositions | rel ἐν | pts 1 1 1 | note The object of ἐν: “in this [way]”.
+q 4 | 14:18 τῷ Χριστῷ | case Dat | use dat:Dative Direct Object | rel δουλεύων | pts 1 1 1 | note δουλεύω takes its object in the dative.
+q 5 | 14:18 τῷ θεῷ | case Dat | use dat:After Certain Adjectives/dat:Interest | rel εὐάρεστος | pts 1 1 1 | note “Pleasing to God”: the adjective is completed by a dative.
+q 6 | 14:18 τοῖς ἀνθρώποις | case Dat | use dat:After Certain Adjectives/dat:Reference/dat:Interest | rel δόκιμος | pts 1 1 1 | note “Approved in the eyes of people” — not agency, which is very rare and usually needs a perfect passive.
+
+@passage John 18:15–17, 19–22 | Syntax passage | Jesus is arrested and questioned by Annas, while Peter waits in the high priest’s courtyard.
+v 18:15 | Ἠκολούθει δὲ τῷ Ἰησοῦ Σίμων Πέτρος καὶ ἄλλος μαθητής. ὁ δὲ μαθητὴς ἐκεῖνος ἦν γνωστὸς τῷ ἀρχιερεῖ καὶ συνεισῆλθεν τῷ Ἰησοῦ εἰς τὴν αὐλὴν τοῦ ἀρχιερέως,
+v 18:16 | ὁ δὲ Πέτρος εἱστήκει πρὸς τῇ θύρᾳ ἔξω. ἐξῆλθεν οὖν ὁ μαθητὴς ὁ ἄλλος ὁ γνωστὸς τοῦ ἀρχιερέως καὶ εἶπεν τῇ θυρωρῷ καὶ εἰσήγαγεν τὸν Πέτρον.
+v 18:17 | λέγει οὖν τῷ Πέτρῳ ἡ παιδίσκη ἡ θυρωρός· μὴ καὶ σὺ ἐκ τῶν μαθητῶν εἶ τοῦ ἀνθρώπου τούτου; λέγει ἐκεῖνος· οὐκ εἰμί. …
+v 18:19 | Ὁ οὖν ἀρχιερεὺς ἠρώτησεν τὸν Ἰησοῦν περὶ τῶν μαθητῶν αὐτοῦ καὶ περὶ τῆς διδαχῆς αὐτοῦ.
+v 18:20 | ἀπεκρίθη αὐτῷ Ἰησοῦς· ἐγὼ παρρησίᾳ λελάληκα τῷ κόσμῳ, ἐγὼ πάντοτε ἐδίδαξα ἐν συναγωγῇ καὶ ἐν τῷ ἱερῷ, ὅπου πάντες οἱ Ἰουδαῖοι συνέρχονται, καὶ ἐν κρυπτῷ ἐλάλησα οὐδέν.
+v 18:21 | τί με ἐρωτᾷς; ἐρώτησον τοὺς ἀκηκοότας τί ἐλάλησα αὐτοῖς· ἴδε οὗτοι οἴδασιν ἃ εἶπον ἐγώ.
+v 18:22 | ταῦτα δὲ αὐτοῦ εἰπόντος εἷς παρεστηκὼς τῶν ὑπηρετῶν ἔδωκεν ῥάπισμα τῷ Ἰησοῦ εἰπών· οὕτως ἀποκρίνῃ τῷ ἀρχιερεῖ;
+q 7 | 18:15 τῷ Ἰησοῦ#1 | case Dat | use dat:Dative Direct Object | rel Ἠκολούθει | pts 1 1 1 | note ἀκολουθέω takes a dative object.
+q 8 | 18:15 τῷ ἀρχιερεῖ | case Dat | use dat:After Certain Adjectives/dat:Interest | rel γνωστὸς | pts 1 2 2 | note “Known to the high priest”: the adjective γνωστός is completed by the dative.
+q 9 | 18:15 τῷ Ἰησοῦ#2 | case Dat | use dat:Association | rel συνεισῆλθεν | pts 1 2 1 | note The συν- compound signals association: “went in with Jesus”.
+q 10 | 18:16 τῇ θύρᾳ | case Dat | use dat:Prepositions | rel πρὸς | pts 1 1 1 | note πρός + dative is rare: “at, near” the door.
+q 11 | 18:16 τῇ θυρωρῷ | case Dat | use dat:Indirect Object | rel εἶπεν | pts 1 1 1
+q 12 | 18:17 τῷ Πέτρῳ | case Dat | use dat:Indirect Object | rel λέγει | pts 1 1 1 | note The servant girl’s question is the thing said. A question with μή expects “no”.
+q 13 | 18:19 οὖν | use conj:Transitional/conj:Inferential | pts 2 | note οὖν moves the narrative back to Jesus’ hearing: “now”, “then”.
+q 14 | 18:20 παρρησίᾳ | case Dat | use dat:Manner | rel λελάληκα | pts 1 2 1 | note “Openly” — how Jesus spoke.
+q 15 | 18:20 τῷ κόσμῳ | case Dat | use dat:Indirect Object | rel λελάληκα | pts 1 1 1
+q 16 | 18:22 τῷ Ἰησοῦ | case Dat | use dat:Interest/dat:Indirect Object | rel ἔδωκεν | pts 1 2 1 | note Beyond being the recipient, Jesus is the one harmed: a dative of disadvantage. παρεστηκώς is attributive to εἷς; τῶν ὑπηρετῶν is partitive.
+q 17 | 18:22 τῷ ἀρχιερεῖ | case Dat | use dat:Dative Direct Object/dat:Indirect Object | rel ἀποκρίνῃ | pts 1 1 1 | note ἀποκρίνομαι takes the person answered in the dative.
+
+@passage Galatians 6:9–17 | Syntax passage | Paul closes the letter: keep doing good, beware those who boast in the flesh, and boast only in the cross.
+v 6:9 | τὸ δὲ καλὸν ποιοῦντες μὴ ἐγκακῶμεν, καιρῷ γὰρ ἰδίῳ θερίσομεν μὴ ἐκλυόμενοι.
+v 6:10 | Ἄρα οὖν ὡς καιρὸν ἔχομεν, ἐργαζώμεθα τὸ ἀγαθὸν πρὸς πάντας, μάλιστα δὲ πρὸς τοὺς οἰκείους τῆς πίστεως.
+v 6:11 | Ἴδετε πηλίκοις ὑμῖν γράμμασιν ἔγραψα τῇ ἐμῇ χειρί.
+v 6:12 | Ὅσοι θέλουσιν εὐπροσωπῆσαι ἐν σαρκί, οὗτοι ἀναγκάζουσιν ὑμᾶς περιτέμνεσθαι, μόνον ἵνα τῷ σταυρῷ τοῦ Χριστοῦ μὴ διώκωνται.
+v 6:13 | οὐδὲ γὰρ οἱ περιτεμνόμενοι αὐτοὶ νόμον φυλάσσουσιν ἀλλὰ θέλουσιν ὑμᾶς περιτέμνεσθαι, ἵνα ἐν τῇ ὑμετέρᾳ σαρκὶ καυχήσωνται.
+v 6:14 | Ἐμοὶ δὲ μὴ γένοιτο καυχᾶσθαι εἰ μὴ ἐν τῷ σταυρῷ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, διʼ οὗ ἐμοὶ κόσμος ἐσταύρωται κἀγὼ κόσμῳ.
+v 6:15 | οὔτε γὰρ περιτομή τί ἐστιν οὔτε ἀκροβυστία ἀλλὰ καινὴ κτίσις.
+v 6:16 | καὶ ὅσοι τῷ κανόνι τούτῳ στοιχήσουσιν, εἰρήνη ἐπʼ αὐτοὺς καὶ ἔλεος καὶ ἐπὶ τὸν Ἰσραὴλ τοῦ θεοῦ.
+v 6:17 | Τοῦ λοιποῦ κόπους μοι μηδεὶς παρεχέτω· ἐγὼ γὰρ τὰ στίγματα τοῦ Ἰησοῦ ἐν τῷ σώματί μου βαστάζω.
+q 18 | 6:9 καιρῷ | case Dat | use dat:Time | rel θερίσομεν | pts 1 1 1 | note “At the proper time.” ποιοῦντες completes ἐγκακῶμεν.
+q 19 | 6:11 ὑμῖν | case Dat | use dat:Indirect Object | rel ἔγραψα | pts 1 1 1 | note πηλίκοις (“how large”) modifies γράμμασιν.
+q 20 | 6:11 γράμμασιν | case Dat | use dat:Means | rel ἔγραψα | pts 1 2 1 | note Paul writes “with large letters”.
+q 21 | 6:11 χειρί | case Dat | use dat:Means | rel ἔγραψα | pts 1 2 1 | note “With my own hand”: Paul takes the pen from his scribe.
+q 22 | 6:12 σαρκί | case Dat | use dat:Sphere | pts 1 2 | note Answer as if the text simply read σαρκί: the realm in which they want to make a good showing.
+q 23 | 6:12 τῷ σταυρῷ | case Dat | use dat:Cause | rel διώκωνται | pts 1 2 1 | note “Persecuted because of the cross.” The ἵνα clause gives their purpose.
+q 24 | 6:14 Ἐμοὶ#1 | case Dat | use dat:Interest/dat:Reference | rel γένοιτο | pts 1 2 1 | note “Far be it from me to boast”: μὴ γένοιτο rejects the idea strongly.
+q 25 | 6:14 ἐμοὶ#2 | case Dat | use dat:Interest/dat:Reference | rel ἐσταύρωται | pts 1 2 1 | note “The world has been crucified to me” — dead as far as I am concerned.
+q 26 | 6:14 κόσμῳ | case Dat | use dat:Interest/dat:Reference | rel ἐσταύρωται | pts 1 2 1 | note Parallel to ἐμοί through καί (κἀγώ), so it has the same use: “and I to the world”.
+q 27 | 6:15 οὔτε#1 | use conj:Correlative | pts 3 | note οὔτε … οὔτε: “neither … nor”. τί is the enclitic indefinite pronoun, “anything”.
+q 28 | 6:16 τῷ κανόνι | case Dat | use dat:Means/dat:Dative Direct Object/dat:Reference | rel στοιχήσουσιν | pts 1 2 1 | note “Walk by this rule”: the standard by which they live. Wallace calls this kind of dative a dative of rule.
+q 29 | 6:17 μοι | case Dat | use dat:Interest/dat:Indirect Object | rel παρεχέτω | pts 1 2 1 | note “Let no one cause trouble for me”: a dative of disadvantage. τοῦ λοιποῦ is adverbial: “from now on”.

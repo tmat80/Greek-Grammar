@@ -1,0 +1,58 @@
+@lesson 8 | Person and Number; Active Voice | pn voice
+
+@passage Matthew 17:2–3 | Warm-up
+v 17:2 | καὶ μετεμορφώθη ἔμπροσθεν αὐτῶν, καὶ ἔλαμψεν τὸ πρόσωπον αὐτοῦ ὡς ὁ ἥλιος, τὰ δὲ ἱμάτια αὐτοῦ ἐγένετο λευκὰ ὡς τὸ φῶς.
+v 17:3 | καὶ ἰδοὺ ὤφθη αὐτοῖς Μωϋσῆς καὶ Ἠλίας συλλαλοῦντες μετʼ αὐτοῦ.
+q 1 | 17:2 ἐγένετο | use pn:Neuter Plural | rel ἱμάτια | pts 2 2 | note The subject of μετεμορφώθη is Jesus (17:1).
+q 2 | 17:3 ὤφθη | rel Μωϋσῆς/Ἠλίας | use pn:Compound Subject | mc What does the singular verb highlight? :: *Moses, named first, is in focus — though both appear ;; Only Moses appeared ;; Elijah is the more important figure ;; The verb agrees with the participle συλλαλοῦντες | pts 3 3 3 | note A compound subject often takes a singular verb agreeing with the nearer or more prominent member; the plural participle shows both are in view.
+
+@passage John 3:22 | Warm-up
+v 3:22 | Μετὰ ταῦτα ἦλθεν ὁ Ἰησοῦς καὶ οἱ μαθηταὶ αὐτοῦ εἰς τὴν Ἰουδαίαν γῆν καὶ ἐκεῖ διέτριβεν μετʼ αὐτῶν καὶ ἐβάπτιζεν.
+q 3 | 3:22 ἦλθεν | rel Ἰησοῦς/μαθηταὶ | use pn:Compound Subject | mc What is the significance? :: *Jesus is the focus; the disciples come along with him ;; Only Jesus went to Judea ;; The disciples led the way ;; It is a scribal error | pts 2 2 2
+q 4 | 3:22 ἐβάπτιζεν | voice Active | use voice:Causative | pts 2 3 | note John 4:2 says Jesus himself did not baptize but his disciples did: he had them baptize.
+
+@passage John 4:1–2 | Warm-up
+v 4:1 | Ὡς οὖν ἔγνω ὁ Ἰησοῦς ὅτι ἤκουσαν οἱ Φαρισαῖοι ὅτι Ἰησοῦς πλείονας μαθητὰς ποιεῖ καὶ βαπτίζει ἢ Ἰωάννης
+v 4:2 | —καίτοιγε Ἰησοῦς αὐτὸς οὐκ ἐβάπτιζεν ἀλλʼ οἱ μαθηταὶ αὐτοῦ—
+q 5 | 4:1 Ὡς | use conj:Temporal | pts 4 | note “Now when Jesus learned …”. οὖν marks a transition; both ὅτι clauses are indirect discourse, one inside the other.
+q 6 | 4:1 βαπτίζει | voice Active | use voice:Causative | pts 1 2 | note The narrator immediately clarifies (v. 2) that the disciples did the baptizing.
+q 7 | 4:2 μαθηταὶ | case Nom | use nom:Subject | rel ἐβάπτιζεν | pts 1 1 2 | note “But his disciples [baptized]” — ἐβάπτιζεν is understood again.
+
+@passage 1 Corinthians 16:19 | Warm-up
+v 16:19 | Ἀσπάζονται ὑμᾶς αἱ ἐκκλησίαι τῆς Ἀσίας. ἀσπάζεται ὑμᾶς ἐν κυρίῳ πολλὰ Ἀκύλας καὶ Πρίσκα σὺν τῇ κατʼ οἶκον αὐτῶν ἐκκλησίᾳ.
+q 8 | 16:19 ἀσπάζεται | rel Ἀκύλας/Πρίσκα | use pn:Compound Subject | mc What is the significance? :: *Aquila, named first, is the main sender, with Prisca joining him ;; Prisca is greeting alone ;; The church is the subject ;; It is a plural verb in form | pts 3 2 3 | note Several manuscripts read the plural ἀσπάζονται, an obvious smoothing; the singular is the harder reading.
+
+@passage Philippians 2:6–11 | Syntax passage | Paul calls for humility by pointing to Christ, who emptied himself, was obedient to death, and was exalted by God.
+v 2:6 | ὃς ἐν μορφῇ θεοῦ ὑπάρχων οὐχ ἁρπαγμὸν ἡγήσατο τὸ εἶναι ἴσα θεῷ,
+v 2:7 | ἀλλʼ ἑαυτὸν ἐκένωσεν μορφὴν δούλου λαβών, ἐν ὁμοιώματι ἀνθρώπων γενόμενος· καὶ σχήματι εὑρεθεὶς ὡς ἄνθρωπος
+v 2:8 | ἐταπείνωσεν ἑαυτὸν γενόμενος ὑπήκοος μέχρι θανάτου, θανάτου δὲ σταυροῦ.
+v 2:9 | διὸ καὶ ὁ θεὸς αὐτὸν ὑπερύψωσεν καὶ ἐχαρίσατο αὐτῷ τὸ ὄνομα τὸ ὑπὲρ πᾶν ὄνομα,
+v 2:10 | ἵνα ἐν τῷ ὀνόματι Ἰησοῦ πᾶν γόνυ κάμψῃ ἐπουρανίων καὶ ἐπιγείων καὶ καταχθονίων
+v 2:11 | καὶ πᾶσα γλῶσσα ἐξομολογήσηται ὅτι κύριος Ἰησοῦς Χριστὸς εἰς δόξαν θεοῦ πατρός.
+q 9 | 2:6 ὑπάρχων | voice Active | use voice:Stative | pts 2 2 | note A state, not an action. τὸ εἶναι ἴσα θεῷ is the object of ἡγήσατο in an object-complement construction; the article marks it as the object.
+q 10 | 2:7 ἐκένωσεν | voice Active | use voice:Reflexive | pts 2 3 | note Active verb + ἑαυτόν: “he emptied himself”.
+q 11 | 2:8 ἐταπείνωσεν | voice Active | use voice:Reflexive | pts 2 2 | note θανάτου δὲ σταυροῦ: “even death on a cross” (δέ intensifies).
+q 12 | 2:9 τὸ#2 | pick struct: Function marker: marks an attributive (adjectival) position | pts 3 | note The repeated article makes the prepositional phrase attributive: “the name that is above every name”. καί is adjunctive: “also”.
+q 13 | 2:10 κάμψῃ | voice Active | use voice:Simple Active | pts 2 2 | note The ἵνα clause is purpose-result: God’s purpose that will surely come about.
+
+@passage Colossians 1:9, 13–20 | Syntax passage | Paul prays for the Colossians’ growth and then praises the Son, through whom and for whom all things were created and reconciled.
+v 1:9 | Διὰ τοῦτο καὶ ἡμεῖς, ἀφʼ ἧς ἡμέρας ἠκούσαμεν, οὐ παυόμεθα ὑπὲρ ὑμῶν προσευχόμενοι καὶ αἰτούμενοι, ἵνα πληρωθῆτε τὴν ἐπίγνωσιν τοῦ θελήματος αὐτοῦ ἐν πάσῃ σοφίᾳ καὶ συνέσει πνευματικῇ, …
+v 1:13 | ὃς ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ,
+v 1:14 | ἐν ᾧ ἔχομεν τὴν ἀπολύτρωσιν, τὴν ἄφεσιν τῶν ἁμαρτιῶν·
+v 1:15 | ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου, πρωτότοκος πάσης κτίσεως,
+v 1:16 | ὅτι ἐν αὐτῷ ἐκτίσθη τὰ πάντα ἐν τοῖς οὐρανοῖς καὶ ἐπὶ τῆς γῆς, τὰ ὁρατὰ καὶ τὰ ἀόρατα, εἴτε θρόνοι εἴτε κυριότητες εἴτε ἀρχαὶ εἴτε ἐξουσίαι· τὰ πάντα διʼ αὐτοῦ καὶ εἰς αὐτὸν ἔκτισται·
+v 1:17 | καὶ αὐτός ἐστιν πρὸ πάντων καὶ τὰ πάντα ἐν αὐτῷ συνέστηκεν,
+v 1:18 | καὶ αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος τῆς ἐκκλησίας· ὅς ἐστιν ἀρχή, πρωτότοκος ἐκ τῶν νεκρῶν, ἵνα γένηται ἐν πᾶσιν αὐτὸς πρωτεύων,
+v 1:19 | ὅτι ἐν αὐτῷ εὐδόκησεν πᾶν τὸ πλήρωμα κατοικῆσαι
+v 1:20 | καὶ διʼ αὐτοῦ ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν, εἰρηνοποιήσας διὰ τοῦ αἵματος τοῦ σταυροῦ αὐτοῦ, διʼ αὐτοῦ εἴτε τὰ ἐπὶ τῆς γῆς εἴτε τὰ ἐν τοῖς οὐρανοῖς.
+q 14 | 1:9 ἠκούσαμεν | use pn:Exclusive/pn:Editorial | pts 4 | note Paul and Timothy (1:1) heard about the Colossians; the readers are not included. ἀφʼ ἧς ἡμέρας: “from the day that”.
+q 15 | 1:9 παυόμεθα | use pn:Exclusive/pn:Editorial | pts 3 | note προσευχόμενοι καὶ αἰτούμενοι complete παυόμεθα.
+q 16 | 1:13 ἡμᾶς | use pn:Inclusive | pts 4 | note Rescue from darkness includes writer and readers alike.
+q 17 | 1:14 ἔχομεν | mc Person? :: *First ;; Second ;; Third | use pn:Inclusive | pts 1 2 | note “We have redemption”: all believers.
+q 18 | 1:15 ἐστιν | voice Active | use voice:Stative | pts 1 1
+q 19 | 1:16 ἐκτίσθη | use pn:Neuter Plural | rel πάντα | pts 3 2 | note ὅτι is causal: “for in him all things were created”.
+q 20 | 1:17 συνέστηκεν | voice Active | use voice:Stative | pts 2 2 | note BDAG gives “continue, endure, hold together” here: an intransitive, stative sense — all things hold together in him.
+q 21 | 1:19 εὐδόκησεν | voice Active | use voice:Simple Active | pts 1 2 | note ὅτι is causal.
+q 22 | 1:19 κατοικῆσαι | voice Active | use voice:Stative/voice:Simple Active | pts 1 2 | note A complementary infinitive with εὐδόκησεν: “was pleased to dwell”.
+q 23 | 1:20 ἀποκαταλλάξαι | voice Active | use voice:Simple Active | pts 2 2 | note Also complementary to εὐδόκησεν.
+q 24 | 1:20 εἰρηνοποιήσας | voice Active | use voice:Simple Active | pts 1 2 | note A participle of means: “by making peace through the blood of his cross”.

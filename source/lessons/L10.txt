@@ -1,0 +1,61 @@
+@lesson 10 | Indicative Mood | ind
+
+@passage Luke 4:4 | Warm-up
+v 4:4 | καὶ ἀπεκρίθη πρὸς αὐτὸν ὁ Ἰησοῦς· γέγραπται ὅτι οὐκ ἐπʼ ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος.
+q 1 | 4:4 ὅτι | use ind:Direct Discourse (Recitative ὅτι) | pts 2 | note After γέγραπται, ὅτι introduces the quotation (Deut 8:3): treat it as quotation marks.
+q 2 | 4:4 ζήσεται | mc As a declarative (predictive) indicative it means … :: *“A person will not live by bread alone” — a statement of fact ;; “Do not live by bread alone!” — a command ;; “Should a person live by bread alone?” ;; “If a person lives by bread alone …” | mc As a cohortative (command) indicative it means … :: “A person will not live by bread alone” — a statement of fact ;; *“A person shall not live by bread alone” — a solemn command ;; “Let us not live by bread alone” ;; “A person cannot live by bread alone” | mc Which is more likely here? :: *Declarative: Jesus states what is true of human life, as in Deut 8:3 ;; Cohortative: Jesus forbids Satan to eat | pts 1 1 2 | note Futures in OT quotations are often commands, but this one describes reality.
+
+@passage Matthew 6:26 | Warm-up
+v 6:26 | ἐμβλέψατε εἰς τὰ πετεινὰ τοῦ οὐρανοῦ ὅτι οὐ σπείρουσιν οὐδὲ θερίζουσιν οὐδὲ συνάγουσιν εἰς ἀποθήκας, καὶ ὁ πατὴρ ὑμῶν ὁ οὐράνιος τρέφει αὐτά·
+q 3 | 6:26 ὅτι | use ind:Indirect Discourse/ind:Epexegetical | rel ἐμβλέψατε | pts 2 2 | note After a verb of perception: “look at the birds — [see] that they neither sow nor reap”.
+
+@passage 1 John 4:8–15 | Syntax passage | John returns to love: God is love, he showed it by sending his Son, and those who know him love one another.
+v 4:8 | ὁ μὴ ἀγαπῶν οὐκ ἔγνω τὸν θεόν, ὅτι ὁ θεὸς ἀγάπη ἐστίν.
+v 4:9 | ἐν τούτῳ ἐφανερώθη ἡ ἀγάπη τοῦ θεοῦ ἐν ἡμῖν, ὅτι τὸν υἱὸν αὐτοῦ τὸν μονογενῆ ἀπέσταλκεν ὁ θεὸς εἰς τὸν κόσμον ἵνα ζήσωμεν διʼ αὐτοῦ.
+v 4:10 | ἐν τούτῳ ἐστὶν ἡ ἀγάπη, οὐχ ὅτι ἡμεῖς ἠγαπήκαμεν τὸν θεόν, ἀλλʼ ὅτι αὐτὸς ἠγάπησεν ἡμᾶς καὶ ἀπέστειλεν τὸν υἱὸν αὐτοῦ ἱλασμὸν περὶ τῶν ἁμαρτιῶν ἡμῶν.
+v 4:11 | Ἀγαπητοί, εἰ οὕτως ὁ θεὸς ἠγάπησεν ἡμᾶς, καὶ ἡμεῖς ὀφείλομεν ἀλλήλους ἀγαπᾶν.
+v 4:12 | θεὸν οὐδεὶς πώποτε τεθέαται. ἐὰν ἀγαπῶμεν ἀλλήλους, ὁ θεὸς ἐν ἡμῖν μένει καὶ ἡ ἀγάπη αὐτοῦ ἐν ἡμῖν τετελειωμένη ἐστίν.
+v 4:13 | Ἐν τούτῳ γινώσκομεν ὅτι ἐν αὐτῷ μένομεν καὶ αὐτὸς ἐν ἡμῖν, ὅτι ἐκ τοῦ πνεύματος αὐτοῦ δέδωκεν ἡμῖν.
+v 4:14 | καὶ ἡμεῖς τεθεάμεθα καὶ μαρτυροῦμεν ὅτι ὁ πατὴρ ἀπέσταλκεν τὸν υἱὸν σωτῆρα τοῦ κόσμου.
+v 4:15 | ὃς ἐὰν ὁμολογήσῃ ὅτι Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ, ὁ θεὸς ἐν αὐτῷ μένει καὶ αὐτὸς ἐν τῷ θεῷ.
+q 4 | 4:8 ὅτι | use ind:Causal | rel ἔγνω | pts 1 2 | note He does not know God, because God is love.
+q 5 | 4:10 ὅτι#1 | use ind:Appositional | rel τούτῳ | pts 2 2 | note As in v. 9, ἐν τούτῳ points forward; the ὅτι clauses spell out “this”.
+q 6 | 4:10 ὅτι#2 | use ind:Appositional | rel τούτῳ | pts 2 2
+q 7 | 4:11 οὕτως | use conj:Comparative | pts 2 | note “If God loved us in this way”: manner, looking back to vv. 9–10.
+q 8 | 4:11 ἠγάπησεν | mood Indicative | use ind:Conditional | pts 1 1 | note A first-class condition — and here, obviously true.
+q 9 | 4:11 ὀφείλομεν | mood Indicative | use ind:Potential | pts 1 2 | note A verb of obligation + infinitive.
+q 10 | 4:12 μένει | mood Indicative | use ind:Declarative Indicative | pts 1 2 | note In the apodosis of a third-class condition. τετελειωμένη ἐστίν is probably a perfect periphrastic.
+q 11 | 4:13 ὅτι#1 | use ind:Indirect Discourse | rel γινώσκομεν | pts 2 2
+q 12 | 4:13 ὅτι#2 | use ind:Appositional/ind:Causal | rel τούτῳ/δέδωκεν | pts 2 2 | note Either it defines ἐν τούτῳ (“by this … namely that he has given us his Spirit”) or it gives a reason.
+q 13 | 4:14 ὅτι | use ind:Indirect Discourse | rel μαρτυροῦμεν/τεθεάμεθα | pts 2 2
+q 14 | 4:14 σωτῆρα | case Acc | use acc:Object-Complement | rel ἀπέσταλκεν | pts 1 1 1 | note “Sent the Son as Savior of the world.”
+q 15 | 4:15 ὅτι | use ind:Indirect Discourse | rel ὁμολογήσῃ | pts 2 2 | note The content of the confession.
+
+@passage John 8:17–20 | Syntax passage | In the temple treasury Jesus claims the Father as his second witness.
+v 8:17 | καὶ ἐν τῷ νόμῳ δὲ τῷ ὑμετέρῳ γέγραπται ὅτι δύο ἀνθρώπων ἡ μαρτυρία ἀληθής ἐστιν.
+v 8:18 | ἐγώ εἰμι ὁ μαρτυρῶν περὶ ἐμαυτοῦ καὶ μαρτυρεῖ περὶ ἐμοῦ ὁ πέμψας με πατήρ.
+v 8:19 | ἔλεγον οὖν αὐτῷ· ποῦ ἐστιν ὁ πατήρ σου; ἀπεκρίθη Ἰησοῦς· οὔτε ἐμὲ οἴδατε οὔτε τὸν πατέρα μου· εἰ ἐμὲ ᾔδειτε, καὶ τὸν πατέρα μου ἂν ᾔδειτε.
+v 8:20 | Ταῦτα τὰ ῥήματα ἐλάλησεν ἐν τῷ γαζοφυλακίῳ διδάσκων ἐν τῷ ἱερῷ· καὶ οὐδεὶς ἐπίασεν αὐτόν, ὅτι οὔπω ἐληλύθει ἡ ὥρα αὐτοῦ.
+q 16 | 8:17 ὅτι | use ind:Indirect Discourse/ind:Direct Discourse (Recitative ὅτι) | mc Is the law quoted word for word? :: *No — Deut 17:6 and 19:15 are summarized, so this is better seen as indirect discourse ;; Yes — it is an exact quotation, so it must be direct discourse | pts 2 2 | note After γέγραπται one expects a direct quotation, but the wording here is Jesus’ own summary.
+q 17 | 8:19 ἐστιν | mood Indicative | use ind:Interrogative | pts 1 2 | note ἔλεγον may be ingressive: “they began to say”.
+q 18 | 8:19 ᾔδειτε#1 | mood Indicative | use ind:Conditional | pts 1 2 | note A second-class (contrary-to-fact) condition: “if you knew me, you would know my Father too”.
+q 19 | 8:20 ὅτι | use ind:Causal | rel ἐπίασεν | pts 2 2 | note διδάσκων is temporal: “while teaching”.
+
+@passage John 9:27, 30–35 | Syntax passage | The man born blind, healed on the Sabbath, argues with the Pharisees and is thrown out; Jesus seeks him out.
+v 9:27 | ἀπεκρίθη αὐτοῖς· εἶπον ὑμῖν ἤδη καὶ οὐκ ἠκούσατε· τί πάλιν θέλετε ἀκούειν; μὴ καὶ ὑμεῖς θέλετε αὐτοῦ μαθηταὶ γενέσθαι; …
+v 9:30 | ἀπεκρίθη ὁ ἄνθρωπος καὶ εἶπεν αὐτοῖς· ἐν τούτῳ γὰρ τὸ θαυμαστόν ἐστιν, ὅτι ὑμεῖς οὐκ οἴδατε πόθεν ἐστίν, καὶ ἤνοιξέν μου τοὺς ὀφθαλμούς.
+v 9:31 | οἴδαμεν ὅτι ἁμαρτωλῶν ὁ θεὸς οὐκ ἀκούει, ἀλλʼ ἐάν τις θεοσεβὴς ᾖ καὶ τὸ θέλημα αὐτοῦ ποιῇ τούτου ἀκούει.
+v 9:32 | ἐκ τοῦ αἰῶνος οὐκ ἠκούσθη ὅτι ἠνέῳξέν τις ὀφθαλμοὺς τυφλοῦ γεγεννημένου·
+v 9:33 | εἰ μὴ ἦν οὗτος παρὰ θεοῦ, οὐκ ἠδύνατο ποιεῖν οὐδέν.
+v 9:34 | ἀπεκρίθησαν καὶ εἶπαν αὐτῷ· ἐν ἁμαρτίαις σὺ ἐγεννήθης ὅλος καὶ σὺ διδάσκεις ἡμᾶς; καὶ ἐξέβαλον αὐτὸν ἔξω.
+v 9:35 | Ἤκουσεν Ἰησοῦς ὅτι ἐξέβαλον αὐτὸν ἔξω καὶ εὑρὼν αὐτὸν εἶπεν· σὺ πιστεύεις εἰς τὸν υἱὸν τοῦ ἀνθρώπου;
+q 20 | 9:27 θέλετε#1 | mood Indicative | use ind:Interrogative | pts 1 2
+q 21 | 9:27 θέλετε#2 | mood Indicative | use ind:Interrogative | pts 1 2 | note μή expects “no” — said with irony: “You don’t want to become his disciples too, do you?”
+q 22 | 9:30 ὅτι | use ind:Appositional | rel τούτῳ | pts 2 2 | note “This is the amazing thing: that you do not know …”
+q 23 | 9:30 ἤνοιξέν | voice Active | use voice:Simple Active | rel οἴδατε | pts 1 2 2 | note It is joined by καί to οἴδατε inside the ὅτι clause: “you don’t know … and yet he opened my eyes”.
+q 24 | 9:31 ὅτι | use ind:Indirect Discourse | rel οἴδαμεν | pts 2 2 | note ἐάν introduces a third-class condition.
+q 25 | 9:32 ὅτι | use ind:Indirect Discourse | rel ἠκούσθη | pts 2 2 | note The ὅτι clause is the content of what was (never) heard.
+q 26 | 9:33 ἦν | use cond:Second Class | mc How should the verse be translated? :: *“If this man were not from God, he could do nothing” ;; “If this man is not from God, he can do nothing” ;; “If this man should not be from God, he might do nothing” ;; “Since this man is not from God, he can do nothing” | pts 2 2 | note εἰ + imperfect, with an imperfect (ἠδύνατο) in the apodosis: present contrary to fact. Without ἄν, but the sense is clear.
+q 27 | 9:34 ὅλος | mc Which gloss fits here? :: *“Entirely, completely” — you were born utterly in sin ;; “The whole of you, physically” ;; “All of you together” ;; “Alone” | pts 2
+q 28 | 9:35 ὅτι | use ind:Indirect Discourse | rel Ἤκουσεν | pts 2 2
+q 29 | 9:35 πιστεύεις | mood Indicative | use ind:Interrogative | pts 1 2 | note Most manuscripts read θεοῦ, but the earliest have ἀνθρώπου.

@@ -1,0 +1,43 @@
+@lesson 20 | Conditional Sentences | cond
+
+@passage Mark 13:20–21 | Warm-up
+v 13:20 | καὶ εἰ μὴ ἐκολόβωσεν κύριος τὰς ἡμέρας, οὐκ ἂν ἐσώθη πᾶσα σάρξ· ἀλλὰ διὰ τοὺς ἐκλεκτοὺς οὓς ἐξελέξατο ἐκολόβωσεν τὰς ἡμέρας.
+v 13:21 | καὶ τότε ἐάν τις ὑμῖν εἴπῃ· ἴδε ὧδε ὁ χριστός, ἴδε ἐκεῖ, μὴ πιστεύετε·
+q 1 | 13:20 εἰ | use cond:Second Class | mc What are the structural clues? :: *εἰ + an aorist indicative, and ἄν + an aorist indicative in the apodosis ;; ἐάν + subjunctive ;; εἰ + optative ;; εἰ + present indicative with any apodosis | pts 4 4 | note Past contrary to fact: “if the Lord had not shortened the days, no one would have been saved”.
+q 2 | 13:21 ἐάν | use cond:Third Class | mc What are the structural clues? :: *ἐάν + a subjunctive (εἴπῃ) ;; εἰ + indicative ;; ἄν + indicative in the apodosis ;; εἰ + optative | pts 4 4
+
+@passage Romans 9:29 | Warm-up
+v 9:29 | καὶ καθὼς προείρηκεν Ἠσαΐας· εἰ μὴ κύριος σαβαὼθ ἐγκατέλιπεν ἡμῖν σπέρμα, ὡς Σόδομα ἂν ἐγενήθημεν καὶ ὡς Γόμορρα ἂν ὡμοιώθημεν.
+q 3 | 9:29 εἰ | use cond:Second Class | mc What are the structural clues? :: *εἰ + aorist indicative; ἄν + aorist indicatives in the apodosis ;; ἐάν + subjunctive ;; εἰ + present indicative ;; There are no clues | pick condsem: Cause–effect | pts 4 4 4 | note “If the Lord had not left us offspring, we would have become like Sodom”: God’s action is the cause of the outcome.
+
+@passage Matthew 6:30 | Warm-up
+v 6:30 | εἰ δὲ τὸν χόρτον τοῦ ἀγροῦ σήμερον ὄντα καὶ αὔριον εἰς κλίβανον βαλλόμενον ὁ θεὸς οὕτως ἀμφιέννυσιν, οὐ πολλῷ μᾶλλον ὑμᾶς, ὀλιγόπιστοι;
+q 4 | 6:30 εἰ | use cond:First Class | pick condsem: Evidence–inference | pts 4 4 | note God clothing the grass is the evidence; his care for you is the inference — an argument from the lesser to the greater.
+
+@passage Luke 17:1–6 | Syntax passage | Jesus teaches his disciples about stumbling blocks, forgiveness and faith.
+v 17:1 | Εἶπεν δὲ πρὸς τοὺς μαθητὰς αὐτοῦ· ἀνένδεκτόν ἐστιν τοῦ τὰ σκάνδαλα μὴ ἐλθεῖν, πλὴν οὐαὶ διʼ οὗ ἔρχεται·
+v 17:2 | λυσιτελεῖ αὐτῷ εἰ λίθος μυλικὸς περίκειται περὶ τὸν τράχηλον αὐτοῦ καὶ ἔρριπται εἰς τὴν θάλασσαν ἢ ἵνα σκανδαλίσῃ τῶν μικρῶν τούτων ἕνα.
+v 17:3 | προσέχετε ἑαυτοῖς. ἐὰν ἁμάρτῃ ὁ ἀδελφός σου ἐπιτίμησον αὐτῷ, καὶ ἐὰν μετανοήσῃ ἄφες αὐτῷ.
+v 17:4 | καὶ ἐὰν ἑπτάκις τῆς ἡμέρας ἁμαρτήσῃ εἰς σὲ καὶ ἑπτάκις ἐπιστρέψῃ πρὸς σὲ λέγων· μετανοῶ, ἀφήσεις αὐτῷ.
+v 17:5 | Καὶ εἶπαν οἱ ἀπόστολοι τῷ κυρίῳ· πρόσθες ἡμῖν πίστιν.
+v 17:6 | εἶπεν δὲ ὁ κύριος· εἰ ἔχετε πίστιν ὡς κόκκον σινάπεως, ἐλέγετε ἂν τῇ συκαμίνῳ ταύτῃ· ἐκριζώθητι καὶ φυτεύθητι ἐν τῇ θαλάσσῃ· καὶ ὑπήκουσεν ἂν ὑμῖν.
+q 5 | 17:2 εἰ | use cond:First Class | rel λυσιτελεῖ | pts 4 4 | note Tap the main verb of the apodosis. The protasis uses perfect indicatives (περίκειται, ἔρριπται). In v. 1, τοῦ … μὴ ἐλθεῖν is an articular infinitive with τὰ σκάνδαλα as its subject.
+q 6 | 17:3 ἐὰν#1 | use cond:Third Class | mc What are the structural clues? :: *ἐάν + aorist subjunctive (ἁμάρτῃ), with an imperative in the apodosis ;; εἰ + indicative ;; ἄν + imperfect ;; εἰ + optative | pts 4 4
+q 7 | 17:3 ἐὰν#2 | use cond:Third Class | pts 4
+q 8 | 17:4 ἐὰν | use cond:Third Class | pts 4
+q 9 | 17:4 ἀφήσεις | tense Future | use fut:Imperatival | pts 4 4 | note “You must forgive him.”
+q 10 | 17:6 εἰ | mc What type of conditional sentence is this? :: *Mixed: a first-class protasis (εἰ + present indicative ἔχετε) with a second-class apodosis (ἄν + imperfect/aorist) ;; A pure second-class condition ;; A pure first-class condition ;; A fourth-class condition | pts 4 | note Jesus assumes they have faith for argument’s sake, then answers as if contrary to fact — a gentle rebuke of how small their faith is.
+
+@passage John 8:34–42 | Syntax passage | Jesus disputes with those who claim Abraham as their father.
+v 8:34 | ἀπεκρίθη αὐτοῖς ὁ Ἰησοῦς· ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι πᾶς ὁ ποιῶν τὴν ἁμαρτίαν δοῦλός ἐστιν τῆς ἁμαρτίας.
+v 8:35 | ὁ δὲ δοῦλος οὐ μένει ἐν τῇ οἰκίᾳ εἰς τὸν αἰῶνα, ὁ υἱὸς μένει εἰς τὸν αἰῶνα.
+v 8:36 | ἐὰν οὖν ὁ υἱὸς ὑμᾶς ἐλευθερώσῃ, ὄντως ἐλεύθεροι ἔσεσθε.
+v 8:37 | Οἶδα ὅτι σπέρμα Ἀβραάμ ἐστε· ἀλλὰ ζητεῖτέ με ἀποκτεῖναι, ὅτι ὁ λόγος ὁ ἐμὸς οὐ χωρεῖ ἐν ὑμῖν.
+v 8:38 | ἃ ἐγὼ ἑώρακα παρὰ τῷ πατρὶ λαλῶ· καὶ ὑμεῖς οὖν ἃ ἠκούσατε παρὰ τοῦ πατρὸς ποιεῖτε.
+v 8:39 | Ἀπεκρίθησαν καὶ εἶπαν αὐτῷ· ὁ πατὴρ ἡμῶν Ἀβραάμ ἐστιν. λέγει αὐτοῖς ὁ Ἰησοῦς· εἰ τέκνα τοῦ Ἀβραάμ ἐστε, τὰ ἔργα τοῦ Ἀβραὰμ ἐποιεῖτε·
+v 8:40 | νῦν δὲ ζητεῖτέ με ἀποκτεῖναι ἄνθρωπον ὃς τὴν ἀλήθειαν ὑμῖν λελάληκα ἣν ἤκουσα παρὰ τοῦ θεοῦ· τοῦτο Ἀβραὰμ οὐκ ἐποίησεν.
+v 8:41 | ὑμεῖς ποιεῖτε τὰ ἔργα τοῦ πατρὸς ὑμῶν. εἶπαν οὖν αὐτῷ· ἡμεῖς ἐκ πορνείας οὐ γεγεννήμεθα, ἕνα πατέρα ἔχομεν τὸν θεόν.
+v 8:42 | εἶπεν αὐτοῖς ὁ Ἰησοῦς· εἰ ὁ θεὸς πατὴρ ὑμῶν ἦν ἠγαπᾶτε ἂν ἐμέ, ἐγὼ γὰρ ἐκ τοῦ θεοῦ ἐξῆλθον καὶ ἥκω· οὐδὲ γὰρ ἀπʼ ἐμαυτοῦ ἐλήλυθα, ἀλλʼ ἐκεῖνός με ἀπέστειλεν.
+q 11 | 8:36 ἐὰν | use cond:Third Class | pick condsem: Cause–effect | pts 4 4 | note The Son’s freeing is the cause; real freedom the effect. In v. 38 the article in τῷ πατρί implies “my Father”.
+q 12 | 8:39 εἰ | mc What type of conditional sentence is this? :: *Mixed: a first-class protasis (εἰ + present ἐστε) with a contrary-to-fact apodosis (imperfect ἐποιεῖτε, without ἄν) ;; A pure third-class condition ;; A pure first-class condition ;; A fourth-class condition | pick condsem: Evidence–inference/Cause–effect | pts 4 4 | note Being Abraham’s children would show itself in Abraham’s works; their actions are evidence against the claim.
+q 13 | 8:42 εἰ | use cond:Second Class | mc How do you know? :: *εἰ + imperfect (ἦν) in the protasis and ἄν + imperfect (ἠγαπᾶτε ἄν) in the apodosis ;; ἐάν + subjunctive ;; εἰ + optative ;; Because the speaker is Jesus | pick condsem: Cause–effect/Evidence–inference | pts 4 4 4 | note Present contrary to fact: God is not their Father, which is why they do not love Jesus.

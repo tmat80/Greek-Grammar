@@ -1,0 +1,69 @@
+@lesson 19 | Participle (Part II) | ptc
+
+@passage Revelation 9:1 | Warm-up
+v 9:1 | Καὶ ὁ πέμπτος ἄγγελος ἐσάλπισεν· καὶ εἶδον ἀστέρα ἐκ τοῦ οὐρανοῦ πεπτωκότα εἰς τὴν γῆν, καὶ ἐδόθη αὐτῷ ἡ κλεὶς τοῦ φρέατος τῆς ἀβύσσου
+q 1 | 9:1 πεπτωκότα | use ptc:Adjectival/ptc:Indirect Discourse | rel ἀστέρα | pts 1 1 | note “I saw a star that had fallen from heaven.”
+q 2 | 9:1 αὐτῷ | use pro:Oblique | rel ἀστέρα | pts 1 1 | note The star is personified — an angelic figure who receives the key.
+
+@passage Ephesians 1:16 | Warm-up
+v 1:16 | οὐ παύομαι εὐχαριστῶν ὑπὲρ ὑμῶν μνείαν ποιούμενος ἐπὶ τῶν προσευχῶν μου,
+q 3 | 1:16 εὐχαριστῶν | use ptc:Complementary | rel παύομαι | pts 1 1 | note A verb of ceasing needs the participle to finish its thought.
+q 4 | 1:16 ποιούμενος | use ptc:Temporal/ptc:Means/ptc:Manner | rel παύομαι/εὐχαριστῶν | pts 1 1 | note “As I mention you in my prayers.”
+q 5 | 1:16 ἐπὶ | mc What is ἐπί doing here? :: *Temporal: “at the time of, in” my prayers ;; Spatial: “on top of” ;; Cause: “on the basis of” ;; Opposition: “against” | rel ποιούμενος/μνείαν | pts 1 1
+
+@passage Luke 14:18 | Warm-up | In the parable of the great banquet, the invited guests start making excuses.
+v 14:18 | καὶ ἤρξαντο ἀπὸ μιᾶς πάντες παραιτεῖσθαι. ὁ πρῶτος εἶπεν αὐτῷ· ἀγρὸν ἠγόρασα καὶ ἔχω ἀνάγκην ἐξελθὼν ἰδεῖν αὐτόν· ἐρωτῶ σε, ἔχε με παρῃτημένον.
+q 6 | 14:18 παραιτεῖσθαι | pick infs: Anarthrous | use inf:Complementary | rel ἤρξαντο | pts 1 1 1 | note ἀπὸ μιᾶς: “all alike”, “with one voice”.
+q 7 | 14:18 ἐξελθὼν | mood Participle | use ptc:Attendant Circumstance | rel ἰδεῖν | pts 1 1 1 | note “I must go out and see it.”
+q 8 | 14:18 ἰδεῖν | pick infs: Anarthrous | use inf:Epexegetical | rel ἀνάγκην | pts 1 1 1 | note It explains the necessity.
+q 9 | 14:18 παρῃτημένον | mood Participle | use ptc:Adjectival | rel με | pts 1 1 1 | note A predicate participle in an object-complement construction: “consider me excused”.
+
+@passage Acts 13:26–31 | Syntax passage | Paul preaches in the synagogue at Pisidian Antioch.
+v 13:26 | Ἄνδρες ἀδελφοί, υἱοὶ γένους Ἀβραὰμ καὶ οἱ ἐν ὑμῖν φοβούμενοι τὸν θεόν, ἡμῖν ὁ λόγος τῆς σωτηρίας ταύτης ἐξαπεστάλη.
+v 13:27 | οἱ γὰρ κατοικοῦντες ἐν Ἰερουσαλὴμ καὶ οἱ ἄρχοντες αὐτῶν τοῦτον ἀγνοήσαντες καὶ τὰς φωνὰς τῶν προφητῶν τὰς κατὰ πᾶν σάββατον ἀναγινωσκομένας κρίναντες ἐπλήρωσαν,
+v 13:28 | καὶ μηδεμίαν αἰτίαν θανάτου εὑρόντες ᾐτήσαντο Πιλᾶτον ἀναιρεθῆναι αὐτόν.
+v 13:29 | ὡς δὲ ἐτέλεσαν πάντα τὰ περὶ αὐτοῦ γεγραμμένα, καθελόντες ἀπὸ τοῦ ξύλου ἔθηκαν εἰς μνημεῖον.
+v 13:30 | ὁ δὲ θεὸς ἤγειρεν αὐτὸν ἐκ νεκρῶν,
+v 13:31 | ὃς ὤφθη ἐπὶ ἡμέρας πλείους τοῖς συναναβᾶσιν αὐτῷ ἀπὸ τῆς Γαλιλαίας εἰς Ἰερουσαλήμ, οἵτινες νῦν εἰσιν μάρτυρες αὐτοῦ πρὸς τὸν λαόν.
+q 10 | 13:26 φοβούμενοι | mood Participle | use ptc:Substantival | rel ἀδελφοί/none | pts 1 1 1 | note “Those among you who fear God” — a further term of address alongside “brothers”.
+q 11 | 13:27 κατοικοῦντες | mood Participle | use ptc:Substantival | rel ἐπλήρωσαν | pts 1 1 1 | note Diagram it: the residents and their rulers (subject) … fulfilled (verb) the voices of the prophets (object), with the participles hanging on that frame.
+q 12 | 13:27 ἀγνοήσαντες | mood Participle | use ptc:Causal/ptc:Attendant Circumstance | rel ἐπλήρωσαν | pts 1 1 1 | note “Because they did not recognize him” — or simply “they did not recognize him and …”.
+q 13 | 13:27 ἀναγινωσκομένας | mood Participle | use ptc:Adjectival | rel φωνὰς | pts 1 1 1 | note “The voices of the prophets that are read every Sabbath.”
+q 14 | 13:27 κρίναντες | mood Participle | use ptc:Means | rel ἐπλήρωσαν | pts 1 1 1 | note “By condemning him they fulfilled the prophets.”
+q 15 | 13:28 εὑρόντες | mood Participle | use ptc:Concessive | rel ᾐτήσαντο | pts 1 1 1 | note “Though they found no ground for death.” ἀναιρεθῆναι: they asked Pilate to have him executed.
+q 16 | 13:29 γεγραμμένα | mood Participle | use ptc:Adjectival/ptc:Substantival | rel πάντα | pts 1 1 1 | note “All the things written about him.”
+q 17 | 13:29 καθελόντες | mood Participle | use ptc:Attendant Circumstance/ptc:Temporal | rel ἔθηκαν | pts 1 1 1 | note “They took him down … and laid him in a tomb.”
+q 18 | 13:31 συναναβᾶσιν | mood Participle | use ptc:Substantival | rel ὤφθη | pts 1 1 1 | note “To those who had come up with him” — a dative after ὤφθη.
+
+@passage Acts 18:18–26 | Syntax passage | Paul leaves Corinth for Syria; Apollos arrives in Ephesus and is taught by Priscilla and Aquila.
+v 18:18 | Ὁ δὲ Παῦλος ἔτι προσμείνας ἡμέρας ἱκανὰς τοῖς ἀδελφοῖς ἀποταξάμενος ἐξέπλει εἰς τὴν Συρίαν, καὶ σὺν αὐτῷ Πρίσκιλλα καὶ Ἀκύλας, κειράμενος ἐν Κεγχρεαῖς τὴν κεφαλήν, εἶχεν γὰρ εὐχήν.
+v 18:19 | κατήντησαν δὲ εἰς Ἔφεσον κἀκείνους κατέλιπεν αὐτοῦ, αὐτὸς δὲ εἰσελθὼν εἰς τὴν συναγωγὴν διελέξατο τοῖς Ἰουδαίοις.
+v 18:20 | ἐρωτώντων δὲ αὐτῶν ἐπὶ πλείονα χρόνον μεῖναι οὐκ ἐπένευσεν,
+v 18:21 | ἀλλὰ ἀποταξάμενος καὶ εἰπών· πάλιν ἀνακάμψω πρὸς ὑμᾶς τοῦ θεοῦ θέλοντος, ἀνήχθη ἀπὸ τῆς Ἐφέσου,
+v 18:22 | καὶ κατελθὼν εἰς Καισάρειαν, ἀναβὰς καὶ ἀσπασάμενος τὴν ἐκκλησίαν, κατέβη εἰς Ἀντιόχειαν,
+v 18:23 | καὶ ποιήσας χρόνον τινὰ ἐξῆλθεν διερχόμενος καθεξῆς τὴν Γαλατικὴν χώραν καὶ Φρυγίαν, ἐπιστηρίζων πάντας τοὺς μαθητάς.
+v 18:24 | Ἰουδαῖος δέ τις Ἀπολλῶς ὀνόματι, Ἀλεξανδρεὺς τῷ γένει, ἀνὴρ λόγιος, κατήντησεν εἰς Ἔφεσον, δυνατὸς ὢν ἐν ταῖς γραφαῖς.
+v 18:25 | οὗτος ἦν κατηχημένος τὴν ὁδὸν τοῦ κυρίου καὶ ζέων τῷ πνεύματι ἐλάλει καὶ ἐδίδασκεν ἀκριβῶς τὰ περὶ τοῦ Ἰησοῦ, ἐπιστάμενος μόνον τὸ βάπτισμα Ἰωάννου·
+v 18:26 | οὗτός τε ἤρξατο παρρησιάζεσθαι ἐν τῇ συναγωγῇ. ἀκούσαντες δὲ αὐτοῦ Πρίσκιλλα καὶ Ἀκύλας προσελάβοντο αὐτὸν καὶ ἀκριβέστερον αὐτῷ ἐξέθεντο τὴν ὁδὸν τοῦ θεοῦ.
+q 19 | 18:18 προσμείνας | mood Participle | use ptc:Temporal | rel ἐξέπλει | pts 1 1 1 | note “After staying many days.” ἐξέπλει is an ingressive imperfect: “he set sail”.
+q 20 | 18:18 ἀποταξάμενος | mood Participle | use ptc:Temporal/ptc:Attendant Circumstance | rel ἐξέπλει | pts 1 1 1
+q 21 | 18:18 κειράμενος | mood Participle | use ptc:Temporal/ptc:Causal/ptc:Attendant Circumstance | rel ἐξέπλει | pts 1 1 1 | note Probably Paul (not Aquila) had his hair cut, “for he had a vow”.
+q 22 | 18:19 εἰσελθὼν | mood Participle | use ptc:Attendant Circumstance/ptc:Temporal | rel διελέξατο | pts 1 1 1 | note αὐτοῦ here is an adverb: “there”.
+q 23 | 18:20 ἐρωτώντων | mood Participle | use ptc:Genitive Absolute | rel ἐπένευσεν | pts 1 1 1 | note “When they asked him to stay longer.”
+q 24 | 18:21 ἀποταξάμενος | mood Participle | use ptc:Temporal/ptc:Attendant Circumstance | rel ἀνήχθη | pts 1 1 1
+q 25 | 18:21 εἰπών | mood Participle | use ptc:Temporal/ptc:Attendant Circumstance | rel ἀνήχθη | pts 1 1 1
+q 26 | 18:21 θέλοντος | mood Participle | use ptc:Genitive Absolute | rel ἀνακάμψω | pts 1 1 1 | note “If God wills”: a genitive absolute with conditional force.
+q 27 | 18:22 κατελθὼν | mood Participle | use ptc:Temporal | rel κατέβη | pts 1 1 1
+q 28 | 18:22 ἀναβὰς | mood Participle | use ptc:Temporal/ptc:Attendant Circumstance | rel κατέβη | pts 1 1 1 | note “Going up” — to Jerusalem.
+q 29 | 18:22 ἀσπασάμενος | mood Participle | use ptc:Temporal/ptc:Attendant Circumstance | rel κατέβη | pts 1 1 1
+q 30 | 18:23 ποιήσας | mood Participle | use ptc:Temporal | rel ἐξῆλθεν | pts 1 1 1 | note “After spending some time.”
+q 31 | 18:23 διερχόμενος | mood Participle | use ptc:Manner/ptc:Temporal/ptc:Attendant Circumstance | rel ἐξῆλθεν | pts 1 1 1
+q 32 | 18:23 ἐπιστηρίζων | mood Participle | use ptc:Purpose/ptc:Result/ptc:Manner | rel ἐξῆλθεν | pts 1 1 1 | note “Strengthening all the disciples.”
+q 33 | 18:24 ὢν | mood Participle | use ptc:Adjectival/ptc:Causal | rel Ἀπολλῶς/κατήντησεν | pts 1 1 1 | note “Powerful in the Scriptures.”
+q 34 | 18:25 κατηχημένος | mood Participle | use ptc:Periphrastic | rel ἦν | pts 1 1 1 | note A pluperfect periphrastic: “he had been instructed”.
+q 35 | 18:25 ζέων | mood Participle | use ptc:Manner/ptc:Causal | rel ἐλάλει | pts 1 1 1 | note “Fervent in spirit.”
+q 36 | 18:25 ἐλάλει | tense Imperfect | use impf:Customary/impf:Progressive/impf:Iterative | pts 1 1
+q 37 | 18:25 ἐδίδασκεν | mood Indicative | use ind:Declarative Indicative | pts 1 1
+q 38 | 18:25 ἐπιστάμενος | mood Participle | use ptc:Concessive | rel ἐδίδασκεν | pts 1 1 1 | note “Though he knew only the baptism of John.”
+q 39 | 18:26 ἀκούσαντες | mood Participle | use ptc:Temporal | rel προσελάβοντο | pts 1 1 1
+q 40 | 18:26 ἀκριβέστερον | use adj:Comparative: Normal Usage/adj:Adverbial | pts 1 | note “More accurately” than Apollos had known it.

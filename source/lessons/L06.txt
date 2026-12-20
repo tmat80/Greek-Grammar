@@ -1,0 +1,66 @@
+@lesson 6 | Article (Part II) | art2 art
+
+@passage John 4:43–54 | Syntax passage | Back in Galilee, Jesus heals a royal official’s son from a distance — his second sign.
+v 4:43 | Μετὰ δὲ τὰς δύο ἡμέρας ἐξῆλθεν ἐκεῖθεν εἰς τὴν Γαλιλαίαν·
+v 4:44 | αὐτὸς γὰρ Ἰησοῦς ἐμαρτύρησεν ὅτι προφήτης ἐν τῇ ἰδίᾳ πατρίδι τιμὴν οὐκ ἔχει.
+v 4:45 | ὅτε οὖν ἦλθεν εἰς τὴν Γαλιλαίαν, ἐδέξαντο αὐτὸν οἱ Γαλιλαῖοι πάντα ἑωρακότες ὅσα ἐποίησεν ἐν Ἱεροσολύμοις ἐν τῇ ἑορτῇ, καὶ αὐτοὶ γὰρ ἦλθον εἰς τὴν ἑορτήν.
+v 4:46 | Ἦλθεν οὖν πάλιν εἰς τὴν Κανὰ τῆς Γαλιλαίας, ὅπου ἐποίησεν τὸ ὕδωρ οἶνον. Καὶ ἦν τις βασιλικὸς οὗ ὁ υἱὸς ἠσθένει ἐν Καφαρναούμ.
+v 4:47 | οὗτος ἀκούσας ὅτι Ἰησοῦς ἥκει ἐκ τῆς Ἰουδαίας εἰς τὴν Γαλιλαίαν ἀπῆλθεν πρὸς αὐτὸν καὶ ἠρώτα ἵνα καταβῇ καὶ ἰάσηται αὐτοῦ τὸν υἱόν, ἤμελλεν γὰρ ἀποθνῄσκειν.
+v 4:48 | εἶπεν οὖν ὁ Ἰησοῦς πρὸς αὐτόν· ἐὰν μὴ σημεῖα καὶ τέρατα ἴδητε, οὐ μὴ πιστεύσητε.
+v 4:49 | λέγει πρὸς αὐτὸν ὁ βασιλικός· κύριε, κατάβηθι πρὶν ἀποθανεῖν τὸ παιδίον μου.
+v 4:50 | λέγει αὐτῷ ὁ Ἰησοῦς· πορεύου, ὁ υἱός σου ζῇ. ἐπίστευσεν ὁ ἄνθρωπος τῷ λόγῳ ὃν εἶπεν αὐτῷ ὁ Ἰησοῦς καὶ ἐπορεύετο.
+v 4:51 | ἤδη δὲ αὐτοῦ καταβαίνοντος οἱ δοῦλοι αὐτοῦ ὑπήντησαν αὐτῷ λέγοντες ὅτι ὁ παῖς αὐτοῦ ζῇ.
+v 4:52 | ἐπύθετο οὖν τὴν ὥραν παρʼ αὐτῶν ἐν ᾗ κομψότερον ἔσχεν· εἶπαν οὖν αὐτῷ ὅτι ἐχθὲς ὥραν ἑβδόμην ἀφῆκεν αὐτὸν ὁ πυρετός.
+v 4:53 | ἔγνω οὖν ὁ πατὴρ ὅτι ἐν ἐκείνῃ τῇ ὥρᾳ ἐν ᾗ εἶπεν αὐτῷ ὁ Ἰησοῦς· ὁ υἱός σου ζῇ, καὶ ἐπίστευσεν αὐτὸς καὶ ἡ οἰκία αὐτοῦ ὅλη.
+v 4:54 | Τοῦτο δὲ πάλιν δεύτερον σημεῖον ἐποίησεν ὁ Ἰησοῦς ἐλθὼν ἐκ τῆς Ἰουδαίας εἰς τὴν Γαλιλαίαν.
+q 1 | 4:43 τὰς δύο ἡμέρας | use art:Anaphoric | pts 2 | note The two days of 4:40.
+q 2 | 4:44 προφήτης | use art2:Generic | pts 2 | note Any prophet, as a class — a proverb. Ἰησοῦς is anarthrous but definite as a proper name; τιμήν is abstract and qualitative.
+q 3 | 4:45 Ἱεροσολύμοις | use art2:Proper Names/art2:Object of a Preposition | pts 2 | note ἑωρακότες is causal: “because they had seen”.
+q 4 | 4:45 τῇ ἑορτῇ | use art:Well-Known/art:Par Excellence/art:Anaphoric | pts 4 | note The feast is the Passover of 2:13–23, which the readers know.
+q 5 | 4:46 τὴν Κανὰ | pick struct: Function marker: with an indeclinable noun | mc Would leaving out the article cause confusion here? :: *No: εἰς takes the accusative, so the case is clear anyway ;; Yes: Κανά could then be read as genitive ;; Yes: the reader could not tell it is a place ;; No: the article is never used with names | pts 2 2 | note Articles often show the case of indeclinable names; here the preposition already does.
+q 6 | 4:46 τὸ ὕδωρ | pick struct: Function marker: marks the subject or the object | pts 3 | note In an object-complement construction the article marks which accusative is the object.
+q 7 | 4:46 οἶνον | case Acc | use acc:Object-Complement | rel ἐποίησεν | pts 1 2 1 | note “He made the water wine.”
+q 8 | 4:46 βασιλικὸς | use art2:Indefinite (anarthrous) | pts 2 | note τις + noun: “a certain official”.
+q 9 | 4:46 Καφαρναούμ | use art2:Proper Names/art2:Object of a Preposition | pts 2
+q 10 | 4:47 Ἰησοῦς | pick anarth: Definite | pts 2 | note A proper name is definite with or without the article. ἀκούσας is temporal.
+q 11 | 4:50 ὁ ἄνθρωπος | use art:Anaphoric | mc What is the antecedent? :: *ὁ βασιλικός (vv. 46, 49) ;; τὸ παιδίον (v. 49) ;; ὁ Ἰησοῦς (v. 50) ;; οἱ Γαλιλαῖοι (v. 45) | pts 2 2
+q 12 | 4:52 ὥραν ἑβδόμην | use art2:Ordinal | pts 2 | note κομψότερον ἔσχεν: “began to get better”.
+q 13 | 4:52 ὁ πυρετός | use art:Simple Identification/art:Well-Known/art:Anaphoric | pts 4 | note The fever behind ἠσθένει (v. 46), though not named before.
+q 14 | 4:53 ὁ πατὴρ | use art:Anaphoric | mc Which nouns does it point back to? :: *βασιλικός (v. 46), βασιλικός (v. 49), ἄνθρωπος (v. 50) ;; υἱός (vv. 46, 47, 50) ;; Ἰησοῦς (vv. 47, 48, 50) ;; δοῦλοι (v. 51) | pts 2 3 | note The same man is called official, man and now father.
+q 15 | 4:54 Τοῦτο | case Acc | use acc:Object-Complement | rel ἐποίησεν | pts 2 2 2 | note Strictly, τοῦτο is the object and σημεῖον the complement: “this he did as a second sign”. Translations that say “This was the second sign” turn τοῦτο into a subject.
+q 16 | 4:54 σημεῖον | case Acc | use acc:Object-Complement | rel ἐποίησεν | pts 2 2 2 | note ἐλθών is temporal.
+
+@passage Luke 1:26–40 | Syntax passage | The angel Gabriel announces Jesus’ birth to Mary, and Mary goes to visit Elizabeth.
+v 1:26 | Ἐν δὲ τῷ μηνὶ τῷ ἕκτῳ ἀπεστάλη ὁ ἄγγελος Γαβριὴλ ἀπὸ τοῦ θεοῦ εἰς πόλιν τῆς Γαλιλαίας ᾗ ὄνομα Ναζαρὲθ
+v 1:27 | πρὸς παρθένον ἐμνηστευμένην ἀνδρὶ ᾧ ὄνομα Ἰωσὴφ ἐξ οἴκου Δαυὶδ καὶ τὸ ὄνομα τῆς παρθένου Μαριάμ.
+v 1:28 | καὶ εἰσελθὼν πρὸς αὐτὴν εἶπεν· χαῖρε, κεχαριτωμένη, ὁ κύριος μετὰ σοῦ.
+v 1:29 | ἡ δὲ ἐπὶ τῷ λόγῳ διεταράχθη καὶ διελογίζετο ποταπὸς εἴη ὁ ἀσπασμὸς οὗτος.
+v 1:30 | καὶ εἶπεν ὁ ἄγγελος αὐτῇ· μὴ φοβοῦ, Μαριάμ, εὗρες γὰρ χάριν παρὰ τῷ θεῷ.
+v 1:31 | καὶ ἰδοὺ συλλήμψῃ ἐν γαστρὶ καὶ τέξῃ υἱὸν καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν.
+v 1:32 | οὗτος ἔσται μέγας καὶ υἱὸς ὑψίστου κληθήσεται καὶ δώσει αὐτῷ κύριος ὁ θεὸς τὸν θρόνον Δαυὶδ τοῦ πατρὸς αὐτοῦ,
+v 1:33 | καὶ βασιλεύσει ἐπὶ τὸν οἶκον Ἰακὼβ εἰς τοὺς αἰῶνας καὶ τῆς βασιλείας αὐτοῦ οὐκ ἔσται τέλος.
+v 1:34 | εἶπεν δὲ Μαριὰμ πρὸς τὸν ἄγγελον· πῶς ἔσται τοῦτο, ἐπεὶ ἄνδρα οὐ γινώσκω;
+v 1:35 | καὶ ἀποκριθεὶς ὁ ἄγγελος εἶπεν αὐτῇ· πνεῦμα ἅγιον ἐπελεύσεται ἐπὶ σὲ καὶ δύναμις ὑψίστου ἐπισκιάσει σοι· διὸ καὶ τὸ γεννώμενον ἅγιον κληθήσεται υἱὸς θεοῦ.
+v 1:36 | καὶ ἰδοὺ Ἐλισάβετ ἡ συγγενίς σου καὶ αὐτὴ συνείληφεν υἱὸν ἐν γήρει αὐτῆς καὶ οὗτος μὴν ἕκτος ἐστὶν αὐτῇ τῇ καλουμένῃ στείρᾳ·
+v 1:37 | ὅτι οὐκ ἀδυνατήσει παρὰ τοῦ θεοῦ πᾶν ῥῆμα.
+v 1:38 | εἶπεν δὲ Μαριάμ· ἰδοὺ ἡ δούλη κυρίου· γένοιτό μοι κατὰ τὸ ῥῆμά σου. καὶ ἀπῆλθεν ἀπʼ αὐτῆς ὁ ἄγγελος.
+v 1:39 | Ἀναστᾶσα δὲ Μαριὰμ ἐν ταῖς ἡμέραις ταύταις ἐπορεύθη εἰς τὴν ὀρεινὴν μετὰ σπουδῆς εἰς πόλιν Ἰούδα,
+v 1:40 | καὶ εἰσῆλθεν εἰς τὸν οἶκον Ζαχαρίου καὶ ἠσπάσατο τὴν Ἐλισάβετ.
+q 17 | 1:26 πόλιν | pick anarth: Indefinite | pts 2 | note Objects of prepositions are often definite without the article, but here it introduces a town not yet named: “a town of Galilee”.
+q 18 | 1:27 Δαυὶδ | use art2:Proper Names/art2:Genitive Construction | pts 2
+q 19 | 1:29 ἡ | mc Which pronoun is this article standing in for? :: *A personal pronoun: “she” ;; A relative pronoun: “who” ;; A possessive pronoun: “her” ;; A demonstrative: “that one” | pts 4 | note ἡ δέ at the head of a clause: “but she”. διελογίζετο is ingressive; εἴη is an oblique optative in an indirect question.
+q 20 | 1:29 τῷ λόγῳ | use art:Anaphoric | mc What is the antecedent? :: *The angel’s greeting in v. 28 ;; Gabriel’s name in v. 26 ;; The prophecy in v. 31 ;; The word of God in general | pts 2 2
+q 21 | 1:29 ὁ ἀσπασμὸς | use art:Anaphoric | pts 2 | note Again the greeting of v. 28, now with οὗτος.
+q 22 | 1:30 χάριν | pick anarth: Qualitative | pts 2 | note An abstract noun focused on its quality. Μαριάμ is a proper name (and possibly vocative).
+q 23 | 1:31 υἱὸν | use art2:Indefinite (anarthrous) | pts 2 | note “You will bear a son.” Ἰησοῦν is a proper name and a complement.
+q 24 | 1:32 υἱὸς | use art2:Genitive Construction/art2:Colwell’s Rule: Definite PN/art2:Predicate Nominative (definite) | pts 2 | note υἱὸς ὑψίστου: head noun and genitive are both anarthrous, so both are likely definite; it also precedes the verb as a predicate nominative of κληθήσεται.
+q 25 | 1:33 Ἰακὼβ | case Gen | use gen:Possessive/gen:Descriptive/gen:Relationship | rel οἶκον | pts 1 1 1 | note “The house of Jacob”: the people descended from him.
+q 26 | 1:34 ἄνδρα | pick anarth: Indefinite/Qualitative | pts 2 | note “I do not know a man.”
+q 27 | 1:35 πνεῦμα | use art2:Monadic/art2:Qualitative (anarthrous)/art2:Proper Names | pts 2 | note The Holy Spirit is one of a kind, and in this poetic line the noun also stresses the Spirit’s power.
+q 28 | 1:35 δύναμις | pick anarth: Definite/Qualitative | pts 2 | note δύναμις ὑψίστου: by Apollonius’ corollary, likely definite (“the power of the Most High”), with a qualitative edge.
+q 29 | 1:35 τὸ γεννώμενον | pick struct: Substantiver: with a participle | pts 4 | note “The child to be born.” Some manuscripts add ἐκ σοῦ, probably for clarity.
+q 30 | 1:36 υἱὸν | pick anarth: Indefinite | pts 2
+q 31 | 1:36 γήρει | use art2:Object of a Preposition/art2:Abstract | pts 2
+q 32 | 1:36 μὴν ἕκτος | use art2:Ordinal/art2:Predicate Nominative (definite) | pts 2 | note An ordinal number makes it definite: “this is the sixth month”.
+q 33 | 1:37 ῥῆμα | use art2:Pronominal Adjective | pts 2 | note πᾶν ῥῆμα: “nothing will be impossible”. Here ῥῆμα means “thing, matter”.
+q 34 | 1:39 Ἰούδα | pick anarth: Definite | pts 2 | note A proper name (and in a genitive construction). κυρίου in v. 38 is anarthrous because it renders the divine name.

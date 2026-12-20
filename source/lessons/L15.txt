@@ -1,0 +1,63 @@
+@lesson 15 | Aorist and Future Tenses | aor fut
+
+@passage Galatians 2:19 | Warm-up
+v 2:19 | ἐγὼ γὰρ διὰ νόμου νόμῳ ἀπέθανον, ἵνα θεῷ ζήσω. Χριστῷ συνεσταύρωμαι·
+q 1 | 2:19 νόμῳ | case Dat | use dat:Reference/dat:Interest | rel ἀπέθανον | pts 1 1 1 | note “I died to the law” — with respect to it, and to its disadvantage.
+q 2 | 2:19 ἀπέθανον | tense Aorist | use aor:Constative | pts 1 1
+q 3 | 2:19 ζήσω | tense Aorist | use aor:Ingressive/aor:Constative | pts 1 1 | note “That I might live (come to life) for God.”
+
+@passage Mark 9:19 | Warm-up
+v 9:19 | ὁ δὲ ἀποκριθεὶς αὐτοῖς λέγει· ὦ γενεὰ ἄπιστος, ἕως πότε πρὸς ὑμᾶς ἔσομαι; ἕως πότε ἀνέξομαι ὑμῶν; φέρετε αὐτὸν πρός με.
+q 4 | 9:19 ἀνέξομαι | tense Future | use fut:Deliberative | pts 1 2 | note A rhetorical question: “How long must I put up with you?”
+
+@passage Mark 13:20 | Warm-up
+v 13:20 | καὶ εἰ μὴ ἐκολόβωσεν κύριος τὰς ἡμέρας, οὐκ ἂν ἐσώθη πᾶσα σάρξ· ἀλλὰ διὰ τοὺς ἐκλεκτοὺς οὓς ἐξελέξατο ἐκολόβωσεν τὰς ἡμέρας.
+q 5 | 13:20 ἐσώθη | tense Aorist | use aor:Constative | pts 1 2 | note In a second-class condition: “no one would have been saved”.
+q 6 | 13:20 ἐκολόβωσεν#2 | tense Aorist | use aor:Proleptic | pts 2 2 | note The days are still future (Matt 24:22 uses the future κολοβωθήσονται), but the aorist presents the shortening as already settled.
+
+@passage 1 John 5:13 | Warm-up
+v 5:13 | Ταῦτα ἔγραψα ὑμῖν ἵνα εἰδῆτε ὅτι ζωὴν ἔχετε αἰώνιον, τοῖς πιστεύουσιν εἰς τὸ ὄνομα τοῦ υἱοῦ τοῦ θεοῦ.
+q 7 | 5:13 ἔγραψα | tense Aorist | use aor:Epistolary | pts 1 2 | note From the readers’ point of view, the writing is past: “I am writing these things to you”.
+
+@passage Luke 19:41–43 | Syntax passage | As Jesus approaches Jerusalem, he weeps over the city.
+v 19:41 | Καὶ ὡς ἤγγισεν ἰδὼν τὴν πόλιν ἔκλαυσεν ἐπʼ αὐτὴν
+v 19:42 | λέγων ὅτι εἰ ἔγνως ἐν τῇ ἡμέρᾳ ταύτῃ καὶ σὺ τὰ πρὸς εἰρήνην· νῦν δὲ ἐκρύβη ἀπὸ ὀφθαλμῶν σου.
+v 19:43 | ὅτι ἥξουσιν ἡμέραι ἐπὶ σὲ καὶ παρεμβαλοῦσιν οἱ ἐχθροί σου χάρακά σοι καὶ περικυκλώσουσίν σε καὶ συνέξουσίν σε πάντοθεν,
+q 8 | 19:41 ἤγγισεν | tense Aorist | use aor:Consummative/aor:Constative | pts 1 2 | note “When he had drawn near.”
+q 9 | 19:41 ἰδὼν | tense Aorist | use aor:Constative | pts 1 1
+q 10 | 19:41 ἔκλαυσεν | tense Aorist | use aor:Ingressive/aor:Constative | pts 1 1 | note “He burst into tears.”
+q 11 | 19:42 ἔγνως | mood Indicative | use ind:Conditional | pts 1 2 | note A second-class condition with the apodosis left unsaid — almost a wish: “If only you had known …!”
+q 12 | 19:42 ἔγνως | tense Aorist | use aor:Ingressive/aor:Constative | pts 2 2 | note “If you had come to recognize …”
+q 13 | 19:42 τὰ | pick struct: Substantiver: with a prepositional phrase | pts 3 | note “The things that make for peace.”
+q 14 | 19:42 ἐκρύβη | tense Aorist | use aor:Constative/aor:Consummative | pts 1 2
+q 15 | 19:43 ἥξουσιν | tense Future | use fut:Predictive | pts 1 2
+q 16 | 19:43 παρεμβαλοῦσιν | tense Future | use fut:Predictive | pts 1 1
+q 17 | 19:43 περικυκλώσουσίν | tense Future | use fut:Predictive | pts 1 1
+q 18 | 19:43 συνέξουσίν | tense Future | use fut:Predictive | pts 1 1
+
+@passage Matthew 21:17–21 | Syntax passage | Jesus curses the fig tree and teaches about faith.
+v 21:17 | Καὶ καταλιπὼν αὐτοὺς ἐξῆλθεν ἔξω τῆς πόλεως εἰς Βηθανίαν καὶ ηὐλίσθη ἐκεῖ.
+v 21:18 | Πρωῒ δὲ ἐπανάγων εἰς τὴν πόλιν ἐπείνασεν.
+v 21:19 | καὶ ἰδὼν συκῆν μίαν ἐπὶ τῆς ὁδοῦ ἦλθεν ἐπʼ αὐτὴν καὶ οὐδὲν εὗρεν ἐν αὐτῇ εἰ μὴ φύλλα μόνον, καὶ λέγει αὐτῇ· μηκέτι ἐκ σοῦ καρπὸς γένηται εἰς τὸν αἰῶνα. καὶ ἐξηράνθη παραχρῆμα ἡ συκῆ.
+v 21:20 | Καὶ ἰδόντες οἱ μαθηταὶ ἐθαύμασαν λέγοντες· πῶς παραχρῆμα ἐξηράνθη ἡ συκῆ;
+v 21:21 | ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν αὐτοῖς· ἀμὴν λέγω ὑμῖν, ἐὰν ἔχητε πίστιν καὶ μὴ διακριθῆτε, οὐ μόνον τὸ τῆς συκῆς ποιήσετε, ἀλλὰ κἂν τῷ ὄρει τούτῳ εἴπητε· ἄρθητι καὶ βλήθητι εἰς τὴν θάλασσαν, γενήσεται·
+q 19 | 21:17 καταλιπὼν | tense Aorist | use aor:Constative | pts 1 2
+q 20 | 21:17 ἐξῆλθεν | tense Aorist | use aor:Constative | pts 1 1
+q 21 | 21:17 ηὐλίσθη | tense Aorist | use aor:Constative | pts 1 1
+q 22 | 21:18 ἐπείνασεν | tense Aorist | use aor:Ingressive | pts 1 2 | note “He became hungry.”
+q 23 | 21:19 ἰδὼν | tense Aorist | use aor:Constative | pts 1 1
+q 24 | 21:19 ἦλθεν | tense Aorist | use aor:Constative | pts 1 1
+q 25 | 21:19 εὗρεν | tense Aorist | use aor:Constative | pts 1 1
+q 26 | 21:19 γένηται | tense Aorist | use aor:Constative | pts 1 2 | note μηκέτι + aorist subjunctive: a strong prohibition-like curse.
+q 27 | 21:19 ἐξηράνθη | tense Aorist | use aor:Consummative/aor:Constative | pts 1 1
+q 28 | 21:19 ἐξηράνθη | mc In Mark 11:12–14, 20 when does the fig tree wither? :: *It is found withered the next morning ;; Instantly, as in Matthew ;; Weeks later ;; It never withers in Mark | mc How can the difference be explained? :: *Matthew compresses the story, focusing on the result and the lesson about faith ;; Matthew and Mark describe two different trees ;; Mark misunderstood Matthew ;; The aorist in Matthew means “began to wither over days” | pts 3 3
+q 29 | 21:20 ἰδόντες | tense Aorist | use aor:Constative | pts 1 1
+q 30 | 21:20 ἐθαύμασαν | tense Aorist | use aor:Ingressive/aor:Constative | pts 1 1
+q 31 | 21:20 ἐξηράνθη | tense Aorist | use aor:Constative/aor:Consummative | pts 1 1
+q 32 | 21:21 ἀποκριθεὶς | tense Aorist | use aor:Constative | pts 1 1
+q 33 | 21:21 εἶπεν | tense Aorist | use aor:Constative | pts 1 1
+q 34 | 21:21 ἔχητε | tense Present | use pres:Progressive/pres:Customary | pts 2 2 | note “If you have (go on having) faith.”
+q 35 | 21:21 διακριθῆτε | tense Aorist | use aor:Ingressive/aor:Constative | pts 1 2 | note “And do not doubt (begin to waver).”
+q 36 | 21:21 ποιήσετε | tense Future | use fut:Predictive | pts 1 2
+q 37 | 21:21 εἴπητε | tense Aorist | use aor:Constative | pts 1 1
+q 38 | 21:21 γενήσεται | tense Future | use fut:Predictive | pts 1 1

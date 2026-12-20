@@ -1,0 +1,67 @@
+@lesson 16 | Perfect and Pluperfect Tenses | perf
+
+@passage John 11:11–44 | Syntax passage | The raising of Lazarus, the last and greatest sign in John’s Gospel.
+v 11:11 | ταῦτα εἶπεν, καὶ μετὰ τοῦτο λέγει αὐτοῖς· Λάζαρος ὁ φίλος ἡμῶν κεκοίμηται· ἀλλὰ πορεύομαι ἵνα ἐξυπνίσω αὐτόν.
+v 11:12 | εἶπαν οὖν οἱ μαθηταὶ αὐτῷ· κύριε, εἰ κεκοίμηται σωθήσεται.
+v 11:13 | εἰρήκει δὲ ὁ Ἰησοῦς περὶ τοῦ θανάτου αὐτοῦ, ἐκεῖνοι δὲ ἔδοξαν ὅτι περὶ τῆς κοιμήσεως τοῦ ὕπνου λέγει.
+v 11:14 | τότε οὖν εἶπεν αὐτοῖς ὁ Ἰησοῦς παρρησίᾳ· Λάζαρος ἀπέθανεν,
+v 11:15 | καὶ χαίρω διʼ ὑμᾶς ἵνα πιστεύσητε, ὅτι οὐκ ἤμην ἐκεῖ· ἀλλὰ ἄγωμεν πρὸς αὐτόν.
+v 11:16 | εἶπεν οὖν Θωμᾶς ὁ λεγόμενος Δίδυμος τοῖς συμμαθηταῖς· ἄγωμεν καὶ ἡμεῖς ἵνα ἀποθάνωμεν μετʼ αὐτοῦ.
+v 11:17 | Ἐλθὼν οὖν ὁ Ἰησοῦς εὗρεν αὐτὸν τέσσαρας ἤδη ἡμέρας ἔχοντα ἐν τῷ μνημείῳ.
+v 11:18 | ἦν δὲ ἡ Βηθανία ἐγγὺς τῶν Ἱεροσολύμων ὡς ἀπὸ σταδίων δεκαπέντε.
+v 11:19 | πολλοὶ δὲ ἐκ τῶν Ἰουδαίων ἐληλύθεισαν πρὸς τὴν Μάρθαν καὶ Μαριὰμ ἵνα παραμυθήσωνται αὐτὰς περὶ τοῦ ἀδελφοῦ.
+v 11:20 | ἡ οὖν Μάρθα ὡς ἤκουσεν ὅτι Ἰησοῦς ἔρχεται ὑπήντησεν αὐτῷ· Μαριὰμ δὲ ἐν τῷ οἴκῳ ἐκαθέζετο.
+v 11:21 | εἶπεν οὖν ἡ Μάρθα πρὸς τὸν Ἰησοῦν· κύριε, εἰ ἦς ὧδε οὐκ ἂν ἀπέθανεν ὁ ἀδελφός μου·
+v 11:22 | ἀλλὰ καὶ νῦν οἶδα ὅτι ὅσα ἂν αἰτήσῃ τὸν θεὸν δώσει σοι ὁ θεός.
+v 11:23 | λέγει αὐτῇ ὁ Ἰησοῦς· ἀναστήσεται ὁ ἀδελφός σου.
+v 11:24 | λέγει αὐτῷ ἡ Μάρθα· οἶδα ὅτι ἀναστήσεται ἐν τῇ ἀναστάσει ἐν τῇ ἐσχάτῃ ἡμέρᾳ.
+v 11:25 | εἶπεν αὐτῇ ὁ Ἰησοῦς· ἐγώ εἰμι ἡ ἀνάστασις καὶ ἡ ζωή· ὁ πιστεύων εἰς ἐμὲ κἂν ἀποθάνῃ ζήσεται,
+v 11:26 | καὶ πᾶς ὁ ζῶν καὶ πιστεύων εἰς ἐμὲ οὐ μὴ ἀποθάνῃ εἰς τὸν αἰῶνα. πιστεύεις τοῦτο;
+v 11:27 | λέγει αὐτῷ· ναὶ κύριε, ἐγὼ πεπίστευκα ὅτι σὺ εἶ ὁ χριστὸς ὁ υἱὸς τοῦ θεοῦ ὁ εἰς τὸν κόσμον ἐρχόμενος.
+v 11:28 | Καὶ τοῦτο εἰποῦσα ἀπῆλθεν καὶ ἐφώνησεν Μαριὰμ τὴν ἀδελφὴν αὐτῆς λάθρᾳ εἰποῦσα· ὁ διδάσκαλος πάρεστιν καὶ φωνεῖ σε.
+v 11:29 | ἐκείνη δὲ ὡς ἤκουσεν ἠγέρθη ταχὺ καὶ ἤρχετο πρὸς αὐτόν·
+v 11:30 | οὔπω δὲ ἐληλύθει ὁ Ἰησοῦς εἰς τὴν κώμην, ἀλλʼ ἦν ἔτι ἐν τῷ τόπῳ ὅπου ὑπήντησεν αὐτῷ ἡ Μάρθα.
+v 11:31 | οἱ οὖν Ἰουδαῖοι οἱ ὄντες μετʼ αὐτῆς ἐν τῇ οἰκίᾳ καὶ παραμυθούμενοι αὐτήν, ἰδόντες τὴν Μαριὰμ ὅτι ταχέως ἀνέστη καὶ ἐξῆλθεν, ἠκολούθησαν αὐτῇ δόξαντες ὅτι ὑπάγει εἰς τὸ μνημεῖον ἵνα κλαύσῃ ἐκεῖ.
+v 11:32 | Ἡ οὖν Μαριὰμ ὡς ἦλθεν ὅπου ἦν Ἰησοῦς ἰδοῦσα αὐτὸν ἔπεσεν αὐτοῦ πρὸς τοὺς πόδας λέγουσα αὐτῷ· κύριε, εἰ ἦς ὧδε οὐκ ἄν μου ἀπέθανεν ὁ ἀδελφός.
+v 11:33 | Ἰησοῦς οὖν ὡς εἶδεν αὐτὴν κλαίουσαν καὶ τοὺς συνελθόντας αὐτῇ Ἰουδαίους κλαίοντας, ἐνεβριμήσατο τῷ πνεύματι καὶ ἐτάραξεν ἑαυτὸν
+v 11:34 | καὶ εἶπεν· ποῦ τεθείκατε αὐτόν; λέγουσιν αὐτῷ· κύριε, ἔρχου καὶ ἴδε.
+v 11:35 | ἐδάκρυσεν ὁ Ἰησοῦς.
+v 11:36 | ἔλεγον οὖν οἱ Ἰουδαῖοι· ἴδε πῶς ἐφίλει αὐτόν.
+v 11:37 | τινὲς δὲ ἐξ αὐτῶν εἶπαν· οὐκ ἐδύνατο οὗτος ὁ ἀνοίξας τοὺς ὀφθαλμοὺς τοῦ τυφλοῦ ποιῆσαι ἵνα καὶ οὗτος μὴ ἀποθάνῃ;
+v 11:38 | Ἰησοῦς οὖν πάλιν ἐμβριμώμενος ἐν ἑαυτῷ ἔρχεται εἰς τὸ μνημεῖον· ἦν δὲ σπήλαιον καὶ λίθος ἐπέκειτο ἐπʼ αὐτῷ.
+v 11:39 | λέγει ὁ Ἰησοῦς· ἄρατε τὸν λίθον. λέγει αὐτῷ ἡ ἀδελφὴ τοῦ τετελευτηκότος Μάρθα· κύριε, ἤδη ὄζει, τεταρταῖος γάρ ἐστιν.
+v 11:40 | λέγει αὐτῇ ὁ Ἰησοῦς· οὐκ εἶπόν σοι ὅτι ἐὰν πιστεύσῃς ὄψῃ τὴν δόξαν τοῦ θεοῦ;
+v 11:41 | ἦραν οὖν τὸν λίθον. ὁ δὲ Ἰησοῦς ἦρεν τοὺς ὀφθαλμοὺς ἄνω καὶ εἶπεν· πάτερ, εὐχαριστῶ σοι ὅτι ἤκουσάς μου.
+v 11:42 | ἐγὼ δὲ ᾔδειν ὅτι πάντοτέ μου ἀκούεις, ἀλλὰ διὰ τὸν ὄχλον τὸν περιεστῶτα εἶπον, ἵνα πιστεύσωσιν ὅτι σύ με ἀπέστειλας.
+v 11:43 | καὶ ταῦτα εἰπὼν φωνῇ μεγάλῃ ἐκραύγασεν· Λάζαρε, δεῦρο ἔξω.
+v 11:44 | ἐξῆλθεν ὁ τεθνηκὼς δεδεμένος τοὺς πόδας καὶ τὰς χεῖρας κειρίαις καὶ ἡ ὄψις αὐτοῦ σουδαρίῳ περιεδέδετο. λέγει αὐτοῖς ὁ Ἰησοῦς· λύσατε αὐτὸν καὶ ἄφετε αὐτὸν ὑπάγειν.
+q 1 | 11:11 κεκοίμηται | tense Perfect | use perf:Intensive Perfect | pts 1 2 | note “Has fallen asleep” = is now asleep: the result is the focus.
+q 2 | 11:12 κεκοίμηται | tense Perfect | use perf:Intensive Perfect | pts 1 1 | note The disciples take Jesus literally.
+q 3 | 11:13 εἰρήκει | tense Pluperfect | use perf:Extensive Pluperfect | pts 2 2 | note “Jesus had been speaking about his death” — completed before they misunderstood.
+q 4 | 11:13 λέγει | tense Present | use pres:Retained in Indirect Discourse | pts 1 2 | note “They thought that he was speaking about sleep.”
+q 5 | 11:15 ὅτι | use ind:Causal | rel χαίρω | pts 2 2 | note “I am glad … that (because) I was not there.” The ἵνα clause is purpose.
+q 6 | 11:15 ἄγωμεν | mood Subjunctive | use subj:Hortatory | pts 2 2
+q 7 | 11:17 ἡμέρας | case Acc | use acc:Measure | rel ἔχοντα | pts 1 1 1 | note “Already four days in the tomb.”
+q 8 | 11:19 ἐληλύθεισαν | tense Pluperfect | use perf:Extensive Pluperfect/perf:Intensive Pluperfect | pts 2 2 | note “Many had come” before Jesus arrived.
+q 9 | 11:19 τὴν Μάρθαν | use art2:TSKS Plural | mc What are the semantics? :: *Two distinct people treated as a unit (the sisters as one household) ;; One person with two names ;; Overlapping groups ;; Martha is a subset of Mary | pts 2 1 | note With proper names one article cannot make them identical; it groups them.
+q 10 | 11:22 οἶδα | tense Perfect | use perf:Present Force | pts 1 1
+q 11 | 11:22 αἰτήσῃ | mood Subjunctive | use subj:Indefinite Relative | pts 1 2 | note ὅσα ἄν + subjunctive: “whatever you ask”.
+q 12 | 11:24 οἶδα | tense Perfect | use perf:Present Force | pts 1 1
+q 13 | 11:26 πᾶς ὁ ζῶν | mc What kind of articular construction is this? :: *Article–participle–καί–participle (TSKS) ;; Colwell’s construction ;; Apollonius’ corollary ;; An anarthrous construction | mc Does it fit the Granville Sharp rule? :: *Yes — singular, personal, not proper names: one person who both lives and believes ;; No — participles never count ;; No — πᾶς breaks the rule ;; Only if read as plural | pts 2 2
+q 14 | 11:27 πεπίστευκα | tense Perfect | use perf:Intensive Perfect/perf:Extensive Perfect | pts 1 2 | note “I believe” (I have come to believe and do believe).
+q 15 | 11:29 ἤρχετο | tense Imperfect | use impf:Ingressive/impf:Progressive | pts 2 2 | note “She got up quickly and began to go to him.”
+q 16 | 11:30 οὔπω | use conj:Temporal | pts 2 | note “Not yet” marks time.
+q 17 | 11:30 ἐληλύθει | tense Pluperfect | use perf:Extensive Pluperfect | pts 2 2
+q 18 | 11:34 τεθείκατε | tense Perfect | use perf:Extensive Perfect/perf:Intensive Perfect | pts 2 2 | note “Where have you laid him?”
+q 19 | 11:34 ἔρχου | mood Imperative | use impv:Request | pts 2 2 | note Addressed to “Lord”: a request.
+q 20 | 11:36 ἐφίλει | tense Imperfect | use impf:Customary/impf:Progressive | pts 2 2 | note “See how he loved him!” — an ongoing affection.
+q 21 | 11:37 ἵνα | use subj:Substantival/subj:Purpose-Result | rel ποιῆσαι | pts 2 2 | note “Could he not have made it so that this man would not die?” — the ἵνα clause gives the content of ποιῆσαι.
+q 22 | 11:38 ἐπέκειτο | tense Imperfect | use impf:Progressive | pts 2 2 | note “A stone was lying against it.”
+q 23 | 11:39 τετελευτηκότος | tense Perfect | use perf:Intensive Perfect | pts 1 2 | note “The dead man” — the resulting state.
+q 24 | 11:39 ἐστιν | tense Present | use pres:Extending-from-Past/pres:Progressive | pts 1 2 | note “He has been [dead] four days.”
+q 25 | 11:42 ᾔδειν | tense Pluperfect | use perf:Simple Past | pts 2 2 | note “I knew.”
+q 26 | 11:42 περιεστῶτα | tense Perfect | use perf:Present Force | pts 2 2 | note ἵστημι in the perfect: “the crowd standing around”.
+q 27 | 11:43 Λάζαρε | case Voc | use voc:Simple Address | pts 1 1
+q 28 | 11:44 τεθνηκὼς | tense Perfect | use perf:Intensive Perfect | pts 1 2 | note “The man who had died” — the dead man.
+q 29 | 11:44 δεδεμένος | tense Perfect | use perf:Intensive Perfect | pts 1 2 | note “Bound hand and foot”: his state as he came out.
+q 30 | 11:44 περιεδέδετο | tense Pluperfect | use perf:Intensive Pluperfect | pts 2 2 | note “His face was wrapped with a cloth.”
